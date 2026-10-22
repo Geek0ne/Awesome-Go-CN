@@ -194,8 +194,6 @@
 
 **[⬆ 回到顶部](#contents)**
 
-
-
 </details>
 
 <a id="actor-model"></a>
@@ -223,12 +221,14 @@ _用于构建 AI 应用的库。_
 - [ai](https://github.com/joakimcarlsson/ai) - Go 工具集，用于跨多家服务商构建 AI 智能体与应用，统一提供 LLM、嵌入、工具调用与 MCP 集成。
 - [ai-gateway](https://github.com/ferro-labs/ai-gateway) - 兼容 OpenAI 的 LLM 网关，在 30 家服务商之间路由请求，支持降级、限流、预算、护栏与可观测性。
 - [chromem-go](https://github.com/philippgille/chromem-go) - 面向 Go 的可嵌入式向量数据库，接口类似 Chroma，且零第三方依赖。内存存储，可选持久化。
+- [clai](https://github.com/baalimago/clai) - 专注终端工作流的智能体框架，遵循 UNIX 原则，零外部依赖，适合脚本化/原型化智能体应用与工程实践。
 - [claude-code-go](https://github.com/lancekrogers/claude-code-go) - Go 库，可从 Go 程序中以非交互方式驱动 Claude Code CLI 的提示词接口。
 - [crewai-go](https://github.com/rhgs/crewai-go) - CrewAI 的惯用 Go 移植版（多智能体编排）。零依赖，仅用标准库。
 - [Cynative](https://github.com/cynative/cynative) - 用于在 Go 中构建安全工程 AI 智能体的框架。默认只读、内置沙箱，并提供面向 AWS、GCP、Azure、K8s、GitHub 与 GitLab 深度调研的 45 个智能体蓝图。
 - [dakera-go](https://github.com/dakera-ai/dakera-go) - Dakera 自托管智能体记忆服务器的官方 Go 客户端 SDK，为记忆存取、会话管理、命名空间操作与衰减配置提供类型化接口。
-- [fun](https://gitlab.com/tozd/go/fun) - 在 Go 中使用大语言模型（LLM）最简单却强大的方式。
+- [Genkit](https://github.com/firebase/genkit) - Google 出品的框架，用于以地道的 Go 构建 AI 驱动与智能体应用。
 - [goai](https://github.com/zendev-sh/goai) - 用于构建 AI 应用的 Go SDK。一个 SDK 接入 20+ 服务商。灵感源自 Vercel AI SDK。
+- [golem](https://github.com/abubakarsiddik31/golem) - 用于构建可靠 AI 智能体的框架，支持类型化依赖、零外部依赖与原生 MCP。
 - [GoModel](https://github.com/ENTERPILOT/GoModel) - AI 网关，为 OpenAI、Anthropic、Gemini、Groq、xAI、Ollama 等服务商提供统一的 OpenAI 兼容 API，并支持路由、用量追踪、限流与护栏。
 - [hotplex](https://github.com/hrygo/hotplex) - AI Agent 运行时引擎，为 Claude Code、OpenCode、pi-mono 等 CLI AI 工具提供长生命周期会话。支持全双工流式输出、多平台集成与安全沙箱。
 - [jargo](https://github.com/gojargo/jargo) - 用于在 WebRTC 之上构建实时语音 AI 智能体的框架，将语音转文本、LLM 与文本转语音串联成流式管线。
@@ -374,8 +374,8 @@ _用于开发和运行机器人的库。_
 - [telegram-bot-api](https://github.com/go-telegram-bot-api/telegram-bot-api) - 简单干净的 Telegram 机器人客户端。
 - [TG](https://github.com/enetx/tg) - 面向 Go 的 Telegram 机器人框架。
 - [wayback](https://github.com/wabarc/wayback) - 一个可归档网页的机器人，支持 Telegram、Mastodon、Slack 及其他消息平台。
+- [Wisp](https://github.com/wisp-trading/wisp) - 面向 Go 的事件驱动交易框架。支持现货、永续合约与预测市场，并支持多交易所（Bybit、Hyperliquid、Polymarket）。
 - [ymsdk](https://github.com/rekurt/ymsdk) - Yandex Messenger Bot API 的 Go SDK，具备类型安全模型、自动重试与限流处理。
-   - [Wisp](https://github.com/wisp-trading/wisp) - 面向 Go 的事件驱动交易框架。支持现货、永续合约与预测市场，并支持多交易所（Bybit、Hyperliquid、Polymarket）。
 
 **[⬆ 回到顶部](#contents)**
 
@@ -418,7 +418,9 @@ _用于构建控制台应用与终端界面的库。_
 - [chroma16](https://github.com/arceus-7/chroma16) - 从单一颜色种子或字符串生成和谐的 16 色终端调色板。
 - [crab-config-files-templating](https://github.com/alfiankan/crab-config-files-templating) - 动态配置文件模板工具，适用于 kubernetes manifest 或通用配置文件。
 - [ctc](https://github.com/wzshiming/ctc) - 非侵入式的跨平台终端颜色库，无需修改 Print 方法。
+- [eyez](https://github.com/tech-thinker/eyez) - eyez 是一款实用的命令行工具，可直接在终端查看图片，兼容大多数终端模拟器。
 - [fx](https://github.com/antonmedv/fx) - 终端 JSON 查看器与处理器。
+- [glamour](https://github.com/charmbracelet/glamour) - 基于样式表的终端 Markdown 渲染库。
 - [go-ataman](https://github.com/workanator/go-ataman) - 用于在终端中渲染 ANSI 彩色文本模板的 Go 库。
 - [go-colorable](https://github.com/mattn/go-colorable) - 适用于 Windows 的彩色输出 writer。
 - [go-colortext](https://github.com/daviddengcn/go-colortext) - 用于在终端中进行彩色输出的 Go 库。
@@ -430,6 +432,7 @@ _用于构建控制台应用与终端界面的库。_
 - [gommon/color](https://github.com/labstack/gommon/tree/master/color) - 为终端文本添加样式。
 - [gookit/color](https://github.com/gookit/color) - 终端颜色渲染工具库，支持 16 色、256 色与 RGB 真彩色输出，并兼容 Windows。
 - [goscaf](https://github.com/iyashjayesh/goscaf) - goscaf 通过交互式 CLI 生成强约定、生产级的 Go 项目样板代码。不用再在项目间复制粘贴骨架代码。
+- [huh](https://github.com/charmbracelet/huh) - 轻量级库，用于在终端中构建交互式表单与提示。
 - [lazyenv](https://github.com/lazynop/lazyenv) - 用于浏览、对比与编辑 .env 文件的 TUI。
 - [lazyteams](https://github.com/agmonetti/lazyteams) - 面向 Microsoft Teams 的键盘驱动终端用户界面。
 - [lipgloss](https://github.com/charmbracelet/lipgloss) - 以声明式定义终端中的颜色、格式与布局样式。
@@ -439,6 +442,7 @@ _用于构建控制台应用与终端界面的库。_
 - [phoenix](https://github.com/phoenix-tui/phoenix) - 高性能 TUI 框架，采用受 Elm 启发的架构，出色的 Unicode 渲染，零分配事件系统。
 - [progressbar](https://github.com/schollz/progressbar) - 基础线程安全进度条，适用于所有操作系统。
 - [pterm](https://github.com/pterm/pterm) - 通过大量可组合组件，美化各平台控制台输出的库。
+- [rummage](https://github.com/rummage-dev/rummage) - 跨平台终端文件/文件夹选择器，支持模糊搜索、多选与预览面板。
 - [simpletable](https://github.com/alexeyco/simpletable) - 用 Go 在终端中绘制简单表格。
 - [spinner](https://github.com/briandowns/spinner) - Go 包，可便捷地提供带选项的终端加载动画。
 - [tabby](https://github.com/cheynewallace/tabby) - 用于实现超级简单的 Golang 表格的小型库。
@@ -492,6 +496,7 @@ _用于构建标准或基础命令行应用的库。_
 - [gocmd](https://github.com/devfacet/gocmd) - 用于构建命令行应用的 Go 库。
 - [goopt](https://github.com/napalu/goopt) - 面向 Go 的声明式、基于结构体标签的 CLI 框架，功能丰富，涵盖层级化命令/flag、国际化、shell 补全与校验。
 - [GoPOSIX](https://github.com/ramayac/GoPOSIX) - Go 原生的单二进制 multicall，含 77 个 POSIX 工具，BusyBox 测试兼容性 >97%。
+- [gozen](https://github.com/tech-thinker/gozen) - gozen 是精简的 Go MVC 框架，用于生成项目与组件，支持 REST、gRPC 等，高度可定制且易于扩展。
 - [hashicorp/cli](https://github.com/hashicorp/cli) - 用于实现命令行界面的 Go 库。
 - [hiboot cli](https://github.com/hidevopsio/hiboot/tree/master/pkg/app/cli) - 支持自动配置与依赖注入的 CLI 应用框架。
 - [job](https://github.com/liujianping/job) - JOB，让你的短期命令变成长期作业。
@@ -514,6 +519,7 @@ _用于构建标准或基础命令行应用的库。_
 - [teris-io/cli](https://github.com/teris-io/cli) - 在 Go 中构建命令行界面的简单完整 API。
 - [urfave/cli](https://github.com/urfave/cli) - 简单、快速且有趣的 Go 命令行应用构建包（原 codegangsta/cli）。
 - [version](https://github.com/mszostok/version) - 以多种格式收集并展示 CLI 版本信息，并附带升级提示。
+- [vibecheck](https://github.com/rshdhere/vibecheck) - 跨平台 CLI，根据代码变更自动生成 Git 提交信息。
 - [wlog](https://github.com/dixonwille/wlog) - 简单的日志接口，支持跨平台颜色与并发。
 - [wmenu](https://github.com/dixonwille/wmenu) - 易于使用的 CLI 应用菜单结构，可提示用户做出选择。
 
@@ -885,7 +891,7 @@ _支持记录过期、内存分布式数据存储，或文件型数据库内存�
 - [unitdb](https://github.com/unit-io/unitdb) - 面向 IoT 与实时消息应用的快速时序数据库。通过 tcp 或 websocket 配合 pubsub 访问 unitdb，可使用 github.com/unit-io/unitd 应用。
 - [Vasto](https://github.com/chrislusf/vasto) - 分布式高性能键值存储。落盘存储。最终一致性。高可用。可在服务不中断的情况下扩容或缩容。
 - [VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics) - 快速、资源高效、可扩展的开源时序数据库。可用作 Prometheus 的长期远程存储，支持 PromQL。
-- 
+
 <a id="database-schema-migration"></a>
 ### 数据库模式迁移
 
@@ -1099,6 +1105,7 @@ _用于处理日期与时间的库。_
 - [strftime](https://github.com/awoodbeck/strftime) - 兼容 C99 的 strftime 格式化器。
 - [timespan](https://github.com/SaidinWoT/timespan) - 用于处理时间区间（由开始时间与时长定义）。
 - [timeutil](https://github.com/leekchan/timeutil) - 对 Golang time 包的有用扩展（Timedelta、Strftime 等）。
+- [timex](https://github.com/invzhi/timex) - 扩展标准库 time 的 Go 包，提供专门的日期与时刻类型。
 - [tuesday](https://github.com/osteele/tuesday) - 兼容 Ruby 的 Strftime 函数。
 
 **[⬆ 回到顶部](#contents)**
@@ -1276,6 +1283,7 @@ _用于错误处理的库。_
 - [exception](https://github.com/rbrahul/exception) - 为 Golang 提供 try-catch 式异常处理的简易工具包。
 - [Falcon](https://github.com/SonicRoshan/falcon) - 一个简单却非常强大的错误处理包。
 - [Fault](https://github.com/Southclaws/fault) - 符合人体工学的错误包装机制，便于为错误值附加结构化元数据与上下文。
+- [go-bruh](https://github.com/aisbergg/go-bruh) - 错误处理库，支持堆栈跟踪、自定义格式化与可观测性集成。
 - [go-errr](https://github.com/go-errr/go) - Go 的错误处理库，具备 Catch/Recover 语义、错误链包装与堆栈追踪。
 - [go-multierror](https://github.com/hashicorp/go-multierror) - Go (golang) 包，用于把一组错误表示为单个错误。
 - [metaerr](https://github.com/quantumcycle/metaerr) - 用于创建自定义错误构造器的库，可从不同来源生成带元数据的结构化错误，并可选附加堆栈追踪。
@@ -1475,7 +1483,7 @@ _用于生成 Go 代码的工具。_
 _地理信息工具与服务_
 
 - [borders](https://github.com/kpfaulkner/borders) - 检测图像边界并转换为 GeoJSON，以便进行 GIS 操作。
-* [geo-engine-go](https://github.com/AlexG695/geo-engine-go) - GeoEngine 的官方 Go SDK，提供高性能地理空间数据接入，延迟低至个位数毫秒。
+- [geo-engine-go](https://github.com/AlexG695/geo-engine-go) - GeoEngine 的官方 Go SDK，提供高性能地理空间数据接入，延迟低至个位数毫秒。
 - [geoos](https://github.com/spatial-go/geoos) - 提供空间数据与几何算法的库。
 - [geoserver](https://github.com/hishamkaram/geoserver) - geoserver 是一个 Go 包，用于通过 GeoServer REST API 操作 GeoServer 实例。
 - [gismanager](https://github.com/hishamkaram/gismanager) - 将你的 GIS 数据（矢量数据）发布到 PostGIS 与 Geoserver。
@@ -1730,6 +1738,7 @@ _用于任务调度的库。_
 - [leprechaun](https://github.com/kilgaloon/leprechaun) - 支持 webhook、cron 与传统调度的作业调度器。
 - [ofelia](https://github.com/netresearch/ofelia) - Docker 作业调度器（Docker 版 crontab）；是 mcuadros/ofelia 的分支，新增 Web 界面、作业依赖、重试与作业持久化。
 - [pending](https://github.com/kahoon/pending) - 基于 ID 的防抖任务调度器，用于延迟任务，支持取消、优雅停机与可选的并发上限。
+- [RunWisp](https://github.com/runwisp/runwisp) - cron 与 supervisord 的单二进制替代品，保留每次运行的退出码与输出，附带 Web UI 与 TUI。
 - [sched](https://github.com/romshark/sched) - 具备时间快进能力的作业调度器。
 - [scheduler](https://github.com/carlescere/scheduler) - 让 cronjob 调度变得简单。
 - [scheduler](https://github.com/yuseferi/scheduler) - Go 原生的分布式作业调度器，支持延迟任务、批量 Redis 协调、重试、基于租约的恢复与带版本隔离的队列分区。
@@ -1762,8 +1771,7 @@ _用于处理 JSON 的库。_
 - [JayDiff](https://github.com/yazgazan/jaydiff) - 用 Go 编写的 JSON diff 工具。
 - [jettison](https://github.com/wI2L/jettison) - 快速灵活的 Go JSON 编码器。
 - [jscan](https://github.com/romshark/jscan) - 高性能零分配 JSON 迭代器。
-- [JSON-to-Go](https://mholt.github.io/json-to-go/) - 将 JSON 转换为 Go 结构体。
-- [JSON-to-Proto](https://json-to-proto.github.io/) - 在线将 JSON 转换为 Protobuf。
+- [jseq](https://github.com/bobg/jseq) - 流式 JSON 解析器。
 - [json2go](https://github.com/m-zajac/json2go) - 高级 JSON 到 Go 结构体转换。提供的包可解析多个 JSON 文档，并生成能同时容纳它们的结构体。
 - [jsonapi-errors](https://github.com/AmuzaTkts/jsonapi-errors) - 基于 JSON API 错误规范的 Go 绑定。
 - [jsoncolor](https://github.com/neilotoole/jsoncolor) - `encoding/json` 的直接替代品，输出带颜色的 JSON。
@@ -1901,7 +1909,7 @@ _机器学习相关的库。_
 - [Goptuna](https://github.com/c-bata/goptuna) - 用 Go 编写的黑箱函数贝叶斯优化框架。一切都将被优化。
 - [goRecommend](https://github.com/timkaye11/goRecommend) - 用 Go 编写的推荐算法库。
 - [gorgonia](https://github.com/gorgonia/gorgonia) - 类 Theano 的 Go 图计算库，为构建各类机器学习与神经网络算法提供原语。
-- [gorse](https://github.com/zhenghaoz/gorse) - 用 Go 编写的、基于协同过滤的离线推荐系统后端。
+- [gorse](https://github.com/gorse-io/gorse) - 用 Go 编写的、基于协同过滤的离线推荐系统后端。
 - [goscore](https://github.com/asafschers/goscore) - 面向 PMML 的 Go 评分 API。
 - [gosseract](https://github.com/otiai10/gosseract) - 通过调用 Tesseract C++ 库实现的 Go OCR（光学字符识别）包。
 - [hugot](https://github.com/knights-analytics/hugot) - 面向 Golang 的 Huggingface transformer 管线，基于 onnxruntime。
@@ -2165,6 +2173,7 @@ _这些库放在这里，是因为其他分类似乎都不太合适。_
 - [xdg](https://github.com/rkoesters/xdg) - 用 Go 实现的 FreeDesktop.org（xdg）规范。
 - [xkg](https://github.com/go-xkg/xkg) - X 键盘捕获工具。
 - [xz](https://github.com/ulikunitz/xz) - 用于读写 xz 压缩文件的纯 golang 包。
+
 **[⬆ 回到顶部](#contents)**
 
 <a id="natural-language-processing"></a>
@@ -2332,6 +2341,7 @@ _用于处理网络各层的库。_
 - [sslb](https://github.com/eduardonunesp/sslb) - 这是一个超级简单的负载均衡器，只是个小项目，用于达成某种性能目标。
 - [stun](https://github.com/go-rtc/stun) - RFC 5389 STUN 协议的 Go 实现。
 - [tcpack](https://github.com/lim-yoona/tcpack) - tcpack 是基于 TCP 的应用协议，用于在 Go 程序中打包与解包字节流。
+- [telepath](https://github.com/tech-thinker/telepath) - telepath 是功能强大的安全端口转发 CLI 工具，支持多级跳板机与灵活的认证方式。
 - [tspool](https://github.com/two/tspool) - 使用 worker 池提升性能、保护服务器的 TCP 库。
 - [tun2socks](https://github.com/xjasonlyu/tun2socks) - 由 [gVisor](https://gvisor.dev/) TCP/IP 栈驱动的纯 Go 版 tun2socks 实现。
 - [utp](https://github.com/anacrolix/utp) - Go 的 uTP 微型传输协议实现。
@@ -2360,12 +2370,12 @@ _用于发起 HTTP 请求的库。_
 - [go-req](https://github.com/wenerme/go-req) - 声明式 Golang HTTP 客户端。
 - [go-retryablehttp](https://github.com/hashicorp/go-retryablehttp) - Go 的可重试 HTTP 客户端。
 - [go-zoox/fetch](https://github.com/go-zoox/fetch) - 强大、轻量、易用的 HTTP 客户端，受 Web Fetch API 启发。
-- [Grequest](https://github.com/lib4u/grequest)  - 简单轻量的 golang http 请求包，基于强大的 net/http。
+- [Grequest](https://github.com/lib4u/grequest) - 简单轻量的 golang http 请求包，基于强大的 net/http。
 - [grequests](https://github.com/levigross/grequests) - Go 版的 Requests 库「克隆」。
 - [hedge](https://github.com/bhope/hedge) - Go 的自适应对冲请求（hedged requests）。基于 Google《The Tail at Scale》论文，零配置即可削减 p99 延迟。
 - [heimdall](https://github.com/gojektech/heimdall) - 增强版 HTTP 客户端，具备重试与熔断能力。
 - [httpretry](https://github.com/ybbus/httpretry) - 为 Go 默认 HTTP 客户端增添重试功能。
- - [impersonate-http](https://github.com/North-web-dev/impersonate-http) - 直接替换 net/http.Client，字节级精确的浏览器 TLS（JA3/JA4）与 HTTP/2（Akamai）指纹。
+- [impersonate-http](https://github.com/North-web-dev/impersonate-http) - 直接替换 net/http.Client，字节级精确的浏览器 TLS（JA3/JA4）与 HTTP/2（Akamai）指纹。
 - [pester](https://github.com/sethgrid/pester) - 具备重试、退避与并发能力的 Go HTTP 客户端调用。
 - [req](https://github.com/imroc/req) - 简单带「黑魔法」的 Go HTTP 客户端（更少代码，更高效率）。
 - [request](https://github.com/monaco-io/request) - golang 的 HTTP 客户端。若你用过 axios 或 requests，你会喜欢它。无第三方依赖。
@@ -2577,6 +2587,7 @@ _用于提升应用安全性的库。_
 - [Cameradar](https://github.com/Ullaakut/cameradar) - 用于远程入侵监控摄像头 RTSP 流的工具与库。
 - [canery](https://github.com/rluders/canery) - 极简、无状态的授权引擎，具备可插拔的求值模型。
 - [certificates](https://github.com/mvmaasakkers/certificates) - 用于生成 tls 证书的有明确主张的工具。
+- [certifier](https://github.com/0x524a/certifier) - 用于生成与校验 X.509 证书、证书颁发机构、CRL 及 OCSP 响应的库与命令行工具。
 - [CertMagic](https://github.com/caddyserver/certmagic) - 成熟稳健、功能强大的 ACME 客户端集成，实现完全托管的 TLS 证书签发与续期。
 - [Coraza](https://github.com/corazawaf/coraza) - 企业级就绪、兼容 modsecurity 与 OWASP CRS 的 WAF 库。
 - [coraza-rule-validator](https://github.com/stardothosting/coraza-rule-validator) - 独立 CLI 工具，在生产部署前校验 ModSecurity 与 Coraza SecLang WAF 规则。
@@ -2586,6 +2597,7 @@ _用于提升应用安全性的库。_
 - [dotlock](https://github.com/ahmadraza100/dotlock) - 加密的 .env 金库管理器，交互式 TUI，可跨多环境与多配置档案管理密钥。
 - [encid](https://github.com/bobg/encid) - 加密整数 ID 的编码与解码。
 - [entpassgen](https://github.com/andreimerlescu/entpassgen) - 高熵密码生成器，提供丰富的命令行参数，可安全生成随机字符串，包括数字、密码，以及由生僻词典词混合符号与数字构成的密码。
+- [FCaptcha](https://github.com/WebDecoy/FCaptcha) - 自托管的验证码服务与 Go 客户端，通过行为分析与工作量证明识别机器人、AI 智能体与无头浏览器。
 - [firewalld-rest](https://github.com/prashantgupta24/firewalld-rest) - REST 应用，用于在 Linux 服务器上动态更新 firewalld 规则。
 - [fort](https://github.com/djadmin/fort) - 跨 16 项检查审计 macOS 安全设置，给出评分，并在安全可行时修复问题。单一二进制，可通过 Homebrew 安装。
 - [go-generate-password](https://github.com/m1/go-generate-password) - 既可用于命令行也可作为库使用的密码生成器。
@@ -2615,6 +2627,7 @@ _用于提升应用安全性的库。_
 - [pii-shield](https://github.com/pii-shield/pii-shield) - 面向 Kubernetes 的零代码日志脱敏 sidecar，对日志中的 PII 做遮蔽。
 - [pm](https://github.com/nicola-strappazzon/password-manager) - 用 Go 编写的 UNIX 风格密码管理器，使用 OpenPGP 加密保存你的数据。
 - [procscope](https://github.com/Mutasem-mk4/procscope) - 进程级运行时调查器，使用 eBPF 追踪进程生命周期、文件活动与网络连接。
+- [PwnedCheck](https://github.com/mohamedation/PwnedCheck) - 命令行工具，对照 Have I Been Pwned 泄露库检查密码，支持 Bitwarden 导出。
 - [qrand](https://github.com/bitfield/qrand) - ANU Quantum Numbers (AQN) API 客户端，提供量子力学安全的随机数据。
 - [Razify](https://github.com/Hossiy21/razify) - CLI 工具，扫描、校验并审计 .env 文件中的密钥泄露与环境漂移。
 - [redact](https://github.com/alesr/redact) - 通过可配置的管线，对基于 slog 的日志中的敏感信息做遮蔽。
@@ -2631,7 +2644,6 @@ _用于提升应用安全性的库。_
 - [urusai](https://github.com/calpa/urusai) - Urusai（日语意为「嘈杂」）是 Go 实现的随机 HTTP/DNS 流量噪声生成器，通过在浏览时制造数字烟雾弹来保护隐私。
 - [veil](https://github.com/getveil/veil) - 本地 HTTPS 代理，为 AI 编码智能体隐藏 API 凭据。集成操作系统钥匙串，支持格式感知的占位符与 SQLite 审计日志。
 - [y509](https://github.com/kanywst/y509) - 用于查看 X.509 证书链的 TUI，会分别报告链是否验证通过、以及服务器是否正确提供了该链。
-
 
 **[⬆ 回到顶部](#contents)**
 
@@ -2820,6 +2832,7 @@ _用于测试代码库与生成测试数据的库。_
 - [jsonassert](https://github.com/kinbiko/jsonassert) - 用于校验你的 JSON 载荷是否被正确序列化的包。
 - [keploy](https://github.com/keploy/keploy) - 自动从 API 调用生成测试用例与数据 mock。
 - [omg.testingtools](https://github.com/dedalqq/omg.testingtools) - 用于在测试中修改私有字段值的简单库。
+- [prettycov](https://github.com/screwyprof/prettycov) - 将 Go 覆盖率剖析绘制为包树，每行显示总计。
 - [restit](https://github.com/yookoala/restit) - Go 微框架，帮助编写 RESTful API 集成测试。
 - [schema](https://github.com/jgroeneveld/schema) - 快速易用的 JSON schema 表达式匹配，用于请求与响应。
 - [should](https://github.com/Kairum-Labs/should) - 零依赖的测试库，提供详尽的结构体差异对比与人类可读的错误信息。
@@ -3035,6 +3048,7 @@ _用于访问第三方 API 的库。_
 - [gads](https://github.com/emiddleton/gads) - Google Adwords 非官方 API。
 - [gcm](https://github.com/Aorioli/gcm) - 用于 Google Cloud Messaging 的 Go 库。
 - [geo-golang](https://github.com/codingsince1985/geo-golang) - Go 库，可访问 [Google Maps](https://developers.google.com/maps/documentation/geocoding/intro)、[MapQuest](https://developer.mapquest.com/documentation/api/geocoding/)、[Nominatim](https://nominatim.org/release-docs/latest/api/Overview/)、[OpenCage](https://opencagedata.com/api)、[Bing](https://msdn.microsoft.com/en-us/library/ff701715.aspx)、[Mapbox](https://www.mapbox.com/developers/api/geocoding/) 与 [OpenStreetMap](https://wiki.openstreetmap.org/wiki/Nominatim) 的地理编码/逆地理编码 API。
+- [gghstats](https://github.com/hrodrig/gghstats) - 自托管的 GitHub 流量看板，将克隆与浏览数据存入 SQLite，突破 14 天 API 窗口限制。
 - [github](https://github.com/google/go-github) - 用于访问 GitHub REST API v3 的 Go 库。
 - [githubql](https://github.com/shurcooL/githubql) - 用于访问 GitHub GraphQL API v4 的 Go 库。
 - [go-atlassian](https://github.com/ctreminiom/go-atlassian) - 用于访问 [Atlassian Cloud](https://www.atlassian.com/enterprise/cloud) 服务（Jira、Jira Service Management、Jira Agile、Confluence、Admin Cloud）的 Go 库。
@@ -3050,7 +3064,7 @@ _用于访问第三方 API 的库。_
 - [go-marathon](https://github.com/gambol99/go-marathon) - 与 Mesosphere 的 Marathon PAAS 交互的 Go 库。
 - [go-myanimelist](https://github.com/nstratos/go-myanimelist) - 用于访问 [MyAnimeList API](https://myanimelist.net/apiconfig/references/api/v2) 的 Go 客户端库。
 - [go-openai](https://github.com/sashabaranov/go-openai) - Go 的 OpenAI ChatGPT、DALL·E、Whisper API 库。
-- [go-openproject](https://github.com/manuelbcd/go-openproject) - 与 [OpenProject](https://docs.openproject.org/api/) API 交互的 Go 客户端库。
+- [go-openproject](https://github.com/manuelbcd/go-openproject) - 与 [OpenProject](https://www.openproject.org/docs/api/) API 交互的 Go 客户端库。
 - [go-postman-collection](https://github.com/rbretecher/go-postman-collection) - 用于处理 [Postman Collections](https://learning.getpostman.com/docs/postman/collections/creating-collections/) 的 Go 模块（兼容 Insomnia）。
 - [go-redoc](https://github.com/mvrilo/go-redoc) - 使用 [ReDoc](https://redocly.com/) 的 Go 内嵌 OpenAPI/Swagger 文档 UI。
 - [go-restcountries](https://github.com/chriscross0/go-restcountries) - [REST Countries API](https://countrylayer.com/) 的 Go 库。
@@ -3096,6 +3110,7 @@ _用于访问第三方 API 的库。_
 - [nansen-go](https://github.com/tigusigalpa/nansen-go) - Nansen AI API 的 Go 客户端，提供 Smart Money 分析、代币筛选器、profiler，且零依赖。
 - [newsapi-go](https://github.com/jellydator/newsapi-go) - [NewsAPI](https://newsapi.org/) 的 Go 客户端。
 - [openaigo](https://github.com/otiai10/openaigo) - Go 的 OpenAI GPT3/GPT3.5 ChatGPT API 客户端库。
+- [openapi](https://github.com/speakeasy-api/openapi) - 解析、校验与操作 OpenAPI、Swagger、Arazzo 及 OpenAPI Overlay 文档。
 - [patreon-go](https://github.com/mxpv/patreon-go) - Patreon API 的 Go 库。
 - [paypal](https://github.com/logpacker/PayPal-Go-SDK) - PayPal 支付 API 的封装。
 - [playlyfe](https://github.com/playlyfe/playlyfe-go-sdk) - Playlyfe Rest API 的 Go SDK。
@@ -3407,9 +3422,11 @@ _用于视频处理的库。_
 - [hls-m3u8](https://github.com/Eyevinn/hls-m3u8) - HLS（M3U8）播放列表的解析与生成器，与规范保持同步。
 - [libvlc-go](https://github.com/adrg/libvlc-go) - libvlc 2.X/3.X/4.X 的 Go 绑定（VLC 媒体播放器所用）。
 - [manifestor](https://github.com/alanzng/manifestor) - 零依赖库，用于解析、筛选、转换与构建 HLS 与 DASH 清单。
-* [mosaic](https://github.com/farshidrezaei/mosaic) - 可预期、可用于生产的自适应码率（ABR）视频封装方案，面向 Go（HLS 与 DASH CMAF）。
+- [mosaic](https://github.com/farshidrezaei/mosaic) - 可预期、可用于生产的自适应码率（ABR）视频封装方案，面向 Go（HLS 与 DASH CMAF）。
 - [mp4ff](https://github.com/Eyevinn/mp4ff) - 用于处理含视频、音频、字幕或元数据的 MP4 文件的库与工具。
 - [mpeg-ts-analyzer](https://github.com/small-teton/mpeg-ts-analyzer) - MPEG-2 传输流分析器，检查 PCR 时序合规性并转储底层 TS、PSI 与 PES 结构。
+- [onvif-go](https://github.com/0x524a/onvif-go) - 面向 IP 摄像头的 ONVIF 客户端，含 WS-Discovery 与虚拟摄像头服务。
+- [rtspeek](https://github.com/0x524a/rtspeek) - 用于探测 RTSP 流的库与命令行工具，可报告可达性、延迟、编解码器与分辨率。
 - [v4l](https://github.com/korandiz/v4l) - 用 Go 编写的 Linux 视频采集库。
 
 **[⬆ 回到顶部](#contents)**
@@ -3472,6 +3489,7 @@ _全栈 Web 框架。_
 <a id="actual-middlewares"></a>
 #### 实际中间件
 
+- [apitally](https://github.com/apitally/apitally-go) - API 监控与分析中间件，提供指标、日志与告警，支持 Chi、Echo、Fiber 与 Gin。
 - [client-timing](https://github.com/posener/client-timing) - 用于 Server-Timing 响应头的 HTTP 客户端。
 - [CORS](https://github.com/rs/cors) - 轻松为你的 API 添加 CORS 能力。
 - [echo-middleware](https://github.com/faabiosr/echo-middleware) - Echo 框架的中间件，配备日志与指标。
@@ -3630,6 +3648,7 @@ _源代码分析工具，也称静态应用安全测试（SAST）工具。_
 - [go-critic](https://github.com/go-critic/go-critic) - 源码 linter，提供其他 linter 尚未实现的检查项。
 - [go-mod-outdated](https://github.com/psampaz/go-mod-outdated) - 轻松找出 Go 项目的过期依赖。
 - [goast-viewer](https://github.com/yuroyoro/goast-viewer) - 基于 Web 的 Golang AST 可视化工具。
+- [gocondense](https://github.com/abemedia/gocondense) - 与 gofmt 兼容的格式化工具，能放得下时把多行结构压缩为单行。
 - [goimports](https://pkg.go.dev/golang.org/x/tools/cmd/goimports) - 自动修复（增删）Go import 的工具。
 - [golang-ifood-sdk](https://github.com/arxdsilva/golang-ifood-sdk) - iFood 的 API SDK。
 - [golangci-lint](https://github.com/golangci/golangci-lint) 快速的 Go linter 运行器。并行运行 linter、使用缓存、支持 `yaml` 配置、与主流 IDE 集成，并内置数十个 linter。
@@ -3809,6 +3828,7 @@ _使用 Go 编写的软件。_
 - [lwc](https://github.com/timdp/lwc) - UNIX wc 命令的实时更新版本。
 - [manssh](https://github.com/xwjdsh/manssh) - manssh 是一个命令行工具，用于轻松管理你的 ssh 别名配置。
 - [Mantil](https://github.com/mantil-io/mantil) - Go 专属框架，用于在 AWS 上构建无服务器应用，让你专注纯 Go 代码，基础设施交由 Mantil 处理。
+- [metricsd](https://github.com/0x524A/metricsd) - 轻量级指标采集器，内置插件体系，可推送至 Prometheus、Splunk HEC 与 HTTP JSON 端点。
 - [minikube](https://github.com/kubernetes/minikube) - 在本地运行 Kubernetes。
 - [Moby](https://github.com/moby/moby) - 面向容器生态的协作项目，用于组装基于容器的系统。
 - [Mora](https://github.com/emicklei/mora) - 用于访问 MongoDB 文档与元数据的 REST 服务器。
@@ -3831,6 +3851,7 @@ _使用 Go 编写的软件。_
 - [sigma](https://github.com/go-sigma/sigma) - OCI 原生容器镜像注册表，支持 OCI 原生产物、产物扫描、镜像构建等。
 - [skm](https://github.com/TimothyYe/skm) - SKM 是简单强大的 SSH 密钥管理器，帮你轻松管理多个 SSH 密钥！
 - [sortie](https://github.com/sortie-ai/sortie) - 把追踪器工单转为自主的编码智能体会话。
+- [Spinifex](https://github.com/mulgadc/spinifex) - 自托管、兼容 AWS 的云平台，为裸金属、边缘与本地基础设施提供 EC2、EBS、S3、VPC 与 IAM API。
 - [StatusOK](https://github.com/sanathp/statusok) - 监控你的网站与 REST API。当服务器宕机或响应时间超出预期时，通过 Slack、邮件通知你。
 - [tau](https://github.com/taubyte/tau) - 轻松构建云计算平台，具备无服务器 WebAssembly 函数、前端托管、CI/CD、对象存储、K/V 数据库与发布订阅消息等特性。
 - [terraform-provider-openapi](https://github.com/dikhan/terraform-provider-openapi) - Terraform provider 插件，可根据描述所暴露 API 定义的 OpenAPI 文档（原 swagger 文件）在运行时动态配置自身。
@@ -3887,6 +3908,7 @@ _使用 Go 编写的软件。_
 - [GoNB](https://github.com/janpfeifer/gonb) - 用 Jupyter Notebook 进行交互式 Go 编程（同样适用于 VSCode、Binder 与 Google 的 Colab）。
 - [GooseForum](https://github.com/leancodebox/GooseForum) - 用 Go、Vue 与 Tailwind CSS 构建的自托管论坛平台。
 - [Gor](https://github.com/buger/gor) - HTTP 流量复制工具，可实时把流量从生产环境重放到 stage/dev 环境。
+- [gotermfx](https://github.com/mohamedation/gotermfx) - 零依赖的终端动画 CLI，内置多种特效并提供简洁 API 供自定义动画。
 - [Guora](https://github.com/meloalright/guora) - 用 Go 编写的自托管类 Quora Web 应用。
 - [GURL](https://github.com/matveynator/gurl) - 当 CURL 说你的 SSL 库太旧时 —— 用 GURL。一个文件，零 SSL 依赖。
 - [hoofli](https://github.com/dnnrly/hoofli) - 从 Chrome 或 Firefox 的网络检查结果生成 PlantUML 图。
@@ -3922,6 +3944,7 @@ _使用 Go 编写的软件。_
 - [ScheduleGate](https://github.com/gjunqueira-sys/ScheduleGate) - DCMA 14 点进度评估命令行工具，支持 MS Project 的 Excel/CSV 导出。
 - [Seaweed File System](https://github.com/chrislusf/seaweedfs) - 快速、简单且可扩展的分布式文件系统，磁盘寻道为 O(1)。
 - [shell2http](https://github.com/msoap/shell2http) - 通过 HTTP 服务器执行 shell 命令（用于原型验证或远程控制）。
+- [SiteBrush](https://github.com/matveynator/sitebrush) - 保留现有网站、告别 WordPress：无需重构设计即可把网站转换为可编辑的静态 HTML。
 - [Snitch](https://github.com/lucasgomide/snitch) - 当有人通过 Tsuru 部署了应用时，轻松通知你的团队与众多工具。
 - [sonic](https://github.com/go-sonic/sonic) - Sonic 是一个 Go 博客平台。简单而强大。
 - [spotify-screensaver](https://github.com/benzjeremy/spotify-screensaver) - 面向 Spotify 的桌面屏保，带数字 OLED 时钟、canvas 音频可视化与 MPRIS 控制。
@@ -3989,8 +4012,7 @@ _发现新 Go 库的地方。_
 - [GopherCon Russia](https://www.gophercon-russia.ru) - 俄罗斯莫斯科。
 - [GopherCon Singapore](https://gophercon.sg) - 新加坡枫树商业城。
 - [GopherCon UK](https://www.gophercon.co.uk/) - 英国伦敦。
-- [GopherCon Vietnam](https://gophercon.vn/) - 越南胡志明市。
-- [GoWest Conference](https://www.gowestconf.com/) - 美国莱希。
+- [GoWest Conference](https://gowestconf.com/) - 美国莱希市。
 
 **[⬆ 回到顶部](#contents)**
 
@@ -4020,7 +4042,7 @@ _发现新 Go 库的地方。_
 ### 免费电子书
 
 - [A Go Developer's Notebook](https://leanpub.com/GoNotebook/read)
-- [An Introduction to Programming in Go](http://www.golang-book.com/)
+- [An Introduction to Programming in Go](https://web.archive.org/web/20231228173204/https://www.golang-book.com/books/intro)
 - [Build a blockchain from scratch in Go with gRPC](https://github.com/volodymyrprokopyuk/go-blockchain) - 使用 gRPC 从零有效学习并逐步构建区块链的入门与实用指南。
 - [Build Web Application with Golang](https://astaxie.gitbooks.io/build-web-application-with-golang/content/en/)
 - [Building Web Apps With Go](https://codegangsta.gitbooks.io/building-web-apps-with-go/content/)
@@ -4184,7 +4206,6 @@ _在这里添加你所在城市/国家的分会（请提交 **PR**）_
 - [Go Forum](https://forum.golangbridge.org) - 讨论 Go 的论坛。
 - [Go Projects](https://github.com/golang/go/wiki/Projects) - Go 社区 wiki 上的项目列表。
 - [Go Proverbs](https://go-proverbs.github.io/) - Rob Pike 的 Go 箴言。
-- [Go Report Card](https://goreportcard.com) - 给你的 Go 包打一张成绩单。
 - [go.dev](https://go.dev/) - Go 开发者的集散地。
 - [gocryforhelp](https://github.com/ninedraft/gocryforhelp) - 需要帮助的 Go 项目合集。是开启 Go 开源之路的好起点。
 - [Golang Developer Jobs](https://golangjob.xyz) - 专为 Golang 相关岗位提供的开发者职位。
@@ -4200,6 +4221,7 @@ _在这里添加你所在城市/国家的分会（请提交 **PR**）_
 - [Libs.tech](https://libs.tech/go) – 精彩的 Go 库与隐藏瑰宝。
 - [Made with Golang](https://madewithgolang.com/?ref=awesome-go)
 - [pkg.go.dev](https://pkg.go.dev/) - Go 开源包的文档。
+- [ReadyToTouch](https://github.com/readytotouch/readytotouch) - 开源清单：收录在生产环境使用 Go 的[公司](https://readytotouch.com/golang/companies)与[职位](https://readytotouch.com/golang/jobs)。
 - [studygolang](https://studygolang.com) - 中国的 studygolang 学习社区。
 - [Trending Go repositories on GitHub today](https://github.com/trending?l=go) - 寻找新 Go 库的好地方。
 - [TutorialEdge - Golang](https://tutorialedge.net/course/golang/)
@@ -4226,7 +4248,7 @@ _在这里添加你所在城市/国家的分会（请提交 **PR**）_
 - [Go Cheat Sheet](https://github.com/a8m/go-lang-cheat-sheet) - Go 参考速查卡。
 - [Go database/sql tutorial](http://go-database-sql.org/) - database/sql 入门。
 - [Go in 7 days](https://github.com/harrytran103/7_days_of_go) - 7 天学完 Go（面向 Node.js 开发者）。
-- [Go Language Tutorial](https://www.javatpoint.com/go-tutorial) - Go 语言教程。
+- [Go Language Tutorial](https://www.tpointtech.com/go-tutorial) - Go 语言教程。
 - [Go Tutorial](https://www.tutorialspoint.com/go/index.htm) - 学习 Go 编程。
 - [Go WebAssembly Tutorial - Building a Simple Calculator](https://tutorialedge.net/golang/go-webassembly-tutorial/)
 - [go-clean-template](https://github.com/evrone/go-clean-template) - 面向 Golang 服务的整洁架构模板。
@@ -4250,6 +4272,7 @@ _在这里添加你所在城市/国家的分会（请提交 **PR**）_
 - [Learning Go by examples](https://dev.to/aurelievache/learning-go-by-examples-introduction-448n) - 以具体应用为范例、按序学习 Golang 语言的系列文章。
 - [Microservices with Go](https://www.youtube.com/playlist?list=PLmD8u-IFdreyh6EUfevBcbiuCKzFk0EW_) - 深入探讨用 Go 构建微服务，涵盖 gRPC。
 - [package main](https://www.youtube.com/packagemain) - 关于 Go 编程的 YouTube 频道。
+- [Programming for Lovers](https://programmingforlovers.com) - 免费编程入门课程，围绕科学应用以 Go 语言跟练。
 - [Programming with Google Go](https://www.coursera.org/specializations/google-golang) - Coursera 专项课程，从零开始学习 Go。
 - [Scaling Go Applications](https://betterstack.com/community/guides/scaling-go/) - 关于在生产环境中构建、部署与扩展 Go 应用的一切。
 - [The world’s easiest introduction to WebAssembly with Golang](https://medium.com/@martinolsansky/webassembly-with-golang-is-fun-b243c0e34f02)
