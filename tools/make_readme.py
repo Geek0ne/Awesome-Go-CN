@@ -17,10 +17,17 @@ HEADER = """<a id="awesome-go"></a>
 # Awesome Go 中文版
 
 [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
-[![Last Commit](https://img.shields.io/github/last-commit/avelino/awesome-go)](https://github.com/avelino/awesome-go/commits/main)
+[![Stars](https://img.shields.io/github/stars/Geek0ne/Awesome-Go-CN?style=social)](https://github.com/Geek0ne/Awesome-Go-CN/stargazers)
+[![Forks](https://img.shields.io/github/forks/Geek0ne/Awesome-Go-CN?style=social)](https://github.com/Geek0ne/Awesome-Go-CN/forks)
+[![Last Commit](https://img.shields.io/github/last-commit/Geek0ne/Awesome-Go-CN)](https://github.com/Geek0ne/Awesome-Go-CN/commits/main)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/Geek0ne/Awesome-Go-CN/pulls)
 
 > **[Awesome Go](https://github.com/avelino/awesome-go) 的中文汉化版本** ——
-> 收录 Go 生态中优秀的库、框架与工具，共 **87 个分类、3200+ 条目**。
+> 收录 Go 生态中优秀的库、框架与工具，共 **84 个分类、3200+ 条目**，并持续与上游同步。
+
+覆盖 Web 框架、数据库与 ORM、并发与性能、微服务、云原生、AI 与机器学习等方向，
+可作为 **Golang 学习路线**、技术选型与日常开发的参考索引。
 
 ## 关于本项目
 
