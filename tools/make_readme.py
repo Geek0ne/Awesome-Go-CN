@@ -25,6 +25,8 @@ HEADER = """<a id="awesome-go"></a>
 
 > **[Awesome Go](https://github.com/avelino/awesome-go) 的中文汉化版本** ——
 > 收录 Go 生态中优秀的库、框架与工具，共 **84 个分类、3200+ 条目**，并持续与上游同步。
+>
+> **在线浏览**：[geek0ne.github.io/Awesome-Go-CN](https://geek0ne.github.io/Awesome-Go-CN/)（支持全文搜索，分类独立成页）
 
 覆盖 Web 框架、数据库与 ORM、并发与性能、微服务、云原生、AI 与机器学习等方向，
 可作为 **Golang 学习路线**、技术选型与日常开发的参考索引。

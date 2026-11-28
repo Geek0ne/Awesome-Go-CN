@@ -10,4 +10,7 @@ README_CN.md
 __pycache__/
 *.pyc
 
+# 静态站点构建产物（发布到 gh-pages 分支，main 不跟踪）
+site/
+
 # 注意：entry_translations.json 必须提交 —— 它是已译文的累积库，删了进度全丢
