@@ -55,6 +55,10 @@
   "name": "claude-code-go",
   "desc": "Go library for driving the Claude Code CLI non-interactive prompt surface from Go programs."
  },
+ "https://github.com/pmenglund/codex-sdk-go": {
+  "name": "codex-sdk-go",
+  "desc": "Go SDK for the OpenAI Codex app-server with streaming, approval callbacks, and structured output."
+ },
  "https://github.com/rhgs/crewai-go": {
   "name": "crewai-go",
   "desc": "Idiomatic Go port of CrewAI (multi-agent orchestration). Zero dependencies, stdlib only."
@@ -67,9 +71,17 @@
   "name": "dakera-go",
   "desc": "Official Go client SDK for the Dakera self-hosted agent memory server, providing typed interfaces for memory store/recall, session management, namespace operations, and decay configuration."
  },
+ "https://github.com/GeiserX/genieacs-mcp": {
+  "name": "genieacs-mcp",
+  "desc": "MCP server that lets AI assistants search and manage TR-069 routers, ONTs and other CPE devices through GenieACS."
+ },
  "https://github.com/firebase/genkit": {
   "name": "Genkit",
   "desc": "Framework created by Google for building AI-powered and agentic applications in idiomatic Go."
+ },
+ "https://github.com/tevfik/gleann": {
+  "name": "gleann",
+  "desc": "Local vector search engine, codebase intelligence graph, and persistent memory with MCP support."
  },
  "https://github.com/zendev-sh/goai": {
   "name": "goai",
@@ -83,6 +95,10 @@
   "name": "GoModel",
   "desc": "AI gateway exposing a unified OpenAI-compatible API across OpenAI, Anthropic, Gemini, Groq, xAI, Ollama and other providers, with routing, usage tracking, rate limits, and guardrails."
  },
+ "https://github.com/angelnicolasc/graymatter": {
+  "name": "graymatter",
+  "desc": "Local persistent memory layer and MCP server for AI agents with hybrid search, knowledge graph, and TUI."
+ },
  "https://github.com/hrygo/hotplex": {
   "name": "hotplex",
   "desc": "AI Agent runtime engine with long-lived sessions for Claude Code, OpenCode, pi-mono and other CLI AI tools. Provides full-duplex streaming, multi-platform integrations, and secure sandbox."
@@ -90,6 +106,10 @@
  "https://github.com/gojargo/jargo": {
   "name": "jargo",
   "desc": "Framework for building real-time voice AI agents over WebRTC, wiring speech-to-text, LLMs, and text-to-speech into a streaming pipeline."
+ },
+ "https://github.com/KafClaw/KafClaw": {
+  "name": "KafClaw",
+  "desc": "Agent runtime that connects AI agents through Kafka topics, with groups, an orchestrator, shared memory and skill routing."
  },
  "https://github.com/mochow13/keen-code": {
   "name": "keen-code",
@@ -118,6 +138,10 @@
  "https://github.com/mark3labs/mcp-go": {
   "name": "mcp-go",
   "desc": "Go implementation of the Model Context Protocol for building MCP servers and clients in Go."
+ },
+ "https://github.com/olgasafonova/miro-mcp-server": {
+  "name": "miro-mcp-server",
+  "desc": "MCP server that lets AI assistants read and edit Miro boards, including sticky notes, shapes, connectors, frames, and mind maps."
  },
  "https://github.com/jmorganca/ollama": {
   "name": "Ollama",
@@ -251,9 +275,9 @@
   "name": "authboss",
   "desc": "Modular authentication system for the web. It tries to remove as much boilerplate and \"hard things\" as possible so that each time you start a new web project in Go, you can plug it in, configure it, and start building your app without having to build an authentication system each time."
  },
- "https://github.com/go-authgate/authgate": {
-  "name": "authgate",
-  "desc": "A lightweight OAuth 2.0 Authorization Server supporting Device Authorization Grant ([RFC 8628](https://datatracker.ietf.org/doc/html/rfc8628)), Authorization Code Flow with PKCE ([RFC 6749](https://datatracker.ietf.org/doc/html/rfc6749) + [RFC 7636](https://datatracker.ietf.org/doc/html/rfc7636)), and Client Credentials Grant for machine-to-machine authentication."
+ "https://github.com/Authula/authula": {
+  "name": "authula",
+  "desc": "Authentication library and standalone auth server that can be embedded in a Go app or run as a service."
  },
  "https://github.com/essentialkaos/branca": {
   "name": "branca",
@@ -423,6 +447,10 @@
   "name": "cosmos-sdk",
   "desc": "A Framework for Building Public Blockchains in the Cosmos Ecosystem."
  },
+ "https://github.com/erpc/erpc": {
+  "name": "erpc",
+  "desc": "Fault-tolerant RPC proxy for EVM and Solana chains with caching, failover, hedging and rate limiting."
+ },
  "https://github.com/gnolang/gno": {
   "name": "gno",
   "desc": "A comprehensive smart contract suite built with Golang and Gnolang, a deterministic, purpose-built Go variant for blockchains."
@@ -454,6 +482,10 @@
  "https://github.com/pactus-project/pactus": {
   "name": "pactus",
   "desc": "A full-node implementation of the Pactus blockchain in Go."
+ },
+ "https://github.com/abkvme/seed-poet": {
+  "name": "seed-poet",
+  "desc": "BIP39 mnemonic generator that arranges 12 or 24-word seed phrases as rhyming couplets, with a JavaScript port that produces identical output."
  },
  "https://github.com/gagliardetto/solana-go": {
   "name": "solana-go",
@@ -523,10 +555,6 @@
   "name": "telegram-bot-api",
   "desc": "Simple and clean Telegram bot client."
  },
- "https://github.com/enetx/tg": {
-  "name": "TG",
-  "desc": "Telegram Bot Framework for Go."
- },
  "https://github.com/wabarc/wayback": {
   "name": "wayback",
   "desc": "A bot for Telegram, Mastodon, Slack, and other messaging platforms archives webpages."
@@ -567,13 +595,13 @@
   "name": "goyek",
   "desc": "Create build pipelines in Go."
  },
+ "https://github.com/chrismatix/grog": {
+  "name": "grog",
+  "desc": "Language-agnostic monorepo build tool with caching and parallel execution."
+ },
  "https://github.com/magefile/mage": {
   "name": "mage",
   "desc": "Mage is a make/rake-like build tool using Go."
- },
- "https://github.com/tj/mmake": {
-  "name": "mmake",
-  "desc": "Modern Make."
  },
  "https://github.com/tockins/realize": {
   "name": "realize",
@@ -618,10 +646,6 @@
  "https://github.com/charmbracelet/bubbletea": {
   "name": "bubbletea",
   "desc": "Go framework to build terminal apps, based on The Elm Architecture."
- },
- "https://github.com/arceus-7/chroma16": {
-  "name": "chroma16",
-  "desc": "Generate a harmonious 16-color terminal palette from a single seed color or string."
  },
  "https://github.com/alfiankan/crab-config-files-templating": {
   "name": "crab-config-files-templating",
@@ -929,7 +953,11 @@
  },
  "https://github.com/alecthomas/kingpin": {
   "name": "kingpin",
-  "desc": "Command line and flag parser supporting sub commands (superseded by `kong`; see below)."
+  "desc": "Command line and flag parser supporting sub commands (superseded by `kong`)."
+ },
+ "https://github.com/alecthomas/kong": {
+  "name": "kong",
+  "desc": "Command-line parser with support for arbitrarily complex command-line structures (successor to `kingpin`)."
  },
  "https://github.com/peterh/liner": {
   "name": "liner",
@@ -1231,10 +1259,6 @@
   "name": "konfig",
   "desc": "Composable, observable and performant config handling for Go for the distributed processing era."
  },
- "https://github.com/alecthomas/kong": {
-  "name": "kong",
-  "desc": "Command-line parser with support for arbitrarily complex command-line structures and additional sources of configuration such as YAML, JSON, TOML, etc (successor to `kingpin`)."
- },
  "https://github.com/nasermirzaei89/env": {
   "name": "nasermirzaei89/env",
   "desc": "Simple useful package for read environment variables."
@@ -1350,6 +1374,10 @@
  "https://github.com/woodpecker-ci/woodpecker": {
   "name": "woodpecker",
   "desc": "Woodpecker is a community fork of the Drone CI system."
+ },
+ "https://github.com/MustacheCase/zanadir": {
+  "name": "zanadir",
+  "desc": "Reports which security and quality checks a repository's CI is missing, and which cannot fail the build."
  },
  "https://github.com/napsy/go-css": {
   "name": "go-css",
@@ -1515,10 +1543,6 @@
   "name": "count-min-log",
   "desc": "Go implementation Count-Min-Log sketch: Approximately counting with approximate counters (Like Count-Min sketch but using less memory)."
  },
- "https://github.com/enetx/fsm": {
-  "name": "FSM",
-  "desc": "FSM for Go."
- },
  "https://github.com/cocoonspace/fsm": {
   "name": "fsm",
   "desc": "Finite-State Machine package."
@@ -1642,6 +1666,10 @@
  "https://github.com/zoumo/goset": {
   "name": "goset",
   "desc": "A useful Set collection implementation for Go."
+ },
+ "https://github.com/kastolars/readyset": {
+  "name": "readyset",
+  "desc": "Generic sets, including sets of records identified by a key, with an opt-in thread-safe variant."
  },
  "https://github.com/StudioSol/set": {
   "name": "set",
@@ -2093,7 +2121,7 @@
  },
  "https://github.com/lawzava/go-pg-migrate": {
   "name": "go-pg-migrate",
-  "desc": "CLI-friendly package for go-pg migrations management."
+  "desc": "PostgreSQL schema migrations for Go, with no dependencies outside the standard library."
  },
  "https://github.com/robinjoseph08/go-pg-migrations": {
   "name": "go-pg-migrations",
@@ -2395,6 +2423,10 @@
   "name": "cayley",
   "desc": "Graph database with support for multiple backends."
  },
+ "https://github.com/dal-go/dalgo": {
+  "name": "dalgo",
+  "desc": "Database abstraction layer with one API for records, queries and transactions across SQL and NoSQL backends, including Firestore, SQLite, filesystem and in-memory adapters."
+ },
  "https://github.com/viant/dsc": {
   "name": "dsc",
   "desc": "Datastore connectivity for SQL, NoSQL, structured files."
@@ -2647,9 +2679,17 @@
   "name": "goes",
   "desc": "Library to interact with Elasticsearch."
  },
+ "https://github.com/vcaesar/riot": {
+  "name": "riot",
+  "desc": "Simple and fast text and vector index engine."
+ },
  "https://github.com/skizzehq/skizze": {
   "name": "skizze",
   "desc": "A probabilistic data structure service and storage."
+ },
+ "https://github.com/vcaesar/zedsearch": {
+  "name": "zedsearch",
+  "desc": "Faster lightweight hybrid search engine with Elasticsearch-compatible ingestion APIs and an embedded web UI."
  },
  "https://github.com/sourcegraph/zoekt": {
   "name": "zoekt",
@@ -2839,6 +2879,10 @@
   "name": "flowgraph",
   "desc": "flow-based programming package."
  },
+ "https://github.com/dankomiocevic/ghoti": {
+  "name": "ghoti",
+  "desc": "Centralized server for shared state across distributed instances: rate limiters, leases, atomic counters and broadcast signals."
+ },
  "https://github.com/chrislusf/gleam": {
   "name": "gleam",
   "desc": "Fast and scalable distributed map/reduce system written in pure Go and Luajit, combining Go's high concurrency with Luajit's high performance, runs standalone or distributed."
@@ -3027,6 +3071,10 @@
   "name": "trpc-go",
   "desc": "The Go language implementation of tRPC, which is a pluggable, high-performance RPC framework."
  },
+ "https://github.com/Deln0r/ygo": {
+  "name": "ygo",
+  "desc": "Pure Go port of the Yjs CRDT, wire-compatible with JavaScript yjs clients."
+ },
  "https://github.com/skibish/ddns": {
   "name": "DDNS",
   "desc": "Personal DDNS client with Digital Ocean Networking DNS as backend."
@@ -3162,6 +3210,10 @@
  "https://github.com/krotik/ecal": {
   "name": "ecal",
   "desc": "A simple embeddable scripting language which supports concurrent event processing."
+ },
+ "https://github.com/hxkhan/evie": {
+  "name": "evie",
+  "desc": "Embeddable scripting language with classes, fibers and per-engine sandboxing."
  },
  "https://github.com/antonmedv/expr": {
   "name": "expr",
@@ -3359,6 +3411,10 @@
   "name": "gdu",
   "desc": "Disk usage analyzer with console interface."
  },
+ "https://github.com/abemedia/go-cabinet": {
+  "name": "go-cabinet",
+  "desc": "Read, write and extract Microsoft Cabinet (.cab) files, with MSZIP and LZX compression and io/fs support."
+ },
  "https://github.com/artonge/go-csv-tag": {
   "name": "go-csv-tag",
   "desc": "Load csv file using tag."
@@ -3467,6 +3523,10 @@
   "name": "bybit-go",
   "desc": "Go client for Bybit V5 API with HMAC/RSA authentication, WebSocket streams, demo trading, and TradFi instruments."
  },
+ "https://github.com/osauer/canary": {
+  "name": "canary",
+  "desc": "Clean-room client for the Interactive Brokers TWS socket protocol, in pkg/ibkr."
+ },
  "https://github.com/wildsurfer/cnn-fear-and-greed-parse": {
   "name": "cnn-fear-and-greed-parse",
   "desc": "Client for CNN's Fear & Greed Index with the seven component indicators and about a year of daily history."
@@ -3559,6 +3619,10 @@
   "name": "okx-go",
   "desc": "Go client for OKX v5 API with 335 REST endpoints, 53 WebSocket channels, generics support and auto-reconnect."
  },
+ "https://github.com/carvalab/openbymadata": {
+  "name": "openbymadata",
+  "desc": "Client for the BYMA (Buenos Aires stock exchange) Open Data API with stocks, CEDEARs, bonds, options, quotes and historical OHLCV."
+ },
  "https://github.com/i25959341/orderbook": {
   "name": "orderbook",
   "desc": "Matching Engine for Limit Order Book in Golang."
@@ -3627,6 +3691,10 @@
   "name": "gbind",
   "desc": "Bind data to any Go value. Can use built-in and custom expression binding capabilities; supports data validation"
  },
+ "https://github.com/donseba/go-form": {
+  "name": "go-form",
+  "desc": "Render HTML forms from Go structs with struct tags, bind and validate submissions."
+ },
  "https://github.com/gorilla/csrf": {
   "name": "gorilla/csrf",
   "desc": "CSRF protection for Go web applications & services."
@@ -3666,10 +3734,6 @@
  "https://github.com/koss-null/FuncFrog": {
   "name": "FuncFrog",
   "desc": "Functional helpers library providing Map, Filter, Reduce and other stream operations on generic slices Go1.18+ with lazy evaluation and error handling mechanisms."
- },
- "https://github.com/enetx/g": {
-  "name": "g",
-  "desc": "Functional programming framework for Go."
  },
  "https://github.com/BooleanCat/go-functional": {
   "name": "go-functional",
@@ -3970,6 +4034,10 @@
  "https://github.com/gopherjs/gopherjs": {
   "name": "gopherjs",
   "desc": "Compiler from Go to JavaScript."
+ },
+ "https://github.com/Yiming1997/agilePool": {
+  "name": "agilePool",
+  "desc": "Goroutine pool with adaptive worker scaling, bounded concurrency, and overflow task buffering."
  },
  "https://github.com/kyuff/anchor": {
   "name": "anchor",
@@ -4315,6 +4383,10 @@
   "name": "arduino-cli",
   "desc": "Official Arduino CLI and library. Can run standalone, or be incorporated into larger Go projects."
  },
+ "https://github.com/chicks-net/ctm": {
+  "name": "ctm",
+  "desc": "Control Time Machines Corp. PoE network clocks from the command line: status, timers, colors, and brightness over UDP."
+ },
  "https://github.com/ziutek/emgo": {
   "name": "emgo",
   "desc": "Go-like language for programming embedded systems (e.g. STM32 MCU)."
@@ -4413,7 +4485,7 @@
  },
  "https://github.com/kolesa-team/go-webp": {
   "name": "go-webp",
-  "desc": "Library for encode and decode webp pictures, using libwebp."
+  "desc": "Pure Go WebP encoder and decoder (lossy, lossless, alpha) with SIMD for amd64 and arm64."
  },
  "https://github.com/hybridgroup/gocv": {
   "name": "gocv",
@@ -4802,6 +4874,10 @@
  "https://github.com/Qntfy/kazaam": {
   "name": "kazaam",
   "desc": "API for arbitrary transformation of JSON documents."
+ },
+ "https://github.com/qdxiao/llmjsonrepair": {
+  "name": "llmjsonrepair",
+  "desc": "Repairs malformed or truncated JSON from large language models."
  },
  "https://github.com/mickep76/mapslice-json": {
   "name": "mapslice-json",
@@ -5327,6 +5403,10 @@
   "name": "broker",
   "desc": "Production-grade messaging abstraction with a unified API for various brokers and built-in OpenTelemetry integration."
  },
+ "https://github.com/korableg/bus": {
+  "name": "bus",
+  "desc": "Kafka event bus framework with protobuf-typed producer and consumer groups, retries, batch handlers and automatic offset commits."
+ },
  "https://github.com/mustafaturan/bus": {
   "name": "Bus",
   "desc": "Minimalist message bus implementation for internal communication."
@@ -5415,6 +5495,10 @@
   "name": "golongpoll",
   "desc": "HTTP longpoll server library that makes web pub-sub simple."
  },
+ "https://github.com/kirimatt/goncordia": {
+  "name": "goncordia",
+  "desc": "Background job queue on the database you already use (Postgres, MySQL, SQLite, MongoDB, Redis and more), with transactional enqueue and typed futures."
+ },
  "https://github.com/Terry-Mao/gopush-cluster": {
   "name": "gopush-cluster",
   "desc": "gopush-cluster is a go push server cluster."
@@ -5446,6 +5530,10 @@
  "https://github.com/socifi/jazz": {
   "name": "jazz",
   "desc": "A simple RabbitMQ abstraction layer for queue administration and publishing and consuming of messages."
+ },
+ "https://github.com/KafScale/platform": {
+  "name": "KafScale",
+  "desc": "Kafka-compatible streaming platform with stateless brokers that store data in S3."
  },
  "https://github.com/rafaelaugustos/kiln": {
   "name": "kiln",
@@ -5671,6 +5759,10 @@
   "name": "parsley",
   "desc": "A flexible and modular reflection-based DI library with advanced features like scoped contexts and proxy generation, designed for large-scale Go applications."
  },
+ "https://github.com/xraph/vessel": {
+  "name": "vessel",
+  "desc": "Generics-based dependency injection container with constructor injection, value groups, scopes and service lifecycle management."
+ },
  "https://github.com/Fs02/wire": {
   "name": "wire",
   "desc": "Strict Runtime Dependency Injection for Golang."
@@ -5706,6 +5798,10 @@
  "https://github.com/vahiiiid/go-rest-api-boilerplate": {
   "name": "go-rest-api-boilerplate",
   "desc": "AI-friendly, production-ready Go REST API boilerplate with clean architecture, JWT authentication, RBAC, PostgreSQL, Docker hot-reload, and Swagger documentation."
+ },
+ "https://github.com/antoniopaya22/go-rest-template": {
+  "name": "go-rest-template",
+  "desc": "REST API template with chi, an OpenAPI 3.1 contract, JWT authentication, PostgreSQL or SQLite, and an init tool that removes the features you do not need."
  },
  "https://github.com/zitryss/go-sample": {
   "name": "go-sample",
@@ -5874,6 +5970,10 @@
  "https://github.com/pioz/faker": {
   "name": "faker",
   "desc": "Random fake data and struct generator for Go."
+ },
+ "https://github.com/larvit/fejkdata": {
+  "name": "fejkdata",
+  "desc": "CLI and library that render fake test data from JSON templates, with related values that match."
  },
  "https://github.com/go-ffmt/ffmt": {
   "name": "ffmt",
@@ -6199,6 +6299,10 @@
   "name": "go-pinyin",
   "desc": "CN Hanzi to Hanyu Pinyin converter."
  },
+ "https://github.com/donseba/go-translator": {
+  "name": "go-translator",
+  "desc": "Gettext PO catalogues with plural forms, contexts and html/template helpers."
+ },
  "https://github.com/saleh-rahimzadeh/go-words": {
   "name": "go-words",
   "desc": "A words table and text resource library for Golang projects."
@@ -6379,6 +6483,10 @@
   "name": "go-powerdns",
   "desc": "PowerDNS API bindings for Golang."
  },
+ "https://github.com/sshaplygin/go-socket.io": {
+  "name": "go-socket.io",
+  "desc": "Socket.IO server and client with namespaces, rooms and acknowledgements, for socket.io-client 1.x and 2.x."
+ },
  "https://github.com/lampctl/go-sse": {
   "name": "go-sse",
   "desc": "Go client and server implementation of HTML server-sent events."
@@ -6390,6 +6498,10 @@
  "https://github.com/osrg/gobgp": {
   "name": "gobgp",
   "desc": "BGP implemented in the Go Programming Language."
+ },
+ "https://github.com/saromanov/godownload": {
+  "name": "godownload",
+  "desc": "Resumable, multi-segment download manager with checksum verification, mirrors and HuggingFace model support."
  },
  "https://github.com/google/gopacket": {
   "name": "gopacket",
@@ -6603,6 +6715,10 @@
   "name": "azuretls-client",
   "desc": "An easy-to-use HTTP client 100% in Go to spoof TLS/JA3 and HTTP2 fingerprint."
  },
+ "https://github.com/yermakovsa/failnext": {
+  "name": "failnext",
+  "desc": "HTTP transport for client-side failover across priority-ordered endpoints."
+ },
  "https://github.com/opus-domini/fast-shot": {
   "name": "fast-shot",
   "desc": "Hit your API targets with rapid-fire precision using Go's fastest and simple HTTP Client."
@@ -6690,10 +6806,6 @@
  "https://github.com/dghubble/sling": {
   "name": "sling",
   "desc": "Sling is a Go HTTP client library for creating and sending API requests."
- },
- "https://github.com/enetx/surf": {
-  "name": "surf",
-  "desc": "Advanced HTTP client with HTTP/1.1, HTTP/2, HTTP/3 (QUIC), SOCKS5 proxy support and browser-grade TLS fingerprinting."
  },
  "https://github.com/bogdanfinn/tls-client": {
   "name": "tls-client",
@@ -7015,6 +7127,10 @@
   "name": "calendarheatmap",
   "desc": "Calendar heatmap in plain Go inspired by Github contribution activity."
  },
+ "https://github.com/capillariesio/capigraph": {
+  "name": "capigraph",
+  "desc": "Go library for visualizing DAGs using Sugiyama-style (layered, hierarchical) technique."
+ },
  "https://github.com/vdobler/chart": {
   "name": "chart",
   "desc": "Simple Chart Plotting library for Go. Supports many graphs types."
@@ -7114,10 +7230,6 @@
  "https://github.com/MatProGo-dev/MatProInterface.go": {
   "name": "MatProInterface.go",
   "desc": "MatProInterface.go is an open source package for defining mathematical programs (e.g., convex optimization problems) in Go."
- },
- "https://github.com/Arceus-7/matrix": {
-  "name": "matrix",
-  "desc": "A clean, generic, zero-dependency matrix math package for Go with support for arithmetic, decompositions, and linear system solving."
  },
  "https://github.com/ChristopherRabotin/ode": {
   "name": "ode",
@@ -7271,6 +7383,10 @@
   "name": "dotlock",
   "desc": "Encrypted .env vault manager with interactive TUI for managing secrets across multiple environments and profiles."
  },
+ "https://github.com/nao1215/embargo": {
+  "name": "embargo",
+  "desc": "Detect and mask personal data, payment data and secrets in Go logs, errors and traces."
+ },
  "https://github.com/bobg/encid": {
   "name": "encid",
   "desc": "Encode and decode encrypted integer IDs."
@@ -7290,6 +7406,10 @@
  "https://github.com/djadmin/fort": {
   "name": "fort",
   "desc": "Audits macOS security settings across 16 checks, reports a score, and fixes issues where it safely can. Single binary, installable via Homebrew."
+ },
+ "https://github.com/gmrtd/gmrtd": {
+  "name": "gmrtd",
+  "desc": "Library for reading and verifying ePassports and ID cards (ICAO Doc 9303) over NFC, including PACE/BAC access control and passive, active and chip authentication."
  },
  "https://github.com/m1/go-generate-password": {
   "name": "go-generate-password",
@@ -7334,6 +7454,10 @@
  "https://github.com/avahidi/interpol": {
   "name": "Interpol",
   "desc": "Rule-based data generator for fuzzing and penetration testing."
+ },
+ "https://github.com/everanium/itb": {
+  "name": "ITB",
+  "desc": "Experimental symmetric cipher construction with Lean 4 formal proofs of its design."
  },
  "https://github.com/nilpoona/leakhound": {
   "name": "leakhound",
@@ -7406,6 +7530,10 @@
  "https://github.com/bitfield/qrand": {
   "name": "qrand",
   "desc": "Client for the ANU Quantum Numbers (AQN) API, providing quantum-mechanically secure random data."
+ },
+ "https://github.com/sara-star-quant/Quantum-Go": {
+  "name": "Quantum-Go",
+  "desc": "Post-quantum encrypted tunnels over TCP and UDP using a hybrid ML-KEM-1024 and X25519 handshake."
  },
  "https://github.com/Hossiy21/razify": {
   "name": "Razify",
@@ -7631,6 +7759,10 @@
   "name": "goshs",
   "desc": "SimpleHTTPServer replacement with file upload/download, WebDAV, SFTP, SMB, TLS, authentication, and share links."
  },
+ "https://github.com/sun-praise/hugo-admin": {
+  "name": "Hugo Admin",
+  "desc": "Self-hosted web admin interface for Hugo static sites with a Markdown editor, dev-server control, full-text search, theme management and gRPC-based plugins."
+ },
  "https://github.com/starwalkn/kono": {
   "name": "Kono",
   "desc": "lightweight extendable API Gateway in Go - parallel fan-out, flexible aggregation, and zero configuration magic."
@@ -7758,6 +7890,10 @@
  "https://github.com/valyala/fasttemplate": {
   "name": "fasttemplate",
   "desc": "Simple and fast template engine. Substitutes template placeholders up to 10x faster than [text/template](https://golang.org/pkg/text/template/)."
+ },
+ "https://github.com/donseba/go-partial": {
+  "name": "go-partial",
+  "desc": "Render full pages or targeted partials from one html/template tree, for htmx, Turbo and Unpoly."
  },
  "https://www.gomponents.com": {
   "name": "gomponents",
@@ -8122,6 +8258,10 @@
  "https://github.com/posener/wstest": {
   "name": "wstest",
   "desc": "Websocket client for unit-testing a websocket http.Handler."
+ },
+ "https://github.com/sergiught/auth0-mock": {
+  "name": "auth0-mock",
+  "desc": "Mock Auth0 server for tests and local development, with signed JWTs, OIDC login flows and the Management API."
  },
  "https://github.com/maxbrunsfeld/counterfeiter": {
   "name": "counterfeiter",
@@ -8947,6 +9087,10 @@
   "name": "smite",
   "desc": "Go package to wraps access to the Smite game API."
  },
+ "https://github.com/User0856/snaprender-go": {
+  "name": "snaprender-go",
+  "desc": "Go client for the SnapRender screenshot API."
+ },
  "https://github.com/BoxBoxJason/sonarqube-client-go": {
   "name": "sonarqube-client-go",
   "desc": "Go client library and command-line client for the SonarQube Web API."
@@ -9258,6 +9402,10 @@
  "https://github.com/mozillazg/go-httpheader": {
   "name": "go-httpheader",
   "desc": "Go library for encoding structs into Header fields."
+ },
+ "https://github.com/donseba/go-importmap": {
+  "name": "go-importmap",
+  "desc": "Generate import maps and stylesheet tags for Go templates from CDN packages, with optional vendoring."
  },
  "https://github.com/karl-cardenas-coding/go-lambda-cleanup": {
   "name": "go-lambda-cleanup",
@@ -9743,6 +9891,10 @@
   "name": "toolbox",
   "desc": "Slice, map, multimap, struct, function, data conversion utilities. Service router, macro evaluator, tokenizer."
  },
+ "https://github.com/yurirocha15/topic": {
+  "name": "topic",
+  "desc": "Top-like terminal monitor for containers that shows CPU, memory, GPU and process usage against the container's cgroup limits."
+ },
  "https://github.com/esemplastic/unis": {
   "name": "UNIS",
   "desc": "Common Architecture™ for String Utilities in Go."
@@ -9887,6 +10039,10 @@
   "name": "ozzo-validation",
   "desc": "Supports validation of various data types (structs, strings, maps, slices, etc.) with configurable and extensible validation rules specified in usual code constructs instead of struct tags."
  },
+ "https://github.com/yashx/shak": {
+  "name": "shak",
+  "desc": "Type-safe validation built from generic, composable rule functions, without reflection or struct tags."
+ },
  "https://github.com/gookit/validate": {
   "name": "validate",
   "desc": "Go package for data validation and filtering. support validate Map, Struct, Request(Form, JSON, url.Values, Uploaded Files) data and more features."
@@ -9938,10 +10094,6 @@
  "https://github.com/gabyx/githooks": {
   "name": "githooks",
   "desc": "Per-repo and shared Git hooks with version control and auto update."
- },
- "https://github.com/Omibranch/gitty": {
-  "name": "gitty",
-  "desc": "Single-binary Git/GitHub CLI that replaces add→commit→push with one command; human-readable syntax, no external dependencies."
  },
  "https://github.com/go-git/go-git": {
   "name": "go-git",
@@ -10019,6 +10171,10 @@
   "name": "rtspeek",
   "desc": "Library and CLI for probing RTSP streams and reporting reachability, latency, codecs, and resolutions."
  },
+ "https://github.com/kianelbo/subgo": {
+  "name": "subgo",
+  "desc": "Library and CLI for working with subtitles (.srt, .ass, .webvtt, etc.)."
+ },
  "https://github.com/korandiz/v4l": {
   "name": "v4l",
   "desc": "Video capture library for Linux, written in Go."
@@ -10042,6 +10198,10 @@
  "https://github.com/beego/beego": {
   "name": "Beego",
   "desc": "beego is an open-source, high-performance web framework for the Go programming language."
+ },
+ "https://github.com/piotr-nierobisz/BunGo": {
+  "name": "BunGo",
+  "desc": "Full-stack framework pairing Go handlers with React (JSX/TSX) views compiled by an embedded esbuild, with no Node.js toolchain required."
  },
  "https://confetti-framework.github.io/docs/": {
   "name": "Confetti Framework",
@@ -10299,6 +10459,10 @@
   "name": "alien",
   "desc": "Lightweight and fast http router from outer space."
  },
+ "https://github.com/vroomy/apex": {
+  "name": "apex",
+  "desc": "High-performance, zero-allocation HTTP router with trie-based routing and SIMD-accelerated path matching."
+ },
  "https://github.com/GuilhermeCaruso/bellt": {
   "name": "bellt",
   "desc": "A simple Go HTTP router."
@@ -10330,6 +10494,10 @@
  "https://github.com/coregx/fursy": {
   "name": "fursy",
   "desc": "HTTP router with type-safe generic handlers, automatic OpenAPI 3.1 generation from code, and RFC 9457 error responses."
+ },
+ "https://github.com/donseba/go-router": {
+  "name": "go-router",
+  "desc": "Router on top of net/http's ServeMux with named routes, groups, mounts, host routing and middleware."
  },
  "https://github.com/bmf-san/goblin": {
   "name": "goblin",
@@ -10479,9 +10647,9 @@
   "name": "Cadence-client",
   "desc": "A framework for authoring workflows and activities running on top of the Cadence orchestration engine made by Uber."
  },
- "https://github.com/dagu-go/dagu": {
+ "https://github.com/dagucloud/dagu": {
   "name": "Dagu",
-  "desc": "No-code workflow executor. it executes DAGs defined in a simple YAML format."
+  "desc": "Workflow engine that runs DAGs of commands, containers, and HTTP calls defined in YAML."
  },
  "https://github.com/agenticenv/durable-go": {
   "name": "durable-go",
@@ -10963,10 +11131,6 @@
   "name": "decompose",
   "desc": "tool to generate and process Docker containers connections graphs."
  },
- "https://github.com/us/den": {
-  "name": "Den",
-  "desc": "Self-hosted sandbox runtime for AI agents. Open-source E2B alternative."
- },
  "https://github.com/centerorbit/depcharge": {
   "name": "DepCharge",
   "desc": "Helps orchestrating the execution of commands across the many dependencies in larger projects."
@@ -11046,6 +11210,10 @@
  "https://github.com/akomyagin/gitl": {
   "name": "gitl",
   "desc": "AI review of git commit ranges with risk scoring (low/medium/high), changelog generation, and multi-repo activity digest. GitHub Action included."
+ },
+ "https://github.com/glsec/glsec": {
+  "name": "glsec",
+  "desc": "Static security linter for GitLab CI/CD pipelines (.gitlab-ci.yml)."
  },
  "https://github.com/go-furnace/go-furnace": {
   "name": "go-furnace",
@@ -11219,6 +11387,10 @@
   "name": "mq-studio",
   "desc": "Cross-platform desktop client for managing and monitoring RocketMQ, RabbitMQ, Kafka, Pulsar, Redis Stream, MQTT, NATS, and ActiveMQ clusters."
  },
+ "https://github.com/ccfos/nightingale": {
+  "name": "nightingale",
+  "desc": "Self-hosted monitoring and alerting platform for metrics, logs, and databases."
+ },
  "https://github.com/ostrost/ostent": {
   "name": "ostent",
   "desc": "collects and displays system metrics and optionally relays to Graphite and/or InfluxDB."
@@ -11226,6 +11398,10 @@
  "https://github.com/mitchellh/packer": {
   "name": "Packer",
   "desc": "Packer is a tool for creating identical machine images for multiple platforms from a single source configuration."
+ },
+ "https://github.com/jwminton/pattyGraph": {
+  "name": "pattyGraph",
+  "desc": "Real-time NGINX log analyzer with an interactive TUI and JSONL output."
  },
  "https://github.com/bengadbois/pewpew": {
   "name": "Pewpew",
@@ -11458,6 +11634,10 @@
  "https://github.com/Sioro-Neoku/go-peerflix": {
   "name": "go-peerflix",
   "desc": "Video streaming torrent client."
+ },
+ "https://github.com/apeironlab/go-smart-proxy": {
+  "name": "go-smart-proxy",
+  "desc": "Local HTTP and SOCKS5 proxy that routes by network, destination rules and proxy chains, built for working behind NTLM proxies."
  },
  "https://goblin.run": {
   "name": "goblin",
@@ -12402,10 +12582,6 @@
  "https://github.com/ninedraft/gocryforhelp": {
   "name": "gocryforhelp",
   "desc": "Collection of Go projects that needs help. Good place to start your open-source way in Go."
- },
- "https://golangjob.xyz": {
-  "name": "Golang Developer Jobs",
-  "desc": "Developer Jobs exclusively for Golang related Roles."
  },
  "https://golangnews.com": {
   "name": "Golang News",

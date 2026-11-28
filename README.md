@@ -34,7 +34,6 @@
 ---
 
 <a id="contents"></a>
-<a id="contents"></a>
 ## 目录
 
 <details>
@@ -223,15 +222,20 @@ _用于构建 AI 应用的库。_
 - [chromem-go](https://github.com/philippgille/chromem-go) - 面向 Go 的可嵌入式向量数据库，接口类似 Chroma，且零第三方依赖。内存存储，可选持久化。
 - [clai](https://github.com/baalimago/clai) - 专注终端工作流的智能体框架，遵循 UNIX 原则，零外部依赖，适合脚本化/原型化智能体应用与工程实践。
 - [claude-code-go](https://github.com/lancekrogers/claude-code-go) - Go 库，可从 Go 程序中以非交互方式驱动 Claude Code CLI 的提示词接口。
+- [codex-sdk-go](https://github.com/pmenglund/codex-sdk-go) - OpenAI Codex app-server 的 Go SDK，支持流式输出、审批回调与结构化输出。
 - [crewai-go](https://github.com/rhgs/crewai-go) - CrewAI 的惯用 Go 移植版（多智能体编排）。零依赖，仅用标准库。
 - [Cynative](https://github.com/cynative/cynative) - 用于在 Go 中构建安全工程 AI 智能体的框架。默认只读、内置沙箱，并提供面向 AWS、GCP、Azure、K8s、GitHub 与 GitLab 深度调研的 45 个智能体蓝图。
 - [dakera-go](https://github.com/dakera-ai/dakera-go) - Dakera 自托管智能体记忆服务器的官方 Go 客户端 SDK，为记忆存取、会话管理、命名空间操作与衰减配置提供类型化接口。
+- [genieacs-mcp](https://github.com/GeiserX/genieacs-mcp) - MCP 服务器，让 AI 助手可通过 GenieACS 搜索与管理 TR-069 路由器、ONT 及其他 CPE 设备。
 - [Genkit](https://github.com/firebase/genkit) - Google 出品的框架，用于以地道的 Go 构建 AI 驱动与智能体应用。
+- [gleann](https://github.com/tevfik/gleann) - 本地向量检索引擎、代码库智能图谱与持久化记忆，支持 MCP。
 - [goai](https://github.com/zendev-sh/goai) - 用于构建 AI 应用的 Go SDK。一个 SDK 接入 20+ 服务商。灵感源自 Vercel AI SDK。
 - [golem](https://github.com/abubakarsiddik31/golem) - 用于构建可靠 AI 智能体的框架，支持类型化依赖、零外部依赖与原生 MCP。
 - [GoModel](https://github.com/ENTERPILOT/GoModel) - AI 网关，为 OpenAI、Anthropic、Gemini、Groq、xAI、Ollama 等服务商提供统一的 OpenAI 兼容 API，并支持路由、用量追踪、限流与护栏。
+- [graymatter](https://github.com/angelnicolasc/graymatter) - 面向 AI 智能体的本地持久化记忆层与 MCP 服务器，具备混合检索、知识图谱与 TUI。
 - [hotplex](https://github.com/hrygo/hotplex) - AI Agent 运行时引擎，为 Claude Code、OpenCode、pi-mono 等 CLI AI 工具提供长生命周期会话。支持全双工流式输出、多平台集成与安全沙箱。
 - [jargo](https://github.com/gojargo/jargo) - 用于在 WebRTC 之上构建实时语音 AI 智能体的框架，将语音转文本、LLM 与文本转语音串联成流式管线。
+- [KafClaw](https://github.com/KafClaw/KafClaw) - 通过 Kafka 主题连接 AI 智能体的运行时，具备分组、编排器、共享内存与技能路由。
 - [keen-code](https://github.com/mochow13/keen-code) - 上下文高效的终端 AI 编码智能体。与服务商无关，支持 MCP、Agent Skills、子智能体等，并内置简洁直观的 TUI。
 - [langchaingo](https://github.com/tmc/langchaingo) - LangChainGo 是一个用于开发语言模型驱动应用的框架。
 - [langgraphgo](https://github.com/smallnest/langgraphgo) - 用于在 LLM 之上构建有状态多 Actor 应用的 Go 库，基于 LangGraph 理念，内置大量开箱即用的 Agent 架构。
@@ -239,6 +243,7 @@ _用于构建 AI 应用的库。_
 - [LocalAI](https://github.com/mudler/LocalAI) - 开源的 OpenAI 替代方案，可自托管 AI 模型。
 - [localaik](https://github.com/harshaneel/localaik) - 以 LocalStack 风格在本地模拟 OpenAI 与 Gemini API；单个 Docker 容器，基于 llama.cpp + Gemma 3 后端。
 - [mcp-go](https://github.com/mark3labs/mcp-go) - Model Context Protocol 的 Go 实现，用于在 Go 中构建 MCP 服务器与客户端。
+- [miro-mcp-server](https://github.com/olgasafonova/miro-mcp-server) - MCP 服务器，让 AI 助手可读取与编辑 Miro 看板，包括便签、形状、连接线、框架与思维导图。
 - [Ollama](https://github.com/jmorganca/ollama) - 在本地运行大语言模型。
 - [OllamaFarm](https://github.com/presbrey/ollamafarm) - 管理、负载均衡与故障转移 Ollama 实例组。
 - [otellix](https://github.com/oluwajubelo1/otellix) - OpenTelemetry 原生的 LLM 可观测性与预算护栏，面向成本受限的生产环境。
@@ -288,7 +293,7 @@ _用于处理音频与音乐的库。_
 _用于实现认证与授权的库。_
 
 - [authboss](https://github.com/volatiletech/authboss) - 面向 Web 的模块化认证系统。它尽可能剔除样板代码与「困难问题」，这样每次在 Go 中开启新的 Web 项目时，只需接入、配置即可开始开发应用，而不必每次都重新构建一套认证系统。
-- [authgate](https://github.com/go-authgate/authgate) - 轻量级 OAuth 2.0 授权服务器，支持设备授权许可（[RFC 8628](https://datatracker.ietf.org/doc/html/rfc8628)）、带 PKCE 的授权码流程（[RFC 6749](https://datatracker.ietf.org/doc/html/rfc6749) + [RFC 7636](https://datatracker.ietf.org/doc/html/rfc7636)），以及用于机器对机器认证的客户端凭据模式。
+- [authula](https://github.com/Authula/authula) - 认证库与独立认证服务器，可嵌入 Go 应用，也可作为服务运行。
 - [branca](https://github.com/essentialkaos/branca) - 面向 Golang 1.15+ 的 branca 令牌[规范实现](https://github.com/tuupola/branca-spec)。
 - [casbin](https://github.com/hsluoyz/casbin) - 授权库，支持 ACL、RBAC、ABAC 等访问控制模型。
 - [cookiestxt](https://github.com/mengzhuo/cookiestxt) - 提供 cookies.txt 文件格式的解析器。
@@ -339,6 +344,7 @@ _用于开发区块链的工具。_
 
 - [cometbft](https://github.com/cometbft/cometbft) - 分布式的拜占庭容错确定性状态机复制引擎。它是 Tendermint Core 的分支，并实现了 Tendermint 共识算法。
 - [cosmos-sdk](https://github.com/cosmos/cosmos-sdk) - 用于在 Cosmos 生态中构建公链的框架。
+- [erpc](https://github.com/erpc/erpc) - 面向 EVM 与 Solana 链的容错 RPC 代理，具备缓存、故障转移、对冲请求与限流。
 - [gno](https://github.com/gnolang/gno) - 使用 Golang 与 Gnolang（专为区块链打造的确定性 Go 变体）构建的全能智能合约套件。
 - [go-ethereum](https://github.com/ethereum/go-ethereum) - 以太坊协议的官方 Go 实现。
 - [gosemble](https://github.com/LimeChain/gosemble) - 基于 Go 的框架，用于构建兼容 Polkadot/Substrate 的运行时。
@@ -347,6 +353,7 @@ _用于开发区块链的工具。_
 - [lnd](https://github.com/lightningnetwork/lnd) - 闪电网络节点的完整实现。
 - [nview](https://github.com/blinklabs-io/nview) - Cardano 节点的本地监控工具。它是一个 TUI（终端用户界面），设计为适配大多数屏幕尺寸。
 - [pactus](https://github.com/pactus-project/pactus) - 用 Go 实现的 Pactus 区块链全节点。
+- [seed-poet](https://github.com/abkvme/seed-poet) - BIP39 助记词生成器，把 12 或 24 个单词的种子短语编排成押韵对句，并提供输出一致的 JavaScript 移植版。
 - [solana-go](https://github.com/gagliardetto/solana-go) - 用于对接 Solana JSON RPC 与 WebSocket 接口的 Go 库。
 - [tendermint](https://github.com/tendermint/tendermint) - 高性能中间件，可将任意编程语言编写的状态机转换为基于 Tendermint 共识与区块链协议的拜占庭容错复制状态机。
 - [tronlib](https://github.com/kslamph/tronlib) - 功能完备、可用于生产环境的 Go SDK，用于与 TRON 区块链交互，并支持 TRC20 代币。
@@ -372,7 +379,6 @@ _用于开发和运行机器人的库。_
 - [teleflow](https://github.com/kslamph/teleflow) - 简单且类型安全的 Telegram 机器人框架，具备流畅的流程编排与自动状态管理。
 - [telego](https://github.com/mymmrac/telego) - 面向 Golang 的 Telegram Bot API 库，完整实现一对一 API。
 - [telegram-bot-api](https://github.com/go-telegram-bot-api/telegram-bot-api) - 简单干净的 Telegram 机器人客户端。
-- [TG](https://github.com/enetx/tg) - 面向 Go 的 Telegram 机器人框架。
 - [wayback](https://github.com/wabarc/wayback) - 一个可归档网页的机器人，支持 Telegram、Mastodon、Slack 及其他消息平台。
 - [Wisp](https://github.com/wisp-trading/wisp) - 面向 Go 的事件驱动交易框架。支持现货、永续合约与预测市场，并支持多交易所（Bybit、Hyperliquid、Polymarket）。
 - [ymsdk](https://github.com/rekurt/ymsdk) - Yandex Messenger Bot API 的 Go SDK，具备类型安全模型、自动重试与限流处理。
@@ -391,8 +397,8 @@ _有助于构建自动化的库与工具。_
 - [gilbert](https://go-gilbert.github.io) - 面向 Go 项目的构建系统与任务运行器。
 - [gob](https://github.com/kcmvp/gob) - 类 [Gradle](https://docs.gradle.org/)/[Maven](https://maven.apache.org/) 的 Go 项目构建工具。
 - [goyek](https://github.com/goyek/goyek) - 用 Go 创建构建流水线。
+- [grog](https://github.com/chrismatix/grog) - 语言无关的 monorepo 构建工具，支持缓存与并行执行。
 - [mage](https://github.com/magefile/mage) - Mage 是使用 Go 实现的类 make/rake 构建工具。
-- [mmake](https://github.com/tj/mmake) - 现代化的 Make。
 - [realize](https://github.com/tockins/realize) - 用 Go 构建带文件监听与热重载的系统。可自定义路径，运行、构建并监听文件变化。
 - [rex](https://github.com/rexrun-dev/rex) - 零配置的通用项目运行器。自动识别你的技术栈（Go、Node、Python、Rust、PHP、Zig、Elixir）并执行对应命令。
 - [Task](https://github.com/go-task/task) - 简单的「Make」替代品。
@@ -415,7 +421,6 @@ _用于构建控制台应用与终端界面的库。_
 - [bubble-table](https://github.com/Evertras/bubble-table) - 用于 bubbletea 的交互式表格组件。
 - [bubbles](https://github.com/charmbracelet/bubbles) - 用于 bubbletea 的 TUI 组件。
 - [bubbletea](https://github.com/charmbracelet/bubbletea) - 基于 Elm 架构的 Go 终端应用框架。
-- [chroma16](https://github.com/arceus-7/chroma16) - 从单一颜色种子或字符串生成和谐的 16 色终端调色板。
 - [crab-config-files-templating](https://github.com/alfiankan/crab-config-files-templating) - 动态配置文件模板工具，适用于 kubernetes manifest 或通用配置文件。
 - [ctc](https://github.com/wzshiming/ctc) - 非侵入式的跨平台终端颜色库，无需修改 Print 方法。
 - [eyez](https://github.com/tech-thinker/eyez) - eyez 是一款实用的命令行工具，可直接在终端查看图片，兼容大多数终端模拟器。
@@ -500,7 +505,8 @@ _用于构建标准或基础命令行应用的库。_
 - [hashicorp/cli](https://github.com/hashicorp/cli) - 用于实现命令行界面的 Go 库。
 - [hiboot cli](https://github.com/hidevopsio/hiboot/tree/master/pkg/app/cli) - 支持自动配置与依赖注入的 CLI 应用框架。
 - [job](https://github.com/liujianping/job) - JOB，让你的短期命令变成长期作业。
-- [kingpin](https://github.com/alecthomas/kingpin) - 支持子命令的命令行与 flag 解析器（已被下文 `kong` 取代）。
+- [kingpin](https://github.com/alecthomas/kingpin) - 支持子命令的命令行与 flag 解析器（已被 `kong` 取代）。
+- [kong](https://github.com/alecthomas/kong) - 命令行解析器，支持任意复杂的命令行结构（`kingpin` 的继任者）。
 - [liner](https://github.com/peterh/liner) - 面向命令行界面的 Go readline 类库。
 - [mcli](https://github.com/jxskiss/mcli) - 极简但非常强大的 Go CLI 库。
 - [memsh](https://github.com/amjadjibon/memsh) - Go 版虚拟 bash shell：在内存文件系统（afero）上执行 shell 命令，支持 WASM 插件与可嵌入的 HTTP 服务器。
@@ -584,7 +590,6 @@ _用于解析配置文件的库。_
 - [koanf](https://github.com/knadh/koanf) - 轻量、可扩展的配置读取库。内置支持 JSON、TOML、YAML、环境变量与命令行。
 - [konf](https://github.com/nil-go/konf) - 最简单的 API，用于从文件、环境变量、flag 与云平台（如 AWS、Azure、GCP）读取及监听配置。
 - [konfig](https://github.com/lalamove/konfig) - 面向分布式处理时代的 Go 配置处理方案，可组合、可观测、高性能。
-- [kong](https://github.com/alecthomas/kong) - 命令行解析器，支持任意复杂的命令行结构，并支持 YAML、JSON、TOML 等额外配置来源（`kingpin` 的继任者）。
 - [nasermirzaei89/env](https://github.com/nasermirzaei89/env) - 简单实用的环境变量读取包。
 - [nfigure](https://github.com/muir/nfigure) - 按库维度的结构体标签配置，来源包括命令行（Posix 与 Go 风格）、环境变量、JSON、YAML。
 - [onion](https://github.com/goraz/onion) - 面向 Go 的分层配置，支持 JSON、TOML、YAML、properties、etcd、环境变量，以及使用 PGP 的加密。
@@ -622,6 +627,7 @@ _有助于持续集成的工具。_
 - [PikoCI](https://github.com/pikoci/pikoci) - 受 Concourse 启发的自托管 CI/CD。单一二进制、任意数据库、任意队列。HCL 流水线、可插拔的资源类型与执行器。
 - [roveralls](https://github.com/LawrenceWoodman/roveralls) - 递归覆盖率测试工具。
 - [woodpecker](https://github.com/woodpecker-ci/woodpecker) - Woodpecker 是 Drone CI 系统的社区 fork。
+- [zanadir](https://github.com/MustacheCase/zanadir) - 报告仓库 CI 缺失哪些安全与质量检查，以及哪些检查无法让构建失败。
 
 **[⬆ 回到顶部](#contents)**
 
@@ -715,7 +721,6 @@ _用于执行 ELT / ETL 的框架_
 - [combo](https://github.com/bobg/combo) - 组合运算，包括排列、组合与可重复组合。
 - [concurrent-writer](https://github.com/free/concurrent-writer) - 高并发的 `bufio.Writer` 直接替代品。
 - [count-min-log](https://github.com/seiflotfy/count-min-log) - Count-Min-Log 草图的 Go 实现：用近似计数器做近似计数（类似 Count-Min 草图，但占用内存更少）。
-- [FSM](https://github.com/enetx/fsm) - Go 版有限状态机（FSM）。
 - [fsm](https://github.com/cocoonspace/fsm) - 有限状态机包。
 - [genfuncs](https://github.com/nwillc/genfuncs) - 受 Kotlin Sequence 与 Map 启发的 Go 1.18+ 泛型包。
 - [go-generics](https://github.com/bobg/go-generics) - 泛型切片、映射、集合、迭代器与 goroutine 工具集。
@@ -759,6 +764,7 @@ _用于执行 ELT / ETL 的框架_
 - [dsu](https://github.com/ihebu/dsu) - Go 版并查集数据结构实现。
 - [golang-set](https://github.com/deckarep/golang-set) - 面向 Go 的线程安全与非线程安全高性能集合。
 - [goset](https://github.com/zoumo/goset) - 实用的 Go Set 集合实现。
+- [readyset](https://github.com/kastolars/readyset) - 泛型集合，包含以键标识记录的集合，并提供可选的线程安全版本。
 - [set](https://github.com/StudioSol/set) - 用 LinkedHashMap 实现的简易 Go 集合数据结构。
 
 <a id="text-analysis"></a>
@@ -902,7 +908,7 @@ _支持记录过期、内存分布式数据存储，或文件型数据库内存�
 - [db-migrator.go](https://github.com/raoptimus/db-migrator.go) - 面向版本化数据库结构迁移的 CLI，支持 PostgreSQL、MySQL、ClickHouse、Tarantool 与 Apache Iceberg。
 - [dbmate](https://github.com/amacneil/dbmate) - 轻量级、与框架无关的数据库迁移工具。
 - [go-fixtures](https://github.com/RichardKnop/go-fixtures) - 为 Golang 内置的 database/sql 库提供的 Django 风格 fixtures。
-- [go-pg-migrate](https://github.com/lawzava/go-pg-migrate) - 便于 CLI 使用的 go-pg 迁移管理包。
+- [go-pg-migrate](https://github.com/lawzava/go-pg-migrate) - 面向 Go 的 PostgreSQL 模式迁移工具，除标准库外无其他依赖。
 - [go-pg-migrations](https://github.com/robinjoseph08/go-pg-migrations) - 帮助使用 go-pg/pg 编写迁移的 Go 包。
 - [goavro](https://github.com/linkedin/goavro) - Avro 数据的编解码 Go 包。
 - [godfish](https://github.com/rafaelespinoza/godfish) - 数据库迁移管理器，配合原生查询语言使用。支持 cassandra、mysql、postgres、sqlite3。
@@ -997,6 +1003,7 @@ _用于构建和使用 SQL 的库。_
 ### 多后端接口
 
 - [cayley](https://github.com/google/cayley) - 支持多后端的图数据库。
+- [dalgo](https://github.com/dal-go/dalgo) - 数据库抽象层，以统一 API 处理跨 SQL 与 NoSQL 后端的记录、查询与事务，包含 Firestore、SQLite、文件系统与内存适配器。
 - [dsc](https://github.com/viant/dsc) - 面向 SQL、NoSQL 与结构化文件的数据存储连接层。
 - [dynamo](https://github.com/fogfish/dynamo) - 简单的键值抽象，用于在 AWS 存储服务（AWS DynamoDB 与 AWS S3）上存储代数数据类型与关联数据类型。
 - [go-transaction-manager](https://github.com/avito-tech/go-transaction-manager) - 带多适配器（sql、sqlx、gorm、mongo 等）的事务管理器，统一控制事务边界。
@@ -1072,7 +1079,9 @@ _用于构建和使用 SQL 的库。_
 - [elastigo](https://github.com/mattbaird/elastigo) - Elasticsearch 客户端库。
 - [go-elasticsearch](https://github.com/elastic/go-elasticsearch) - 面向 Go 的官方 Elasticsearch 客户端。
 - [goes](https://github.com/OwnLocal/goes) - 用于与 Elasticsearch 交互的库。
+- [riot](https://github.com/vcaesar/riot) - 简单快速的文本与向量索引引擎。
 - [skizze](https://github.com/skizzehq/skizze) - 一种概率型数据结构服务与存储。
+- [zedsearch](https://github.com/vcaesar/zedsearch) - 更快的轻量级混合搜索引擎，提供兼容 Elasticsearch 的摄取 API 与内嵌 Web UI。
 - [zoekt](https://github.com/sourcegraph/zoekt) - 基于三元组的快速代码搜索。
 
 **[⬆ 回到顶部](#contents)**
@@ -1136,6 +1145,7 @@ _有助于构建分布式系统的软件包。_
 - [evans](https://github.com/ktr0731/evans) - Evans：表达力更强的通用 gRPC 客户端。
 - [failured](https://github.com/andy2046/failured) - 面向分布式系统的自适应时延故障检测器。
 - [flowgraph](https://github.com/vectaport/flowgraph) - 基于流的编程包。
+- [ghoti](https://github.com/dankomiocevic/ghoti) - 跨分布式实例共享状态的集中式服务器：限流器、租约、原子计数器与广播信号。
 - [gleam](https://github.com/chrislusf/gleam) - 用纯 Go 与 LuaJIT 编写的快速可扩展分布式 map/reduce 系统，结合 Go 的高并发与 LuaJIT 的高性能，可独立运行也可分布式运行。
 - [glow](https://github.com/chrislusf/glow) - 易用的可扩展分布式大数据处理方案，涵盖 Map-Reduce 与 DAG 执行，全部用纯 Go 实现。
 - [gmsec](https://github.com/gmsec/micro) - Go 分布式系统开发框架。
@@ -1183,6 +1193,7 @@ _有助于构建分布式系统的软件包。_
 - [Temporal](https://github.com/temporalio/sdk-go) - 持久化执行系统，让代码具备容错能力并保持简单。
 - [torrent](https://github.com/anacrolix/torrent) - BitTorrent 客户端包。
 - [trpc-go](https://github.com/trpc-group/trpc-go) - tRPC 的 Go 语言实现，这是一个可插拔的高性能 RPC 框架。
+- [ygo](https://github.com/Deln0r/ygo) - Yjs CRDT 的纯 Go 实现，与 JavaScript yjs 客户端的线上协议兼容。
 
 **[⬆ 回到顶部](#contents)**
 
@@ -1241,6 +1252,7 @@ _在 Go 代码中嵌入其他语言。_
 - [binder](https://github.com/alexeyco/binder) - Go 到 Lua 的绑定库，基于 [gopher-lua](https://github.com/yuin/gopher-lua)。
 - [cel-go](https://github.com/google/cel-go) - 快速、可移植、非图灵完备的表达式求值引擎，支持渐进式类型。
 - [ecal](https://github.com/krotik/ecal) - 简单可嵌入的脚本语言，支持并发事件处理。
+- [evie](https://github.com/hxkhan/evie) - 可嵌入的脚本语言，支持类、纤程与按引擎隔离的沙箱。
 - [expr](https://github.com/antonmedv/expr) - 面向 Go 的表达式求值引擎：快速、非图灵完备、兼具动态与静态类型。
 - [FrankenPHP](https://github.com/dunglas/frankenphp) - 嵌入 Go 的 PHP，附带 `net/http` 处理器。
 - [gentee](https://github.com/gentee/gentee) - 可嵌入的脚本编程语言。
@@ -1306,6 +1318,7 @@ _用于处理文件与文件系统的库。_
 - [fastwalk](https://github.com/charlievieth/fastwalk) - 快速并行目录遍历库（被 [fzf](https://github.com/junegunn/fzf) 使用）。
 - [flop](https://github.com/homedepot/flop) - 文件操作库，力求在功能上对齐 [GNU cp](https://www.gnu.org/software/coreutils/manual/html_node/cp-invocation.html)。
 - [gdu](https://github.com/dundee/gdu) - 带控制台界面的磁盘用量分析工具。
+- [go-cabinet](https://github.com/abemedia/go-cabinet) - 读写与解包 Microsoft Cabinet（.cab）文件，支持 MSZIP、LZX 压缩及 io/fs 接口。
 - [go-csv-tag](https://github.com/artonge/go-csv-tag) - 使用标签加载 csv 文件。
 - [go-decent-copy](https://github.com/hugocarreira/go-decent-copy) - 为人类设计的文件复制工具。
 - [go-exiftool](https://github.com/barasher/go-exiftool) - ExifTool 的 Go 绑定。该库以尽可能多地从文件（图片、PDF、办公文档等）中提取元数据（EXIF、IPTC 等）而闻名。
@@ -1341,6 +1354,7 @@ _用于会计与金融的软件包。_
 - [bingx-go](https://github.com/tigusigalpa/bingx-go) - 面向 BingX API v3 的 Go 客户端，提供 260+ 方法、USDT-M/Coin-M 合约、现货、TradFi、WebSocket 行情流与跟单交易。
 - [bitget-go](https://github.com/tigusigalpa/bitget-go) - 面向 Bitget UTA API v3 的 Go 客户端，带类型化模型、字符串类型价格、自动重连 WebSocket 与模拟交易。
 - [bybit-go](https://github.com/tigusigalpa/bybit-go) - 面向 Bybit V5 API 的 Go 客户端，支持 HMAC/RSA 认证、WebSocket 行情流、模拟交易与 TradFi 交易品种。
+- [canary](https://github.com/osauer/canary) - Interactive Brokers TWS socket 协议的净室实现客户端，位于 pkg/ibkr。
 - [cnn-fear-and-greed-parse](https://github.com/wildsurfer/cnn-fear-and-greed-parse) - CNN 恐惧与贪婪指数客户端，含七项成分指标与约一年的每日历史数据。
 - [currency](https://github.com/bojanz/currency) - 处理货币金额，提供货币信息与格式化。
 - [currency](https://github.com/naughtygopher/currency) - 高性能且精确的货币计算包。
@@ -1364,6 +1378,7 @@ _用于会计与金融的软件包。_
 - [money](https://github.com/govalues/money) - 不可变金额与汇率，算术运算不会 panic。
 - [ofxgo](https://github.com/aclindsa/ofxgo) - 查询 OFX 服务器并/或解析其响应（附示例命令行客户端）。
 - [okx-go](https://github.com/tigusigalpa/okx-go) - 面向 OKX v5 API 的 Go 客户端，含 335 个 REST 接口、53 个 WebSocket 频道、泛型支持与自动重连。
+- [openbymadata](https://github.com/carvalab/openbymadata) - BYMA（布宜诺斯艾利斯证券交易所）开放数据 API 客户端，涵盖股票、CEDEAR、债券、期权、行情与历史 OHLCV。
 - [orderbook](https://github.com/i25959341/orderbook) - Golang 实现的限价订单簿撮合引擎。
 - [orderbook](https://github.com/intrepidkarthi/orderbook) - 可嵌入的限价订单簿与撮合引擎，具备整数精确定价、单写入者核心与预写日志崩溃恢复。
 - [payme](https://github.com/jovandeginste/payme) - 面向 SEPA 支付的二维码生成器（ASCII 与 PNG）。
@@ -1389,6 +1404,7 @@ _用于处理表单的库。_
 - [formam](https://github.com/monoculum/formam) - 把表单值解码进结构体。
 - [forms](https://github.com/albrow/forms) - 与框架无关的表单/JSON 数据解析与校验库，支持 multipart 表单与文件。
 - [gbind](https://github.com/bdjimmy/gbind) - 把数据绑定到任意 Go 值。可使用内置与自定义的表达式绑定能力，并支持数据校验。
+- [go-form](https://github.com/donseba/go-form) - 借助 struct 标签从 Go 结构体渲染 HTML 表单，并绑定与校验提交内容。
 - [gorilla/csrf](https://github.com/gorilla/csrf) - 面向 Go Web 应用与服务的 CSRF 防护。
 - [httpin](https://github.com/ggicci/httpin) - 将 HTTP 请求解码进自定义结构体，涵盖查询字符串、表单、HTTP 头部等。
 - [nosurf](https://github.com/justinas/nosurf) - Go 的 CSRF 防护中间件。
@@ -1407,7 +1423,6 @@ _支持 Go 函数式编程的软件包。_
 - [fpGo](https://github.com/TeaEntityLab/fpGo) - 为 Golang 带来的 Monad 与函数式编程特性。
 - [fuego](https://github.com/seborama/fuego) - Go 中的函数式编程实验。
 - [FuncFrog](https://github.com/koss-null/FuncFrog) - 函数式辅助库，为 Go1.18+ 泛型切片提供 Map、Filter、Reduce 等流式操作，并支持惰性求值与错误处理机制。
-- [g](https://github.com/enetx/g) - 面向 Go 的函数式编程框架。
 - [go-functional](https://github.com/BooleanCat/go-functional) - 用泛型在 Go 中做函数式编程。
 - [go-underscore](https://github.com/tobyhede/go-underscore) - 一批实用且贴心的 Go 函数式集合工具。
 - [gofp](https://github.com/rbrahul/gofp) - 类 lodash 的强大 Golang 工具库。
@@ -1523,6 +1538,7 @@ _用于 Go 与其他语言互相编译的工具。_
 
 _用于管理和使用 Goroutine 的工具。_
 
+- [agilePool](https://github.com/Yiming1997/agilePool) - Goroutine 池，支持自适应工作协程伸缩、并发上限与溢出任务缓冲。
 - [anchor](https://github.com/kyuff/anchor) - 用于在微服务架构中管理组件生命周期的库。
 - [ants](https://github.com/panjf2000/ants) - Go 中高性能、低成本的 goroutine 池。
 - [artifex](https://github.com/borderstech/artifex) - 为 Golang 提供的简易内存任务队列，采用基于 worker 的分发方式。
@@ -1630,6 +1646,7 @@ _交互_
 _用于与硬件交互的库、工具与教程。_
 
 - [arduino-cli](https://github.com/arduino/arduino-cli) - 官方 Arduino CLI 与库。既可独立运行，也可集成进更大的 Go 项目。
+- [ctm](https://github.com/chicks-net/ctm) - 从命令行控制 Time Machines Corp. 的 PoE 网络时钟：通过 UDP 设置状态、定时器、颜色与亮度。
 - [emgo](https://github.com/ziutek/emgo) - 类 Go 的嵌入式系统编程语言（如 STM32 MCU）。
 - [ghw](https://github.com/jaypipes/ghw) - Golang 硬件发现/检测库。
 - [go-osc](https://github.com/hypebeast/go-osc) - Go 的 Open Sound Control (OSC) 绑定。
@@ -1662,7 +1679,7 @@ _用于图像处理的库。_
 - [go-nude](https://github.com/koyachi/go-nude) - 用 Go 实现的裸露内容检测。
 - [go-qrcode](https://github.com/yeqown/go-qrcode) - 生成个性化样式的二维码，可调整颜色、模块大小、形状与图标。
 - [go-webcolors](https://github.com/jyotiska/go-webcolors) - 把 Python 的 webcolors 库移植到 Go。
-- [go-webp](https://github.com/kolesa-team/go-webp) - 使用 libwebp 编解码 webp 图片的库。
+- [go-webp](https://github.com/kolesa-team/go-webp) - 纯 Go 的 WebP 编码器与解码器（有损、无损、alpha），在 amd64 与 arm64 上使用 SIMD。
 - [gocv](https://github.com/hybridgroup/gocv) - 基于 OpenCV 3.3+ 的 Go 计算机视觉包。
 - [gogpu/gg](https://github.com/gogpu/gg) - GPU 加速的 2D 渲染，提供类 Canvas 的 API，零 CGO（[GoGPU](https://github.com/gogpu) 纯 Go 图形生态的一部分）。
 - [goimagehash](https://github.com/corona10/goimagehash) - Go 的感知哈希（perceptual image hashing）包。
@@ -1784,6 +1801,7 @@ _用于处理 JSON 的库。_
 - [jsonvalue](https://github.com/Andrew-M-C/go.jsonvalue) - 面向非结构化 JSON 数据的快速便捷库，可替代 `encoding/json`。
 - [jzon](https://github.com/zerosnake0/jzon) - API/行为与标准兼容的 JSON 库。
 - [kazaam](https://github.com/Qntfy/kazaam) - 用于对 JSON 文档做任意变换的 API。
+- [llmjsonrepair](https://github.com/qdxiao/llmjsonrepair) - 修复大语言模型输出的畸形或截断 JSON。
 - [mapslice-json](https://github.com/mickep76/mapslice-json) - Go 版 MapSlice，用于 JSON 中 map 的有序编解码。
 - [marshmallow](https://github.com/PerimeterX/marshmallow) - 面向灵活场景的高性能 JSON 反序列化。
 - [mp](https://github.com/sanbornm/mp) - 简易命令行邮件解析器。当前从 stdin 读取并输出 JSON。
@@ -1939,6 +1957,7 @@ _实现消息系统的库。_
 - [backlite](https://github.com/mikestefanello/backlite) - 类型安全、持久化、嵌入式的任务队列与后台作业运行器，基于 SQLite。
 - [Beaver](https://github.com/Clivern/Beaver) - 实时消息服务器，用于在 Web 与移动应用中构建可扩展的应用内通知、多人游戏与聊天应用。
 - [broker](https://github.com/qvcloud/broker) - 生产级消息抽象，为各类消息中间件提供统一 API，并内置 OpenTelemetry 集成。
+- [bus](https://github.com/korableg/bus) - Kafka 事件总线框架，提供 protobuf 类型化的生产者与消费组、重试、批量处理器与自动提交 offset。
 - [Bus](https://github.com/mustafaturan/bus) - 用于内部通信的极简消息总线实现。
 - [Centrifugo](https://github.com/centrifugal/centrifugo) - Go 中的实时消息（Websockets 或 SockJS）服务器。
 - [Chanify](https://github.com/chanify/chanify) - 推送通知服务器，向你的 iOS 设备发送消息。
@@ -1961,6 +1980,7 @@ _实现消息系统的库。_
 - [GoEventBus](https://github.com/Raezil/GoEventBus) - 闪电般快速的内存无锁事件总线库。
 - [Gollum](https://github.com/trivago/gollum) - 一个 n:m 多路复用器，从不同来源汇聚消息并广播到一组目标。
 - [golongpoll](https://github.com/jcuga/golongpoll) - HTTP 长轮询服务器库，让 web 发布订阅变得简单。
+- [goncordia](https://github.com/kirimatt/goncordia) - 基于你现有数据库（Postgres、MySQL、SQLite、MongoDB、Redis 等）的后台任务队列，支持事务性入队与类型化 future。
 - [gopush-cluster](https://github.com/Terry-Mao/gopush-cluster) - gopush-cluster 是一个 Go 推送服务器集群。
 - [gorush](https://github.com/appleboy/gorush) - 使用 [APNs2](https://github.com/sideshow/apns2) 与 Google [GCM](https://github.com/google/go-gcm) 的推送通知服务器。
 - [gosd](https://github.com/alexsniffin/gosd) - 用于调度何时向 channel 派发消息的库。
@@ -1969,6 +1989,7 @@ _实现消息系统的库。_
 - [hub](https://github.com/leandro-lugaresi/hub) - 面向 Go 应用的消息/事件中心，采用发布/订阅模式，并支持类似 RabbitMQ exchange 的别名机制。
 - [hypermatch](https://github.com/SchwarzDigits/hypermatch) - 依据大量规则匹配事件，规则可用 Go 编写或以 JSON 表达。
 - [jazz](https://github.com/socifi/jazz) - 简易 RabbitMQ 抽象层，用于队列管理以及消息的发布与消费。
+- [KafScale](https://github.com/KafScale/platform) - 兼容 Kafka 的流式平台，采用无状态 broker，并将数据存储在 S3。
 - [kiln](https://github.com/rafaelaugustos/kiln) - 基于 PostgreSQL、MySQL 或 SQLite 的持久化后台作业，支持重试、工作流、周期作业与仪表盘。
 - [machinery](https://github.com/RichardKnop/machinery) - 基于分布式消息传递的异步任务队列/作业队列。
 - [mangos](https://github.com/nanomsg/mangos) - 纯 Go 实现的 Nanomsg（可扩展性协议），支持传输层互操作。
@@ -2055,6 +2076,7 @@ _用于依赖注入的库。_
 - [nject](https://github.com/muir/nject) - 类型安全、基于反射的框架，面向库、测试、HTTP 端点与服务启动。
 - [ore](https://github.com/firasdarwish/ore) - 轻量、泛型且简单的依赖注入（DI）容器。
 - [parsley](https://github.com/matzefriedrich/parsley) - 灵活、模块化、基于反射的 DI 库，具备作用域上下文与代理生成等高级特性，面向大规模 Go 应用设计。
+- [vessel](https://github.com/xraph/vessel) - 基于泛型的依赖注入容器，支持构造函数注入、值分组、作用域与服务生命周期管理。
 - [wire](https://github.com/Fs02/wire) - 面向 Golang 的严格运行时依赖注入。
 - [yama](https://github.com/livetribe/yama) - 编译期依赖注入与生命周期框架，为 Google Wire 依赖图生成 start、quiesce 与 stop 代码。
 
@@ -2072,6 +2094,7 @@ _**非官方**的项目结构设计模式集合。_
 - [go-grpc-bazel-example](https://github.com/esurdam/go-grpc-bazel-example) - Go gRPC 微服务 monorepo 示例，集成 Bazel、grpc-gateway、OpenAPI 与 Kubernetes。
 - [go-module](https://github.com/octomation/go-module) - Go 编写的典型模块的项目模板。
 - [go-rest-api-boilerplate](https://github.com/vahiiiid/go-rest-api-boilerplate) - 对 AI 友好、可直接用于生产的 Go REST API 骨架，内置整洁架构、JWT 认证、RBAC、PostgreSQL、Docker 热重载与 Swagger 文档。
+- [go-rest-template](https://github.com/antoniopaya22/go-rest-template) - REST API 模板，集成 chi、OpenAPI 3.1 契约、JWT 认证、PostgreSQL 或 SQLite，并提供可移除多余功能的初始化工具。
 - [go-sample](https://github.com/zitryss/go-sample) - Go 应用项目的示例布局，附带真实代码。
 - [go-starter](https://github.com/allaboutapps/go-starter) - 有明确主张、可直接用于生产的 RESTful JSON 后端模板，与 VSCode DevContainers 深度集成。
 - [go-todo-backend](https://github.com/Fs02/go-todo-backend) - 使用模块化项目布局构建产品微服务的 Go Todo 后端示例。
@@ -2130,6 +2153,7 @@ _这些库放在这里，是因为其他分类似乎都不太合适。_
 - [datacounter](https://github.com/miolini/datacounter) - 面向 Reader/Writer/http.ResponseWriter 的 Go 计数器。
 - [fake-useragent](https://github.com/lib4u/fake-useragent) - 基于真实世界数据库的 Go 简易 useragent 生成器，保持数据更新。
 - [faker](https://github.com/pioz/faker) - Go 的随机假数据与结构体生成器。
+- [fejkdata](https://github.com/larvit/fejkdata) - 从 JSON 模板渲染假测试数据的 CLI 与库，生成的相关字段值彼此匹配。
 - [ffmt](https://github.com/go-ffmt/ffmt) - 为人类美化数据展示。
 - [gatus](https://github.com/TwinProduction/gatus) - 自动化服务健康仪表盘。
 - [go-commandbus](https://github.com/lana/go-commandbus) - 轻量且可插拔的 Go 命令总线。
@@ -2240,6 +2264,7 @@ _用于自然语言处理的库。_
 - [go-i18n](https://github.com/nicksnyder/go-i18n/) - 用于处理本地化文本的包及配套工具。
 - [go-mystem](https://github.com/dveselov/mystem) - Yandex.Mystem（俄语形态分析器）的 CGo 绑定。
 - [go-pinyin](https://github.com/mozillazg/go-pinyin) - 汉字转汉语拼音转换器。
+- [go-translator](https://github.com/donseba/go-translator) - 处理 Gettext PO 语言目录，支持复数形式、上下文与 html/template 辅助函数。
 - [go-words](https://github.com/saleh-rahimzadeh/go-words) - 面向 Golang 项目的词表与文本资源库。
 - [gotext](https://github.com/leonelquinteros/gotext) - Go 的 GNU gettext 工具。
 - [iuliia-go](https://github.com/mehanizm/iuliia-go) - 以所有可能的方式完成西里尔文 → 拉丁文转写。
@@ -2297,9 +2322,11 @@ _用于处理网络各层的库。_
 - [go-multiproxy](https://github.com/presbrey/go-multiproxy) - 通过代理池发起 HTTP 请求的库，提供容错、负载均衡、自动重试、Cookie 管理等能力，可作为 http.Get/Post 的替代或 http.Client RoundTripper 直接替换。
 - [go-pcaplite](https://github.com/alexcfv/go-pcaplite) - 轻量级实时抓包库，支持提取 HTTPS SNI。
 - [go-powerdns](https://github.com/joeig/go-powerdns) - Golang 的 PowerDNS API 绑定。
+- [go-socket.io](https://github.com/sshaplygin/go-socket.io) - 支持命名空间、房间与确认机制的 Socket.IO 服务端与客户端，兼容 socket.io-client 1.x 与 2.x。
 - [go-sse](https://github.com/lampctl/go-sse) - HTML 服务器推送事件的 Go 客户端与服务器实现。
 - [go-stun](https://github.com/ccding/go-stun) - STUN 客户端（RFC 3489 与 RFC 5389）的 Go 实现。
 - [gobgp](https://github.com/osrg/gobgp) - 用 Go 编程语言实现的 BGP。
+- [godownload](https://github.com/saromanov/godownload) - 支持断点续传与多段并发下载的管理器，具备校验和验证、镜像与 HuggingFace 模型支持。
 - [gopacket](https://github.com/google/gopacket) - 基于 libpcap 绑定、用于数据包处理的 Go 库。
 - [gopcap](https://github.com/akrennmair/gopcap) - libpcap 的 Go 封装。
 - [GoProxy](https://github.com/elazarl/goproxy) - 用 Go 创建定制化 HTTP/HTTPS 代理服务器的库。
@@ -2361,6 +2388,7 @@ _用于发起 HTTP 请求的库。_
 
 - [axios4go](https://github.com/rezmoss/axios4go) - 受 Axios 启发的 Go HTTP 客户端库，提供简单直观的 API 来发起 HTTP 请求。
 - [azuretls-client](https://github.com/Noooste/azuretls-client) - 易于使用的 HTTP 客户端，100% 由 Go 实现，可伪装 TLS/JA3 与 HTTP2 指纹。
+- [failnext](https://github.com/yermakovsa/failnext) - HTTP transport，用于在按优先级排序的端点之间进行客户端故障转移。
 - [fast-shot](https://github.com/opus-domini/fast-shot) - 用 Go 最快最简的 HTTP 客户端，以连珠炮般的精准命中你的 API 目标。
 - [gentleman](https://github.com/h2non/gentleman) - 功能完备、插件驱动的 HTTP 客户端库。
 - [go-cleanhttp](https://github.com/hashicorp/go-cleanhttp) - 轻松获取标准库 HTTP 客户端，且不与其它客户端共享任何状态。
@@ -2383,7 +2411,6 @@ _用于发起 HTTP 请求的库。_
 - [resty](https://github.com/go-resty/resty) - 受 Ruby rest-client 启发的 Go 简易 HTTP 与 REST 客户端。
 - [rq](https://github.com/ddo/rq) - 为 golang 标准库 HTTP 客户端提供更友好的接口。
 - [sling](https://github.com/dghubble/sling) - Sling 是用于创建与发送 API 请求的 Go HTTP 客户端库。
-- [surf](https://github.com/enetx/surf) - 高级 HTTP 客户端，支持 HTTP/1.1、HTTP/2、HTTP/3（QUIC）、SOCKS5 代理以及浏览器级 TLS 指纹。
 - [tls-client](https://github.com/bogdanfinn/tls-client) - 类 net/http.Client 的 HTTP 客户端，可选项选择用于请求的特定客户端 TLS 指纹。
 
 **[⬆ 回到顶部](#contents)**
@@ -2523,6 +2550,7 @@ _用于科学计算与数据分析的库。_
 
 - [bradleyterry](https://github.com/seanhagen/bradleyterry) - 为成对比较提供 Bradley-Terry 模型。
 - [calendarheatmap](https://github.com/nikolaydubina/calendarheatmap) - 受 GitHub 贡献活跃度启发的纯 Go 日历热力图。
+- [capigraph](https://github.com/capillariesio/capigraph) - 使用 Sugiyama 风格（分层、层级化）技术可视化 DAG 的 Go 库。
 - [chart](https://github.com/vdobler/chart) - Go 的简易图表绘制库，支持多种图形类型。
 - [dataframe-go](https://github.com/rocketlaunchr/dataframe-go) - 面向机器学习与统计的 dataframe（类似 pandas）。
 - [decimal](https://github.com/db47h/decimal) - decimal 包实现任意精度的十进制浮点运算。
@@ -2548,7 +2576,6 @@ _用于科学计算与数据分析的库。_
 - [jsonl-graph](https://github.com/nikolaydubina/jsonl-graph) - 操作 JSONL 图的工具，支持 graphviz。
 - [matlab](https://github.com/scigolib/matlab) - 无需 CGO 即可用纯 Go 读写 MATLAB .mat 文件（v5-v7.3）。
 - [MatProInterface.go](https://github.com/MatProGo-dev/MatProInterface.go) - MatProInterface.go 是一个开源包，用于在 Go 中定义数学规划问题（例如凸优化问题）。
-- [matrix](https://github.com/Arceus-7/matrix) - 干净、泛型、零依赖的 Go 矩阵数学包，支持算术运算、分解与线性方程组求解。
 - [ode](https://github.com/ChristopherRabotin/ode) - 常微分方程（ODE）求解器，支持扩展状态与基于 channel 的迭代停止条件。
 - [orb](https://github.com/paulmach/orb) - 2D 几何类型，支持裁剪、GeoJSON 与 Mapbox Vector Tile。
 - [pagerank](https://github.com/alixaxel/pagerank) - 用 Go 实现的加权 PageRank 算法。
@@ -2595,11 +2622,13 @@ _用于提升应用安全性的库。_
 - [deidentify](https://github.com/aliengiraffe/deidentify) - 确定性格式的个人信息（PII）脱敏，可从文本与结构化数据中移除且保留格式。
 - [dongle](https://github.com/golang-module/dongle) - 简单、语义化、对开发者友好的 golang 包，用于编解码与加解密。
 - [dotlock](https://github.com/ahmadraza100/dotlock) - 加密的 .env 金库管理器，交互式 TUI，可跨多环境与多配置档案管理密钥。
+- [embargo](https://github.com/nao1215/embargo) - 检测并脱敏 Go 日志、错误与链路追踪中的个人数据、支付数据与密钥。
 - [encid](https://github.com/bobg/encid) - 加密整数 ID 的编码与解码。
 - [entpassgen](https://github.com/andreimerlescu/entpassgen) - 高熵密码生成器，提供丰富的命令行参数，可安全生成随机字符串，包括数字、密码，以及由生僻词典词混合符号与数字构成的密码。
 - [FCaptcha](https://github.com/WebDecoy/FCaptcha) - 自托管的验证码服务与 Go 客户端，通过行为分析与工作量证明识别机器人、AI 智能体与无头浏览器。
 - [firewalld-rest](https://github.com/prashantgupta24/firewalld-rest) - REST 应用，用于在 Linux 服务器上动态更新 firewalld 规则。
 - [fort](https://github.com/djadmin/fort) - 跨 16 项检查审计 macOS 安全设置，给出评分，并在安全可行时修复问题。单一二进制，可通过 Homebrew 安装。
+- [gmrtd](https://github.com/gmrtd/gmrtd) - 通过 NFC 读取与校验电子护照及身份证件（ICAO Doc 9303）的库，包含 PACE/BAC 访问控制以及被动、主动与芯片认证。
 - [go-generate-password](https://github.com/m1/go-generate-password) - 既可用于命令行也可作为库使用的密码生成器。
 - [go-htpasswd](https://github.com/tg123/go-htpasswd) - Go 版 Apache htpasswd 解析器。
 - [go-password-validator](https://github.com/lane-c-wagner/go-password-validator) - 基于原始密码学熵值的密码校验器。
@@ -2611,6 +2640,7 @@ _用于提升应用安全性的库。_
 - [grim](https://github.com/ijin82/grim) - 快速安全的 CLI 工具，在易失内存中管理加密的 Markdown 笔记金库。
 - [gspy](https://github.com/Mutasem-mk4/gspy) - 用于对运行中 Go 进程做取证式「goroutine 到系统调用」检查的工具。
 - [Interpol](https://github.com/avahidi/interpol) - 基于规则的数据生成器，用于模糊测试与渗透测试。
+- [ITB](https://github.com/everanium/itb) - 实验性对称密码构造，其设计附有 Lean 4 形式化证明。
 - [leakhound](https://github.com/nilpoona/leakhound) - 静态分析工具，检测敏感结构体字段被意外记录日志的情况，防止日志泄露数据。
 - [lego](https://github.com/go-acme/lego) - 纯 Go 的 ACME 客户端库与 CLI 工具（配合 Let's Encrypt 使用）。
 - [luks.go](https://github.com/anatol/luks.go) - 纯 Golang 库，用于管理 LUKS 分区。
@@ -2629,6 +2659,7 @@ _用于提升应用安全性的库。_
 - [procscope](https://github.com/Mutasem-mk4/procscope) - 进程级运行时调查器，使用 eBPF 追踪进程生命周期、文件活动与网络连接。
 - [PwnedCheck](https://github.com/mohamedation/PwnedCheck) - 命令行工具，对照 Have I Been Pwned 泄露库检查密码，支持 Bitwarden 导出。
 - [qrand](https://github.com/bitfield/qrand) - ANU Quantum Numbers (AQN) API 客户端，提供量子力学安全的随机数据。
+- [Quantum-Go](https://github.com/sara-star-quant/Quantum-Go) - 基于 TCP 与 UDP 的后量子加密隧道，采用 ML-KEM-1024 与 X25519 混合握手。
 - [Razify](https://github.com/Hossiy21/razify) - CLI 工具，扫描、校验并审计 .env 文件中的密钥泄露与环境漂移。
 - [redact](https://github.com/alesr/redact) - 通过可配置的管线，对基于 slog 的日志中的敏感信息做遮蔽。
 - [SafeDep/vet](https://github.com/safedep/vet) - 防范恶意开源软件包。
@@ -2699,6 +2730,7 @@ _用于二进制序列化的库与工具。_
 - [go-proxy-cache](https://github.com/fabiocicerchia/go-proxy-cache) - 用 Go 编写的带缓存的简易反向代理，使用 Redis。
 - [gondola](https://github.com/bmf-san/gondola) - 基于 YAML 的 Golang 反向代理。
 - [goshs](https://github.com/patrickhener/goshs) - SimpleHTTPServer 的替代品，支持文件上传/下载、WebDAV、SFTP、SMB、TLS、认证与分享链接。
+- [Hugo Admin](https://github.com/sun-praise/hugo-admin) - Hugo 静态站点的自托管 Web 管理界面，包含 Markdown 编辑器、开发服务器控制、全文检索、主题管理与基于 gRPC 的插件。
 - [Kono](https://github.com/starwalkn/kono) - Go 的轻量可扩展 API 网关 —— 并行扇出、灵活聚合、零配置魔法。
 - [lets-proxy2](https://github.com/rekby/lets-proxy2) - 用于处理 https 的反向代理，可从 Let's Encrypt 即时签发证书。
 - [minio](https://github.com/pgsty/minio) - minio（对象存储服务）的社区维护分支。
@@ -2747,6 +2779,7 @@ _用于模板与词法分析的库与工具。_
 - [bagme](https://github.com/boxesandglue/bagme) - 纯 Go 的 HTML/CSS 转 PDF 渲染，排版质量达到 TeX 水准。
 - [ego](https://github.com/benbjohnson/ego) - 轻量模板语言，让你直接用 Go 编写模板。模板会被翻译为 Go 并编译。
 - [fasttemplate](https://github.com/valyala/fasttemplate) - 简单快速的模板引擎。替换模板占位符的速度比 [text/template](https://golang.org/pkg/text/template/) 快最多 10 倍。
+- [go-partial](https://github.com/donseba/go-partial) - 从单一 html/template 树渲染整页或指定局部片段，适用于 htmx、Turbo 与 Unpoly。
 - [gomponents](https://www.gomponents.com) - 纯 Go 的 HTML 5 组件，用法形如：`func(name string) g.Node { return Div(Class("headline"), g.Textf("Hi %v!", name)) }`。
 - [got](https://github.com/goradd/got) - 受 Hero 与 Fasttemplate 启发的 Go 代码生成器。支持包含文件、自定义标签定义、注入 Go 代码、语言翻译等。
 - [goview](https://github.com/foolin/goview) - Goview 是基于 golang html/template 的轻量、极简、惯用模板库，用于构建 Go Web 应用。
@@ -2853,6 +2886,7 @@ _用于测试代码库与生成测试数据的库。_
 <a id="mock"></a>
 ### Mock
 
+- [auth0-mock](https://github.com/sergiught/auth0-mock) - 用于测试与本地开发的 Auth0 mock 服务器，支持签名 JWT、OIDC 登录流程与 Management API。
 - [counterfeiter](https://github.com/maxbrunsfeld/counterfeiter) - 生成自包含 mock 对象的工具。
 - [fabricator](https://github.com/Goldziher/fabricator) - 面向 Go 的类型安全工厂，受 factory_boy 与 interface-forge 启发，用于生成 mock 与假数据。
 - [genmock](https://gitlab.com/so_literate/genmock) - Go mock 系统，附带用于构建接口方法调用的代码生成器。
@@ -3120,6 +3154,7 @@ _用于访问第三方 API 的库。_
 - [simples3](https://github.com/rhnvrm/simples3) - 简单无华、用 Go 编写的 AWS S3 库，基于 REST 与 V4 签名。
 - [slack](https://github.com/slack-go/slack) - Go 实现的 Slack API。
 - [smite](https://github.com/sergiotapia/smitego) - 封装 Smite 游戏 API 访问的 Go 包。
+- [snaprender-go](https://github.com/User0856/snaprender-go) - SnapRender 截图 API 的 Go 客户端。
 - [sonarqube-client-go](https://github.com/BoxBoxJason/sonarqube-client-go) - SonarQube Web API 的 Go 客户端库与命令行客户端。
 - [spec](https://github.com/oaswrap/spec) - 轻量 OpenAPI 3.x 构建器，支持静态生成与 chi、echo、gin、fiber、mux 等流行框架。
 - [spotify](https://github.com/rapito/go-spotify) - 用于访问 Spotify WEB API 的 Go 库。
@@ -3206,6 +3241,7 @@ _让开发更轻松的通用工具与库。_
 - [go-funk](https://github.com/thoas/go-funk) - 现代化的 Go 工具库，提供 map、find、contains、filter、chunk、reverse 等辅助函数。
 - [go-health](https://github.com/Talento90/go-health) - health 包简化了为服务添加健康检查的方式。
 - [go-httpheader](https://github.com/mozillazg/go-httpheader) - 用于把结构体编码到 Header 字段的 Go 库。
+- [go-importmap](https://github.com/donseba/go-importmap) - 为 Go 模板从 CDN 包生成 import map 与样式表标签，支持可选的本地打包。
 - [go-lambda-cleanup](https://github.com/karl-cardenas-coding/go-lambda-cleanup) - 用于删除未使用或旧版本 AWS Lambda 的命令行工具。
 - [go-lock](https://github.com/viney-shih/go-lock) - go-lock 是一个锁库，实现读写互斥锁与无饥饿的读写 trylock。
 - [go-pattern-match](https://github.com/PhakornKiong/go-pattern-match) - 受 ts-pattern 启发的模式匹配库。
@@ -3327,6 +3363,7 @@ _让开发更轻松的通用工具与库。_
 - [tik](https://github.com/andy2046/tik) - Go 简单易用的时间轮包。
 - [tome](https://github.com/cyruzin/tome) - Tome 的设计初衷是给简单的 RESTful API 做分页。
 - [toolbox](https://github.com/viant/toolbox) - 切片、映射、多重映射、结构体、函数与数据转换工具。服务路由、宏求值器、分词器。
+- [topic](https://github.com/yurirocha15/topic) - 类似 top 的容器终端监控工具，对照容器 cgroup 限额展示 CPU、内存、GPU 与进程占用。
 - [UNIS](https://github.com/esemplastic/unis) - Go 字符串工具的 Common Architecture™。
 - [upterm](https://github.com/owenthereal/upterm) - 帮助开发者安全地通过网络共享终端/tmux 会话的工具。非常适合远程结对编程、访问 NAT/防火墙后的电脑、远程调试等场景。
 - [usql](https://github.com/knq/usql) - usql 是面向 SQL 数据库的通用命令行界面。
@@ -3379,6 +3416,7 @@ _用于数据校验的库。_
 - [hvalid](https://github.com/lyonnee/hvalid) hvalid 是用 Go 语言编写的轻量校验库。它提供自定义校验器接口与一系列常用校验函数，帮助开发者快速实现数据校验。
 - [jio](https://github.com/faceair/jio) - jio 是一个类 [joi](https://github.com/hapijs/joi) 的 JSON schema 校验器。
 - [ozzo-validation](https://github.com/go-ozzo/ozzo-validation) - 支持校验多种数据类型（结构体、字符串、映射、切片等），校验规则可用常规代码结构表达以替代结构体标签，且可配置、可扩展。
+- [shak](https://github.com/yashx/shak) - 由泛型、可组合的规则函数构建的类型安全校验库，无需反射或 struct 标签。
 - [validate](https://github.com/gookit/validate) - Go 的数据校验与过滤包。支持校验 Map、Struct、Request（Form、JSON、url.Values、上传文件）数据及更多特性。
 - [validate](https://github.com/gobuffalo/validate) - 该包为编写 Go 应用的校验逻辑提供了一个框架。
 - [validator](https://github.com/go-playground/validator) - Go 结构体与字段校验，含跨字段、跨结构体、Map、切片与数组的深入校验。
@@ -3399,7 +3437,6 @@ _用于版本控制的库。_
 - [git-courer](https://github.com/Alejandro-M-P/git-courer) - 本地 MCP 服务器，使用 Ollama 执行 Git 操作以节省 token 并防止密钥泄露。
 - [git2go](https://github.com/libgit2/git2go) - libgit2 的 Go 绑定。
 - [githooks](https://github.com/gabyx/githooks) - 按仓库与全局共享的 Git 钩子，具备版本控制与自动更新。
-- [gitty](https://github.com/Omibranch/gitty) - 单一二进制的 Git/GitHub CLI，用一条命令取代 add→commit→push；语法人类可读，无外部依赖。
 - [go-git](https://github.com/go-git/go-git) - 纯 Go 实现的高度可扩展 Git 实现。
 - [go-vcs](https://github.com/sourcegraph/go-vcs) - 在 Go 中操作与检视 VCS 仓库。
 - [hercules](https://github.com/src-d/hercules) - 从 Git 仓库历史中获取深层洞见。
@@ -3427,6 +3464,7 @@ _用于视频处理的库。_
 - [mpeg-ts-analyzer](https://github.com/small-teton/mpeg-ts-analyzer) - MPEG-2 传输流分析器，检查 PCR 时序合规性并转储底层 TS、PSI 与 PES 结构。
 - [onvif-go](https://github.com/0x524a/onvif-go) - 面向 IP 摄像头的 ONVIF 客户端，含 WS-Discovery 与虚拟摄像头服务。
 - [rtspeek](https://github.com/0x524a/rtspeek) - 用于探测 RTSP 流的库与命令行工具，可报告可达性、延迟、编解码器与分辨率。
+- [subgo](https://github.com/kianelbo/subgo) - 处理字幕（.srt、.ass、.webvtt 等）的库与 CLI。
 - [v4l](https://github.com/korandiz/v4l) - 用 Go 编写的 Linux 视频采集库。
 
 **[⬆ 回到顶部](#contents)**
@@ -3441,6 +3479,7 @@ _全栈 Web 框架。_
 - [Atreugo](https://github.com/savsgio/atreugo) - 高性能、可扩展的微型 Web 框架，热路径零内存分配。
 - [Barf](https://github.com/opensaucerer/barf) - 基本上，这是一个用于构建 JSON Web API 的卓越框架。它完全 unobtrusive，不重复造轮子。其设计让上手轻松快捷，同时又足够灵活以应对更复杂的使用场景。
 - [Beego](https://github.com/beego/beego) - beego 是面向 Go 编程语言的开源高性能 Web 框架。
+- [BunGo](https://github.com/piotr-nierobisz/BunGo) - 全栈框架，将 Go 处理器与 React（JSX/TSX）视图结合，由内嵌 esbuild 编译，无需 Node.js 工具链。
 - [Confetti Framework](https://confetti-framework.github.io/docs/) - Confetti 是 Go 的 Web 应用框架，语法表达力强且优雅。Confetti 融合了 Laravel 的优雅与 Go 的简洁。
 - [Don](https://github.com/abemedia/go-don) - 高性能且易用的 API 框架。
 - [doors](https://github.com/doors-dev/doors) - 服务端驱动的框架，用纯 Go 构建有状态的响应式 Web 应用。
@@ -3524,6 +3563,7 @@ _全栈 Web 框架。_
 ### 路由器
 
 - [alien](https://github.com/gernest/alien) - 来自外太空的轻量高速 http 路由器。
+- [apex](https://github.com/vroomy/apex) - 高性能、零分配的 HTTP 路由，采用前缀树路由与 SIMD 加速的路径匹配。
 - [bellt](https://github.com/GuilhermeCaruso/bellt) - 一个简单的 Go HTTP 路由器。
 - [Bone](https://github.com/go-zoo/bone) - 闪电般快速的 HTTP 多路复用器。
 - [Bxog](https://github.com/claygod/Bxog) - Go 简单快速的 HTTP 路由器。它能应对难度、长度与嵌套各异的路由，并且懂得如何根据收到的参数构造 URL。
@@ -3532,6 +3572,7 @@ _全栈 Web 框架。_
 - [FastRouter](https://github.com/razonyang/fastrouter) - 用 Go 编写的快速灵活 HTTP 路由器。
 - [Fox](https://github.com/fox-toolkit/fox) - 面向构建反向代理与 API 网关的高性能 HTTP 路由器，一流支持在运行时变更路由。
 - [fursy](https://github.com/coregx/fursy) - HTTP 路由器，具备类型安全的泛型处理器、从代码自动生成 OpenAPI 3.1，以及 RFC 9457 错误响应。
+- [go-router](https://github.com/donseba/go-router) - 构建于 net/http 的 ServeMux 之上的路由，支持命名路由、分组、挂载、主机路由与中间件。
 - [goblin](https://github.com/bmf-san/goblin) - 基于字典树的 golang http 路由器。
 - [gocraft/web](https://github.com/gocraft/web) - Go 中的 mux 与中间件包。
 - [Goji](https://github.com/goji/goji) - Goji 是极简且灵活的 HTTP 请求多路复用器，支持 `net/context`。
@@ -3595,7 +3636,7 @@ _全栈 Web 框架。_
 _用于创建工作流的库。_
 
 - [Cadence-client](https://github.com/uber-go/cadence-client) - 用于在 Uber 出品的 Cadence 编排引擎之上编写工作流与活动的框架。
-- [Dagu](https://github.com/dagu-go/dagu) - 无代码工作流执行器。执行以简单 YAML 格式定义的 DAG。
+- [Dagu](https://github.com/dagucloud/dagu) - 工作流引擎，运行以 YAML 定义的命令、容器与 HTTP 调用组成的 DAG。
 - [durable-go](https://github.com/agenticenv/durable-go) - 面向单进程 Go 应用与 AI 智能体的持久化执行引擎，零依赖。
 - [Flowbaker](https://github.com/flowbaker/flowbaker) - 自托管执行引擎，用于构建、连接并自动化无代码工作流。
 - [go-dag](https://github.com/rhosocial/go-dag) - 用 Go 开发的框架，管理由有向无环图描述的工作流执行。
@@ -3769,7 +3810,6 @@ _使用 Go 编写的软件。_
 - [colima](https://github.com/abiosoft/colima) - macOS（及 Linux）上的容器运行时，配置极少。
 - [Ddosify](https://github.com/ddosify/ddosify) - 用 Golang 编写的高性能负载测试工具。
 - [decompose](https://github.com/s0rg/decompose) - 用于生成与处理 Docker 容器连接图的工具。
-- [Den](https://github.com/us/den) - 面向 AI 智能体的自托管沙箱运行时。开源的 E2B 替代方案。
 - [DepCharge](https://github.com/centerorbit/depcharge) - 帮助在大型项目的众多依赖之间编排命令执行。
 - [dish](https://github.com/thevxn/dish) - 轻量、可远程配置的监控服务。
 - [Docker](https://www.docker.com/) - 面向开发者与系统管理员的分布式应用开放平台。
@@ -3790,6 +3830,7 @@ _使用 Go 编写的软件。_
 - [Gitea](https://github.com/go-gitea/gitea) - Gogs 的分支，完全由社区驱动。
 - [gitea-github-migrator](https://git.jonasfranz.software/JonasFranzDEV/gitea-github-migrator) - 把你所有的 GitHub 仓库、issue、里程碑与标签迁移到你的 Gitea 实例。
 - [gitl](https://github.com/akomyagin/gitl) - 对 git 提交区间进行 AI 评审并给出风险评分（低/中/高）、生成变更日志，并汇总多仓库活动摘要。附带 GitHub Action。
+- [glsec](https://github.com/glsec/glsec) - 针对 GitLab CI/CD 流水线（.gitlab-ci.yml）的静态安全检测工具。
 - [go-furnace](https://github.com/go-furnace/go-furnace) - 用 Go 编写的托管方案。轻松把你的应用部署到 AWS、GCP 或 DigitalOcean。
 - [go-rocket-update](https://github.com/mouuff/go-rocket-update) - 让 Go 应用自更新的简便方式 —— 支持 Github 与 Gitlab。
 - [go-selfupdate](https://github.com/sanbornm/go-selfupdate) - 让你的 Go 应用能够自我更新。
@@ -3833,8 +3874,10 @@ _使用 Go 编写的软件。_
 - [Moby](https://github.com/moby/moby) - 面向容器生态的协作项目，用于组装基于容器的系统。
 - [Mora](https://github.com/emicklei/mora) - 用于访问 MongoDB 文档与元数据的 REST 服务器。
 - [mq-studio](https://github.com/amigoer/mq-studio) - 跨平台桌面客户端，用于管理与监控 RocketMQ、RabbitMQ、Kafka、Pulsar、Redis Stream、MQTT、NATS 与 ActiveMQ 集群。
+- [nightingale](https://github.com/ccfos/nightingale) - 自托管的监控与告警平台，覆盖指标、日志与数据库。
 - [ostent](https://github.com/ostrost/ostent) - 采集并展示系统指标，并可选转发至 Graphite 和/或 InfluxDB。
 - [Packer](https://github.com/mitchellh/packer) - Packer 是一个工具，可从单一源配置为多个平台创建一致的机器镜像。
+- [pattyGraph](https://github.com/jwminton/pattyGraph) - 实时 NGINX 日志分析器，提供交互式 TUI 与 JSONL 输出。
 - [Pewpew](https://github.com/bengadbois/pewpew) - 灵活的 HTTP 命令行压力测试工具。
 - [pingtower](https://github.com/crleonard/pingtower) - 面向网站与 API 的轻量自托管可用性监控。
 - [PipeCD](https://github.com/pipe-cd/pipecd) - GitOps 风格的持续交付平台，为任意应用提供一致的部署与运维体验。
@@ -3899,6 +3942,7 @@ _使用 Go 编写的软件。_
 - [gfile](https://github.com/Antonito/gfile) - 通过 WebRTC 在两台计算机之间安全传输文件，无需任何第三方。
 - [Go Package Store](https://github.com/shurcooL/Go-Package-Store) - 显示你 GOPATH 中 Go 包更新的应用。
 - [go-peerflix](https://github.com/Sioro-Neoku/go-peerflix) - 视频流 torrent 客户端。
+- [go-smart-proxy](https://github.com/apeironlab/go-smart-proxy) - 本地 HTTP 与 SOCKS5 代理，按网络、目标规则与代理链路由，专为在 NTLM 代理后方工作而构建。
 - [goblin](https://goblin.run) - 为用 Go 语言编写的 CLI 打造的云构建器。
 - [GoBoy](https://github.com/Humpheh/goboy) - 用 Go 编写的任天堂 Game Boy Color 模拟器。
 - [gocc](https://github.com/goccmack/gocc) - Gocc 是用 Go 编写的 Go 语言编译器套件。
@@ -4208,7 +4252,6 @@ _在这里添加你所在城市/国家的分会（请提交 **PR**）_
 - [Go Proverbs](https://go-proverbs.github.io/) - Rob Pike 的 Go 箴言。
 - [go.dev](https://go.dev/) - Go 开发者的集散地。
 - [gocryforhelp](https://github.com/ninedraft/gocryforhelp) - 需要帮助的 Go 项目合集。是开启 Go 开源之路的好起点。
-- [Golang Developer Jobs](https://golangjob.xyz) - 专为 Golang 相关岗位提供的开发者职位。
 - [Golang News](https://golangnews.com) - 关于 Go 编程的链接与资讯。
 - [Golang Nugget](https://golangnugget.com) - 每周一投递到你邮箱的 Go 最佳内容精选汇总。
 - [Golang Weekly](https://discu.eu/weekly/golang/) - 每周一发布的 Go 项目、教程与文章。
