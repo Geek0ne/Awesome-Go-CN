@@ -1,7 +1,7 @@
 <a id="awesome-go"></a>
 # Awesome Go 中文版
 
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
+[![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 [![Stars](https://img.shields.io/github/stars/Geek0ne/Awesome-Go-CN?style=social)](https://github.com/Geek0ne/Awesome-Go-CN/stargazers)
 [![Forks](https://img.shields.io/github/forks/Geek0ne/Awesome-Go-CN?style=social)](https://github.com/Geek0ne/Awesome-Go-CN/forks)
 [![Last Commit](https://img.shields.io/github/last-commit/Geek0ne/Awesome-Go-CN)](https://github.com/Geek0ne/Awesome-Go-CN/commits/main)
