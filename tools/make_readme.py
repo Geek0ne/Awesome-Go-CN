@@ -61,7 +61,9 @@ body_blocks = blocks[start:]
 body = render(body_blocks, anchors=True)
 
 # 目录标题本身也钉锚点，保持 #contents 可跳转
-body = body.replace("## 目录", '<a id="contents"></a>\n## 目录', 1)
+# 渲染器可能已为该标题注入同名锚点，先判重避免产生重复 id
+if 'id="contents"' not in body:
+    body = body.replace("## 目录", '<a id="contents"></a>\n## 目录', 1)
 
 out = HEADER + body
 Path("README.md").write_text(out, encoding="utf-8")
