@@ -17,7 +17,24 @@
 
 **你平时只需要扫一眼仓库的 Issues 列表。** 没 Issue = 上游没变化，不用管。
 
-想立刻检查也可以在 Actions 页���手动点 `Workflow dispatch`。
+想立刻检查也可以在 Actions 页面手动点 `Workflow dispatch`。
+
+### 推荐节奏：每月一次
+
+上游过去 30 天约 **74 次提交**，条目净增 **50~60 条**。按 2026-10-23 → 11-29 实测，
+37 天累计 **72 项变更**（新增 56 / 变更 4 / 删除 12），一次处理约 20~30 分钟。
+
+一条命令完成「拉上游 → 比对 → 导出待译清单」：
+
+```bash
+export HTTPS_PROXY=http://127.0.0.1:7897   # 本地访问 GitHub 需要代理
+python3 tools/monthly_sync.py
+```
+
+输出统计，并把待译清单写到 `.sync/todo_translate.json`。
+把它交给 AI 翻译，得到 `{"url": "中文", ...}` 形式的 JSON 后按第三节回填。
+
+如果本月无差异，脚本会直接提示「本月无需操作」，不必继续。
 
 ---
 
@@ -148,6 +165,7 @@ git add -A && git commit -m "feat: 与上游同步至 N 条" && git push origin 
 | `tools/sync_check.py` | 上游差异比对 | ✅ |
 | `tools/update_snapshot.py` | 更新比对基准 | ✅ |
 | `tools/verify.py` | 五项硬验收 | ✅ |
+| `tools/monthly_sync.py` | 月度同步助手：拉上游 + 比对 + 导出待译清单 | ✅ |
 | `blocks.json` | 解析中间产物 | ❌ 每次重建 |
 | `batch_*.json` | 翻译批次的临时草稿 | ❌ 每次重建 |
 
