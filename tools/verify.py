@@ -50,12 +50,17 @@ htrans = [b for b in heads if cjk.search(b.get("text", ""))]
 print(f"④ 标题汉化        {len(htrans)}/{len(heads)}")
 print(f"   条目描述汉化    {len(trans)}/{len(ent)}  (待后续批次)")
 
-# ⑤ 已知错误不得复现
+# ⑤ 已知错误不得复现；star 数统一用国际通行的 186K Stars 写法
 if "18.6k stars" in md:
     fails.append("star 数旧错残留")
+if "18.6 万" in md:
+    fails.append("star 写法仍是「18.6 万」，应为 186K Stars")
 if "back to top" in md:
     fails.append("back to top 未汉化")
-print(f"⑤ star 写法       {'18.6 万 ✅' if '18.6 万' in md else '❌ 缺失'}")
+ok_star = "186K Stars" in md
+print(f"⑤ star 写法       {'186K Stars ✅' if ok_star else '❌ 缺失'}")
+if not ok_star:
+    fails.append("star 写法缺失（应为 186K Stars）")
 
 print()
 if fails:

@@ -33,7 +33,7 @@ HEADER = """<a id="awesome-go"></a>
 
 ## 关于本项目
 
-这是对上游项目 [avelino/awesome-go](https://github.com/avelino/awesome-go)（**18.6 万 stars**）的**中文翻译版本**。
+这是对上游项目 [avelino/awesome-go](https://github.com/avelino/awesome-go)（**186K Stars**）的**中文翻译版本**。
 
 - **分类标题、条目描述已汉化**为中文，**库名、框架名、命令、字段等专有名词保持英文原样**，方便检索与对照
 - 每条目的**链接均指向原项目地址**，功能与上游完全一致
@@ -44,8 +44,8 @@ HEADER = """<a id="awesome-go"></a>
 - 按分类浏览：见下方[目录](#contents)
 - 按热度浏览：见上游的 [Star History](https://star-history.com/#avelino/awesome-go)
 - 贡献新条目：请遵循上游的[贡献指南](#contribution)
-- **同步上游更新**：本仓库由 GitHub Actions 每日自动检查上游；
-  发现差异会开启带 `上游同步` 标签的 Issue。参与翻译请阅读 [SYNC-GUIDE.md](SYNC-GUIDE.md)
+- **同步上游更新**：GitHub Actions 每日自动**检查**上游差异，有变化会开启带 `上游同步` 标签的 Issue；
+  翻译、重建与推送由人工执行，完整流程见 [SYNC-GUIDE.md](SYNC-GUIDE.md)
 
 ## 致谢与许可
 
