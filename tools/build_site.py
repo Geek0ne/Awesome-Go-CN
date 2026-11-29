@@ -123,6 +123,220 @@ def load_sections() -> tuple[list[dict], dict]:
     return sections, stats
 
 
+# ---------------------------------------------------------------- 分类图标
+# 内联 SVG（24x24 线性图标），零外部依赖。键为语义名，值为 path 片段。
+ICON_PATHS = {
+    "actor": '<circle cx="5.5" cy="12" r="2.2"/><circle cx="18.5" cy="6" r="2.2"/>'
+             '<circle cx="18.5" cy="18" r="2.2"/><path d="m7.5 11 8.8-4M7.5 13l8.8 4"/>',
+    "spark": '<path d="M12 3v3M12 18v3M4.5 12h3M16.5 12h3M6.2 6.2l2.1 2.1M15.7 15.7l2.1 2.1'
+             'M17.8 6.2l-2.1 2.1M8.3 15.7l-2.1 2.1"/><circle cx="12" cy="12" r="3"/>',
+    "music": '<path d="M9 18V5l10-2v13"/><circle cx="6" cy="18" r="2.6"/>'
+             '<circle cx="16" cy="16" r="2.6"/>',
+    "shieldCheck": '<path d="M12 3l7 3v6c0 4.4-3 7.9-7 9-4-1.1-7-4.6-7-9V6z"/>'
+                   '<path d="m9 12 2 2 4-4"/>',
+    "blocks": '<rect x="3" y="8" width="7" height="7" rx="1.6"/>'
+              '<rect x="14" y="8" width="7" height="7" rx="1.6"/><path d="M10 11.5h4"/>',
+    "bot": '<rect x="4" y="8" width="16" height="11" rx="3"/>'
+           '<path d="M12 4.5V8M9.2 13h.01M14.8 13h.01M9.5 16.2h5"/>',
+    "hammer": '<path d="m13.5 3 7 7-2.6 2.6-7-7z"/>'
+              '<path d="m11.6 7.4-8 8a1.8 1.8 0 0 0 0 2.6l2.4 2.4a1.8 1.8 0 0 0 2.6 0l8-8"/>',
+    "terminal": '<rect x="3" y="4" width="18" height="16" rx="2.5"/>'
+                '<path d="m7 9.5 3 2.8-3 2.8M13 15.2h4"/>',
+    "sliders": '<path d="M4 7h9M17 7h3M4 12h3M11 12h9M4 17h9M17 17h3"/>'
+               '<circle cx="15" cy="7" r="2"/><circle cx="9" cy="12" r="2"/>'
+               '<circle cx="15" cy="17" r="2"/>',
+    "loop": '<path d="M4 12a8 8 0 0 1 13.7-5.7L20 8"/><path d="M20 4v4h-4"/>'
+            '<path d="M20 12a8 8 0 0 1-13.7 5.7L4 16"/><path d="M4 20v-4h4"/>',
+    "palette": '<path d="M12 3a9 9 0 1 0 0 18h1.6a2 2 0 0 0 0-4H13a2 2 0 0 1 0-4h2'
+               'a5 5 0 0 0 5-5c0-2.8-3.6-5-8-5z"/><circle cx="8.2" cy="10" r="1"/>',
+    "split": '<circle cx="6" cy="6" r="2.4"/><circle cx="6" cy="18" r="2.4"/>'
+             '<circle cx="18" cy="12" r="2.4"/><path d="M8.4 6.8 15.6 11M8.4 17.2 15.6 13"/>',
+    "tree": '<circle cx="12" cy="5" r="2.3"/><circle cx="6" cy="18.5" r="2.3"/>'
+            '<circle cx="18" cy="18.5" r="2.3"/>'
+            '<path d="M12 7.3v3.2M12 10.5 8 16.3M12 10.5l4 5.8"/>',
+    "database": '<ellipse cx="12" cy="6" rx="8" ry="3"/>'
+                '<path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6"/>'
+                '<path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>',
+    "plug": '<path d="M9 3v6M15 3v6"/><path d="M6 9h12v3a6 6 0 0 1-12 0z"/>'
+            '<path d="M12 18v3"/>',
+    "clock": '<circle cx="12" cy="12" r="9"/><path d="M12 7.2V12l3.2 2"/>',
+    "globe": '<circle cx="12" cy="12" r="9"/><path d="M3 12h18"/>'
+             '<path d="M12 3c2.6 3 2.6 15 0 18M12 3c-2.6 3-2.6 15 0 18"/>',
+    "network": '<circle cx="12" cy="5" r="2.2"/><circle cx="5" cy="18" r="2.2"/>'
+               '<circle cx="19" cy="18" r="2.2"/>'
+               '<path d="M12 7.2v4.3M12 11.5 6.6 16.3M12 11.5l5.4 4.8"/>',
+    "refreshGlobe": '<path d="M4 12a8 8 0 0 1 8-8"/><path d="M20 12a8 8 0 0 1-8 8"/>'
+                    '<path d="m15.5 3.5 3 3-3 3"/><path d="m8.5 20.5-3-3 3-3"/>',
+    "mail": '<rect x="3" y="5" width="18" height="14" rx="2.5"/>'
+            '<path d="m4.5 7.5 7.5 5.5 7.5-5.5"/>',
+    "code": '<path d="m8.5 8-4.5 4 4.5 4M15.5 8l4.5 4-4.5 4"/>'
+            '<path d="m13.8 4.5-3.6 15"/>',
+    "alert": '<path d="M12 4 2.8 20h18.4z"/><path d="M12 10v4M12 17h.01"/>',
+    "file": '<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/>'
+            '<path d="M14 3v5h5"/>',
+    "chart": '<path d="M3 17l6-6 4 4 7-7"/><path d="M14 8h6v6"/>',
+    "form": '<rect x="3" y="5" width="18" height="6" rx="2"/>'
+            '<rect x="3" y="14" width="18" height="6" rx="2"/><path d="M7 8h6M7 17h4"/>',
+    "lambda": '<path d="M6 20c3.2 0 4.2-3 5.2-7S13 4 17 4"/><path d="M6 8h9"/>',
+    "gamepad": '<path d="M7.5 8h9a4 4 0 0 1 4 4v3.2a3 3 0 0 1-5.2 2.1L14 16h-4l-1.3 1.3'
+               'A3 3 0 0 1 3.5 15.2V12a4 4 0 0 1 4-4z"/>'
+               '<path d="M8 11.5v3M6.5 13h3M16.2 12h.01M18 13.8h.01"/>',
+    "wand": '<path d="m4 20 8.5-8.5"/><path d="m13 3 .9 2.6L16.5 6.5l-2.6.9L13 10l-.9-2.6'
+            'L9.5 6.5l2.6-.9z"/><path d="m18.5 12 .7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/>',
+    "pin": '<path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/>'
+           '<circle cx="12" cy="10" r="2.6"/>',
+    "gear": '<circle cx="12" cy="12" r="3"/>'
+            '<path d="M12 2.8v2.6M12 18.6v2.6M2.8 12h2.6M18.6 12h2.6M5.5 5.5l1.8 1.8'
+            'M16.7 16.7l1.8 1.8M18.5 5.5l-1.8 1.8M7.3 16.7l-1.8 1.8"/>',
+    "chip": '<rect x="7" y="7" width="10" height="10" rx="1.8"/>'
+            '<path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/>',
+    "goroutine": '<path d="M4 8h12M4 16h12"/><path d="m13 5 3 3-3 3M13 13l3 3-3 3"/>',
+    "window": '<rect x="3" y="4" width="18" height="16" rx="2.5"/>'
+              '<path d="M3 9h18M6.5 6.5h.01M9.5 6.5h.01"/>',
+    "image": '<rect x="3" y="4" width="18" height="16" rx="2.5"/>'
+             '<circle cx="8.5" cy="9.5" r="1.8"/><path d="m4 17.5 5-5 4 4 3-3 4 4"/>',
+    "wifi": '<path d="M4 9a13 13 0 0 1 16 0M7 12.6a9 9 0 0 1 10 0M9.8 16a5 5 0 0 1 4.4 0"/>'
+            '<circle cx="12" cy="19" r="1"/>',
+    "calendar": '<rect x="3" y="5" width="18" height="16" rx="2.5"/>'
+                '<path d="M8 3v4M16 3v4M3 10h18"/>',
+    "braces": '<path d="M9 3.5c-2 0-2.8 1-2.8 2.8v2.4c0 1.6-1 2.9-2.2 3.3 1.2.4 2.2 1.7 2.2 3.3'
+              'v2.4c0 1.8.8 2.8 2.8 2.8M15 3.5c2 0 2.8 1 2.8 2.8v2.4c0 1.6 1 2.9 2.2 3.3'
+              '-1.2.4-2.2 1.7-2.2 3.3v2.4c0 1.8-.8 2.8-2.8 2.8"/>',
+    "list": '<path d="M8.5 6h12M8.5 12h12M8.5 18h12"/>'
+            '<path d="M3.6 6h.01M3.6 12h.01M3.6 18h.01"/>',
+    "brain": '<circle cx="5" cy="6.5" r="2"/><circle cx="5" cy="17.5" r="2"/>'
+             '<circle cx="12" cy="12" r="2.2"/><circle cx="19" cy="6.5" r="2"/>'
+             '<circle cx="19" cy="17.5" r="2"/>'
+             '<path d="m7 7 3.2 3.4M7 17l3.2-3.4M14 8.6l3.2-1.6M14 15.4l3.2 1.6"/>',
+    "chat": '<path d="M21 12a8 8 0 0 1-11.7 7.1L4 20.4l1.3-4.9A8 8 0 1 1 21 12z"/>',
+    "grid": '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 4v16"/>',
+    "box": '<rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9h6v6H9z"/>',
+    "text": '<path d="M4 6.5h16M4 12h11M4 17.5h16"/>',
+    "textStar": '<path d="M3.5 7h10M3.5 12h7.5M3.5 17h10"/>'
+                '<path d="m18 10.5.9 2.4 2.4.9-2.4.9-.9 2.4-.9-2.4-2.4-.9 2.4-.9z"/>',
+    "triangle": '<path d="M12 4 21 19.5H3z"/><path d="m12 11 4.6 8.5M12 11 7.4 19.5"/>',
+    "table": '<rect x="3" y="4" width="18" height="16" rx="2"/>'
+             '<path d="M3 9.5h18M9 9.5v11M15 9.5v11"/>',
+    "package": '<path d="m12 3 8 4.6v9L12 21.2l-8-4.6v-9z"/>'
+               '<path d="M4 7.6 12 12.2l8-4.6M12 12.2v9"/>',
+    "bolt": '<path d="M13 2.5 5 13.5h6l-1 8 8-11h-6z"/>',
+    "search": '<circle cx="11" cy="11" r="6.6"/><path d="m16 16 4.6 4.6"/>',
+    "mirror": '<path d="M12 3v18"/><path d="M8 7.5 4 12l4 4.5zM16 7.5 20 12l-4 4.5z"/>',
+    "archive": '<rect x="3" y="4" width="18" height="5" rx="1.6"/>'
+               '<path d="M5 9v10a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 19 19V9"/>'
+               '<path d="M10 13.5h4"/>',
+    "flask": '<path d="M9 3h6M10 3v6.2L5.2 18.6A2 2 0 0 0 7 21.5h10a2 2 0 0 0 1.8-2.9'
+             'L14 9.2V3"/><path d="M7.6 14.5h8.8"/>',
+    "lock": '<rect x="4.5" y="10" width="15" height="10.5" rx="2.5"/>'
+            '<path d="M8 10V7a4 4 0 0 1 8 0v3"/><path d="M12 14v2.5"/>',
+    "swap": '<path d="M4 8.5h13l-3.2-3.2M20 15.5H7l3.2 3.2"/>',
+    "server": '<rect x="3" y="4" width="18" height="7" rx="2"/>'
+              '<rect x="3" y="13" width="18" height="7" rx="2"/>'
+              '<path d="M7 7.5h.01M7 16.5h.01"/>',
+    "waves": '<path d="M3 8.5c3 0 3 3 6 3s3-3 6-3 3 3 6 3"/>'
+             '<path d="M3 15.5c3 0 3 3 6 3s3-3 6-3 3 3 6 3"/>',
+    "template": '<rect x="3" y="4" width="18" height="16" rx="2.5"/>'
+                '<path d="M3 9h18M8 13.5h8M8 16.8h5"/>',
+    "check": '<path d="m4 12.5 5 5L20 6.5"/>',
+    "cloud": '<path d="M7 18.5a4.6 4.6 0 0 1-.6-9.1A6.2 6.2 0 0 1 18 10a4 4 0 0 1-.5 8.5z"/>',
+    "wrench": '<path d="M14.8 6.6a4.2 4.2 0 0 0 5.3 5.3L11 21a2.9 2.9 0 0 1-4.1-4.1z"/>'
+              '<path d="m14 7 3.5 3.5"/>',
+    "hash": '<path d="M4.5 9h15M4.5 15h15"/><path d="m9.5 4-2 16M16.5 4l-2 16"/>',
+    "checkCircle": '<circle cx="12" cy="12" r="9"/><path d="m8 12.2 2.8 2.8L16.2 9"/>',
+    "gitBranch": '<circle cx="6" cy="6" r="2.4"/><circle cx="6" cy="18" r="2.4"/>'
+                 '<circle cx="18" cy="9" r="2.4"/>'
+                 '<path d="M6 8.4v7.2M8.4 6h4.2A3.4 3.4 0 0 1 16 9.4V9"/>',
+    "video": '<rect x="3" y="6" width="12.5" height="12" rx="2.5"/>'
+             '<path d="m15.5 10.5 5.5-3v9l-5.5-3z"/>',
+    "browser": '<rect x="3" y="4" width="18" height="16" rx="2.5"/>'
+               '<path d="M3 9h18M6.3 6.5h.01M9 6.5h.01"/><circle cx="12" cy="14" r="2.2"/>',
+    "hexW": '<path d="m12 3 8 4.6v9L12 21.2l-8-4.6v-9z"/>'
+            '<path d="M8 10.5l1.4 4.6 2.2-3.6 2.2 3.6L15.5 10.5"/>',
+    "hook": '<path d="M8 14.2a3.6 3.6 0 1 1 2 3.2"/><path d="M13.5 6.2a3.6 3.6 0 1 1 1 3.3"/>'
+            '<path d="m9.8 10.4 3.4 3.4"/>',
+    "windows": '<path d="M4 5.2h6.6V12H4zM13.4 5.2H20V12h-6.6zM4 13.4h6.6V20H4z'
+               'M13.4 13.4H20V20h-6.6z"/>',
+    "flow": '<rect x="3" y="4" width="7" height="5" rx="1.6"/>'
+            '<rect x="14" y="15" width="7" height="5" rx="1.6"/>'
+            '<path d="M6.5 9v4.4a2.4 2.4 0 0 0 2.4 2.4H14"/>',
+    "xml": '<path d="M3 7.5 8 12l-5 4.5M21 7.5 16 12l5 4.5"/><path d="m13.5 5-3 14"/>',
+    "zeroTrust": '<path d="M12 3l7 3v6c0 4.4-3 7.9-7 9-4-1.1-7-4.6-7-9V6z"/>'
+                 '<path d="M12 9v3.2M12 15.2h.01"/>',
+    "scan": '<path d="M4 8V6.5A2.5 2.5 0 0 1 6.5 4H8M16 4h1.5A2.5 2.5 0 0 1 20 6.5V8'
+            'M20 16v1.5a2.5 2.5 0 0 1-2.5 2.5H16M8 20H6.5A2.5 2.5 0 0 1 4 17.5V16"/>'
+            '<path d="M8.5 12h7"/>',
+    "puzzle": '<path d="M10.2 4a2.2 2.2 0 1 1 4.4 0v.8h2.6a1.2 1.2 0 0 1 1.2 1.2v2.6h.8'
+              'a2.2 2.2 0 1 1 0 4.4h-.8V16a1.2 1.2 0 0 1-1.2 1.2h-2.6v.8a2.2 2.2 0 1 1-4.4 0'
+              'v-.8H7.6A1.2 1.2 0 0 1 6.4 16v-2.6h-.8a2.2 2.2 0 1 1 0-4.4h.8V5.9'
+              'a1.2 1.2 0 0 1 1.2-1.2h2.6z"/>',
+    "plus": '<path d="M12 5v14M5 12h14"/>',
+    "g": '<circle cx="12" cy="12" r="9"/>'
+         '<path d="M9.2 15.6V8.4h4.2a2.4 2.4 0 1 1 0 4.8H9.2"/>',
+    "cubeGrid": '<rect x="3" y="3" width="7" height="7" rx="1.6"/>'
+                '<rect x="14" y="3" width="7" height="7" rx="1.6"/>'
+                '<rect x="3" y="14" width="7" height="7" rx="1.6"/>'
+                '<rect x="14" y="14" width="7" height="7" rx="1.6"/>',
+    "gauge": '<path d="M4 18a8 8 0 1 1 16 0"/><path d="m12 14 4-4"/>'
+             '<circle cx="12" cy="14" r="1.6"/>',
+    "users": '<circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0"/>'
+             '<path d="M16.5 5.5a3 3 0 0 1 0 5.6M17.5 14a5 5 0 0 1 3.5 6"/>',
+    "book": '<path d="M4 5.5A2 2 0 0 1 6 3.5h13V20H6a2 2 0 0 0-2 2z"/>'
+            '<path d="M4 17.5h15"/>',
+    "gopher": '<circle cx="12" cy="13.5" r="5.2"/><circle cx="6.8" cy="6.5" r="2"/>'
+              '<circle cx="17.2" cy="6.5" r="2"/>'
+              '<path d="M10 13h.01M14 13h.01M10.5 16h3"/>',
+    "calendarUsers": '<rect x="3" y="5" width="18" height="16" rx="2.5"/>'
+                     '<path d="M8 3v4M16 3v4M3 10h18"/>'
+                     '<circle cx="12" cy="14.5" r="1.8"/><path d="M9 19a3 3 0 0 1 6 0"/>',
+    "pen": '<path d="m4 20 1.2-4.2L16.5 4.5a2.2 2.2 0 0 1 3.1 0l1 1a2.2 2.2 0 0 1 0 3.1'
+           'L9.2 19.8z"/><path d="m15 6 3 3"/>',
+    "share": '<circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/>'
+             '<circle cx="18" cy="18" r="2.5"/><path d="m8.3 10.8 7.4-3.6M8.3 13.2l7.4 3.6"/>',
+    "link": '<path d="M10.2 13.2a4 4 0 0 0 5.6 0l3-3a4 4 0 0 0-5.6-5.6l-1.6 1.6"/>'
+            '<path d="M13.8 10.8a4 4 0 0 0-5.6 0l-3 3a4 4 0 0 0 5.6 5.6l1.6-1.6"/>',
+}
+
+CATEGORY_ICON = {
+    "Actor 模型": "actor", "人工智能": "spark", "音频与音乐": "music",
+    "认证与授权": "shieldCheck", "区块链": "blocks", "机器人开发": "bot",
+    "构建自动化": "hammer", "命令行": "terminal", "配置": "sliders",
+    "持续集成": "loop", "CSS 预处理器": "palette", "数据集成框架": "split",
+    "数据结构与算法": "tree", "数据库": "database", "数据库驱动": "plug",
+    "日期与时间": "clock", "分布式系统": "network", "动态 DNS": "refreshGlobe",
+    "邮件": "mail", "可嵌入式脚本语言": "code", "错误处理": "alert",
+    "文件处理": "file", "金融": "chart", "表单": "form", "函数式": "lambda",
+    "游戏开发": "gamepad", "代码生成器": "wand", "地理信息": "pin",
+    "Go 编译器": "gear", "Goroutine 并发": "goroutine", "GUI": "window",
+    "硬件": "chip", "图像处理": "image", "物联网（IoT）": "wifi",
+    "任务调度": "calendar", "JSON": "braces", "日志": "list",
+    "机器学习": "brain", "消息": "chat", "Microsoft Office": "grid",
+    "杂项": "box", "自然语言处理": "textStar", "网络": "globe",
+    "OpenGL": "triangle", "ORM": "table", "包管理": "package",
+    "性能": "bolt", "查询语言": "search", "反射": "mirror",
+    "资源嵌入": "archive", "科学与数据分析": "flask", "安全": "lock",
+    "序列化": "swap", "服务器应用": "server", "流处理": "waves",
+    "模板引擎": "template", "测试": "check", "文本处理": "text",
+    "第三方 API": "cloud", "工具": "wrench", "UUID": "hash",
+    "数据校验": "checkCircle", "版本控制": "gitBranch", "视频": "video",
+    "Web 框架": "browser", "WebAssembly": "hexW", "Webhook 服务": "hook",
+    "Windows": "windows", "工作流框架": "flow", "XML": "xml",
+    "零信任": "zeroTrust", "代码分析": "scan", "编辑器插件": "puzzle",
+    "Go Generate 工具": "plus", "Go 工具": "g", "软件包": "cubeGrid",
+    "性能基准测试": "gauge", "会议": "users", "电子书": "book",
+    "Gopher 社区": "gopher", "Meetup 聚会": "calendarUsers",
+    "风格指南": "pen", "社交媒体": "share", "网站": "link",
+}
+
+
+def icon_svg(name: str, cls: str = "c-icon") -> str:
+    """返回分类图标的完整 SVG；未知分类回退到方块图标。"""
+    path = ICON_PATHS.get(CATEGORY_ICON.get(name, ""), ICON_PATHS["box"])
+    return (f'<span class="{cls}" aria-hidden="true">'
+            f'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" '
+            f'stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">'
+            f'{path}</svg></span>')
+
+
 # ---------------------------------------------------------------- 样式
 CSS = r"""
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -392,6 +606,17 @@ html[data-theme="light"] .card{background:linear-gradient(170deg,#fff,var(--pane
   transition:color .3s,background .3s;
 }
 .card:hover .c-num{color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,transparent)}
+.card .c-icon{
+  width:30px;height:30px;flex:none;border-radius:9px;
+  display:grid;place-items:center;
+  background:var(--code);color:var(--text-2);
+  transition:background .3s,color .3s,transform .4s var(--ease);
+}
+.card .c-icon svg{width:15.5px;height:15.5px}
+.card:hover .c-icon{
+  background:color-mix(in srgb,var(--accent) 15%,transparent);
+  color:var(--accent);transform:scale(1.08) rotate(-4deg);
+}
 .c-arrow{
   font-size:13px;color:var(--text-3);opacity:0;transform:translateX(-5px);
   transition:.35s var(--ease);
@@ -416,6 +641,15 @@ h1.title .bar{
   display:block;width:52px;height:3px;margin-top:18px;border-radius:2px;
   background:linear-gradient(90deg,var(--accent),var(--accent-2),transparent);
 }
+h1.title .title-icon{
+  display:inline-grid;place-items:center;vertical-align:middle;
+  width:46px;height:46px;border-radius:13px;margin-right:14px;
+  background:var(--code);border:1px solid var(--border);
+  color:var(--accent);transform:translateY(-4px);
+  transition:transform .5s var(--ease),border-color .3s;
+}
+h1.title .title-icon svg{width:23px;height:23px}
+h1.title:hover .title-icon{transform:translateY(-4px) rotate(-6deg);border-color:var(--border-hi)}
 .subtitle{margin-top:16px;color:var(--text-2);font-size:14.6px;max-width:780px;line-height:1.75}
 .toolbar{
   margin:22px 0 4px;font-size:12.8px;color:var(--text-3);
@@ -691,6 +925,7 @@ def build_index(sections: list[dict], stats: dict, site: str) -> str:
     def grid(items, offset=0):
         return '<div class="grid">' + "\n".join(
             f'<a class="card reveal" style="--i:{(i + offset) % 12}" href="c/{s["anchor"]}.html">'
+            f'{icon_svg(s["name"])}'
             f'<span class="c-name">{esc(s["name"])}</span>'
             f'<span class="c-num">{count_of(s)}</span>'
             f'<span class="c-arrow" aria-hidden="true">→</span></a>'
@@ -698,7 +933,7 @@ def build_index(sections: list[dict], stats: dict, site: str) -> str:
 
     body = f"""<main>
 <section class="hero"><div class="wrap">
-<div class="pill reveal"><span class="dot"></span>每日自动同步 avelino/awesome-go</div>
+<div class="pill reveal"><span class="dot"></span>每日自动检查上游更新</div>
 <h1 class="hero-title reveal">Awesome Go <span class="grad">中文版</span></h1>
 <p class="lead reveal">Go / Golang 生态优秀库、框架与工具的中文索引。全部条目已汉化，链接直达原项目，可作为学习路线与技术选型的参考。</p>
 <form class="search reveal" action="search.html" method="get" role="search">
@@ -710,7 +945,7 @@ def build_index(sections: list[dict], stats: dict, site: str) -> str:
 <div class="stat"><b data-count="{stats['sections']}">{stats['sections']}</b><span>个分类</span></div>
 <div class="stat"><b data-count="{stats['entries']}">{stats['entries']:,}</b><span>个条目</span></div>
 <div class="stat"><b>100%</b><span>中文描述</span></div>
-<div class="stat"><b>每日</b><span>同步上游</span></div>
+<div class="stat"><b>每日</b><span>检查上游</span></div>
 </div>
 </div></section>
 
@@ -740,7 +975,7 @@ def build_index(sections: list[dict], stats: dict, site: str) -> str:
     return page(
         title=f"Awesome Go 中文版 - Go / Golang 生态库、框架、工具中文索引（{stats['entries']} 条）",
         desc=(f"Awesome Go 中文版收录 {stats['entries']} 个 Go 库、框架与工具，"
-              f"覆盖 {stats['sections']} 个分类，全部附中文说明，每日同步上游 avelino/awesome-go。"),
+              f"覆盖 {stats['sections']} 个分类，全部附中文说明，每日检查上游更新。"),
         keywords="Go,Golang,Go 库,Go 框架,Go 工具,中文,awesome-go,Go 资源,Go 学习",
         canonical=f"{site}/", base="", active="home", body=body,
         jsonld=f'<script type="application/ld+json">\n{jsonld}\n</script>',
@@ -789,7 +1024,7 @@ def build_section(sec: dict, idx: int, sections: list[dict], site: str) -> str:
 <span>{esc(sec["group"])}</span><span class="sep">/</span>
 <span class="cur">{esc(sec["name"])}</span></div>
 <div class="page-head">
-<h1 class="title reveal">{esc(sec["name"])}<span class="bar"></span></h1>
+<h1 class="title reveal">{icon_svg(sec["name"], "title-icon")}{esc(sec["name"])}<span class="bar"></span></h1>
 <p class="subtitle reveal">{esc(desc)}</p>
 </div>
 <div class="toolbar">共 {n} 个条目 · 更新于 {date.today().isoformat()}</div>
