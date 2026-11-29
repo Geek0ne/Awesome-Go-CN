@@ -439,7 +439,8 @@ ul.items>li::before{
 ul.items>li:hover{background:var(--panel);transform:translateX(2px)}
 ul.items>li:hover::before{height:58%}
 ul.items .name{
-  font-weight:650;font-size:14.8px;letter-spacing:-.01em;
+  font-weight:700;font-size:14.8px;letter-spacing:-.01em;
+  color:var(--text);
   transition:color .25s;
 }
 ul.items>li:hover .name{color:var(--accent)}
@@ -474,6 +475,20 @@ h3.sub::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,colo
 .result .meta{color:var(--text-2);font-size:13.2px;margin-top:3px;line-height:1.6}
 .empty{color:var(--text-3);padding:48px 0;text-align:center;font-size:14px}
 mark{background:color-mix(in srgb,var(--accent) 22%,transparent);color:var(--text);padding:0 2px;border-radius:3px}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:24px;bottom:24px;z-index:40;
+  width:42px;height:42px;border-radius:12px;
+  border:1px solid var(--border);background:var(--panel-hi);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  color:var(--text-2);cursor:pointer;display:grid;place-items:center;
+  opacity:0;transform:translateY(14px) scale(.94);pointer-events:none;
+  transition:.4s var(--ease);box-shadow:var(--shadow);
+}
+.to-top.show{opacity:1;transform:none;pointer-events:auto}
+.to-top:hover{color:var(--accent);border-color:var(--border-hi);transform:translateY(-2px)}
+.to-top svg{width:17px;height:17px}
 
 /* 页脚 */
 footer{
@@ -600,11 +615,21 @@ try{{d.dataset.theme=localStorage.getItem('agc-theme')||'dark';}}catch(e){{}}}})
 <span>内容译自 avelino/awesome-go，版权归原作者所有</span>
 </div></footer>
 
+<button class="to-top" id="toTop" aria-label="回到顶部">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+ stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+</button>
+
 <script>
 (function(){{
   var nav=document.getElementById('nav');
-  var onScroll=function(){{nav.classList.toggle('scrolled',window.scrollY>8);}};
+  var toTop=document.getElementById('toTop');
+  var onScroll=function(){{
+    nav.classList.toggle('scrolled',window.scrollY>8);
+    toTop.classList.toggle('show',window.scrollY>700);
+  }};
   onScroll();addEventListener('scroll',onScroll,{{passive:true}});
+  toTop.addEventListener('click',function(){{scrollTo({{top:0,behavior:'smooth'}});}});
 
   var btn=document.getElementById('themeBtn');
   btn.addEventListener('click',function(){{
