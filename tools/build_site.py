@@ -573,11 +573,11 @@ h1.hero-title{
 }
 
 /* 分类卡片 */
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:11px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(212px,1fr));gap:11px}
 .card{
   position:relative;overflow:hidden;isolation:isolate;
   display:flex;align-items:center;gap:10px;
-  padding:15px 16px;border-radius:var(--r);
+  padding:13px 14px;min-height:60px;border-radius:var(--r);
   border:1px solid var(--border);
   background:linear-gradient(170deg,var(--panel-hi),var(--panel));
   transition:transform .4s var(--ease),border-color .3s,box-shadow .4s var(--ease);
@@ -597,8 +597,10 @@ html[data-theme="light"] .card{background:linear-gradient(170deg,#fff,var(--pane
 }
 .card:hover::before{opacity:1}
 .c-name{
-  font-size:14.2px;font-weight:600;letter-spacing:-.01em;
-  flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+  font-size:13.7px;font-weight:600;letter-spacing:-.01em;line-height:1.4;
+  flex:1;min-width:0;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;
+  overflow:hidden;word-break:break-word;
 }
 .c-num{
   font-size:11.5px;color:var(--text-3);font-variant-numeric:tabular-nums;
@@ -607,12 +609,12 @@ html[data-theme="light"] .card{background:linear-gradient(170deg,#fff,var(--pane
 }
 .card:hover .c-num{color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,transparent)}
 .card .c-icon{
-  width:30px;height:30px;flex:none;border-radius:9px;
+  width:28px;height:28px;flex:none;border-radius:8px;
   display:grid;place-items:center;
   background:var(--code);color:var(--text-2);
   transition:background .3s,color .3s,transform .4s var(--ease);
 }
-.card .c-icon svg{width:15.5px;height:15.5px}
+.card .c-icon svg{width:14.5px;height:14.5px}
 .card:hover .c-icon{
   background:color-mix(in srgb,var(--accent) 15%,transparent);
   color:var(--accent);transform:scale(1.08) rotate(-4deg);
@@ -754,8 +756,11 @@ footer{
   .logo-text{display:none}
   .stats{grid-template-columns:repeat(2,1fr);gap:10px}
   .hero{padding-top:44px}
-  .grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:9px}
-  .card{padding:13px 14px}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:9px}
+  .card{padding:11px 12px;min-height:56px;gap:8px}
+  .card .c-icon{width:26px;height:26px}
+  .card .c-icon svg{width:13.5px;height:13.5px}
+  .c-name{font-size:13px}
   ul.items>li{padding:12px 10px 12px 14px}
   .pager{grid-template-columns:1fr}
   .pager .next{align-items:flex-start;text-align:left}
