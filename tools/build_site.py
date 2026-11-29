@@ -328,10 +328,62 @@ CATEGORY_ICON = {
 }
 
 
+# 颜色按语义分组，组内用深浅两阶交替，避免相邻卡片整片同色。
+# 取值在深色背景上明亮、在浅色背景上仍可辨识（浅色主题会再压暗）。
+CATEGORY_COLOR = {
+    # 紫 · 智能与语言
+    "Actor 模型": "#a78bfa", "人工智能": "#c4b5fd", "机器人开发": "#a78bfa",
+    "机器学习": "#c4b5fd", "自然语言处理": "#a78bfa", "代码生成器": "#c4b5fd",
+    "编辑器插件": "#a78bfa", "序列化": "#c4b5fd",
+    # 粉 · 多媒体与社区
+    "音频与音乐": "#f472b6", "游戏开发": "#f9a8d4", "图像处理": "#f472b6",
+    "视频": "#f9a8d4", "社交媒体": "#f472b6",
+    # 红 · 安全与错误
+    "认证与授权": "#f87171", "错误处理": "#fca5a5", "Microsoft Office": "#f87171",
+    "安全": "#fca5a5", "零信任": "#f87171",
+    # 琥珀 · 文档、日程与链
+    "区块链": "#fbbf24", "任务调度": "#fcd34d", "JSON": "#fbbf24",
+    "会议": "#fcd34d", "电子书": "#fbbf24", "Meetup 聚会": "#fcd34d",
+    "风格指南": "#fbbf24",
+    # 橙 · 工具与构建
+    "构建自动化": "#fb923c", "命令行": "#fdba74", "配置": "#fb923c",
+    "持续集成": "#fdba74", "硬件": "#fb923c", "包管理": "#fdba74",
+    "工具": "#fb923c", "版本控制": "#fdba74", "工作流框架": "#fb923c",
+    "XML": "#fdba74", "Go Generate 工具": "#fb923c", "Go 工具": "#fdba74",
+    "软件包": "#fb923c",
+    # 天蓝 · Web 与前端
+    "CSS 预处理器": "#38bdf8", "表单": "#7dd3fc", "模板引擎": "#38bdf8",
+    "第三方 API": "#7dd3fc", "Web 框架": "#38bdf8", "Windows": "#7dd3fc",
+    "网站": "#38bdf8",
+    # 蓝 · 数据
+    "数据集成框架": "#60a5fa", "数据结构与算法": "#93c5fd", "数据库": "#60a5fa",
+    "数据库驱动": "#93c5fd", "邮件": "#60a5fa", "ORM": "#93c5fd",
+    "查询语言": "#60a5fa",
+    # 青 · 网络与分布式
+    "日期与时间": "#22d3ee", "分布式系统": "#67e8f9", "动态 DNS": "#22d3ee",
+    "物联网（IoT）": "#67e8f9", "消息": "#22d3ee", "网络": "#67e8f9",
+    "服务器应用": "#22d3ee", "流处理": "#67e8f9", "Webhook 服务": "#22d3ee",
+    "Gopher 社区": "#67e8f9",
+    # 石板 · 系统与底层
+    "可嵌入式脚本语言": "#94a3b8", "文件处理": "#cbd5e1", "函数式": "#94a3b8",
+    "Go 编译器": "#cbd5e1", "Goroutine 并发": "#94a3b8", "GUI": "#cbd5e1",
+    "日志": "#94a3b8", "杂项": "#cbd5e1", "OpenGL": "#94a3b8",
+    "反射": "#cbd5e1", "资源嵌入": "#94a3b8", "文本处理": "#cbd5e1",
+    "UUID": "#94a3b8",
+    # 绿 · 质量与领域
+    "金融": "#4ade80", "地理信息": "#86efac", "性能": "#4ade80",
+    "测试": "#86efac", "数据校验": "#4ade80", "代码分析": "#86efac",
+    "性能基准测试": "#4ade80",
+    # 青绿 / 靛 · 补充
+    "科学与数据分析": "#2dd4bf", "WebAssembly": "#818cf8",
+}
+
+
 def icon_svg(name: str, cls: str = "c-icon") -> str:
     """返回分类图标的完整 SVG；未知分类回退到方块图标。"""
     path = ICON_PATHS.get(CATEGORY_ICON.get(name, ""), ICON_PATHS["box"])
-    return (f'<span class="{cls}" aria-hidden="true">'
+    color = CATEGORY_COLOR.get(name, "#94a3b8")
+    return (f'<span class="{cls}" style="--c:{color}" aria-hidden="true">'
             f'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" '
             f'stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">'
             f'{path}</svg></span>')
@@ -584,6 +636,13 @@ h1.hero-title{
   box-shadow:0 1px 0 rgba(255,255,255,.03) inset;
 }
 html[data-theme="light"] .card{background:linear-gradient(170deg,#fff,var(--panel))}
+/* 浅色主题下把图标色压深，保证在白底上的对比度 */
+html[data-theme="light"] .card .c-icon,
+html[data-theme="light"] h1.title .title-icon{
+  background:color-mix(in srgb,var(--c) 17%,#fff);
+  color:color-mix(in srgb,var(--c) 66%,#000);
+  border-color:color-mix(in srgb,var(--c) 34%,transparent);
+}
 .card::before{
   content:"";position:absolute;inset:0;z-index:-1;opacity:0;
   background:radial-gradient(220px circle at var(--mx,50%) var(--my,50%),
@@ -611,13 +670,16 @@ html[data-theme="light"] .card{background:linear-gradient(170deg,#fff,var(--pane
 .card .c-icon{
   width:28px;height:28px;flex:none;border-radius:8px;
   display:grid;place-items:center;
-  background:var(--code);color:var(--text-2);
-  transition:background .3s,color .3s,transform .4s var(--ease);
+  background:color-mix(in srgb,var(--c) 15%,transparent);
+  color:var(--c);
+  border:1px solid color-mix(in srgb,var(--c) 22%,transparent);
+  transition:background .3s,color .3s,transform .4s var(--ease),border-color .3s;
 }
 .card .c-icon svg{width:14.5px;height:14.5px}
 .card:hover .c-icon{
-  background:color-mix(in srgb,var(--accent) 15%,transparent);
-  color:var(--accent);transform:scale(1.08) rotate(-4deg);
+  background:color-mix(in srgb,var(--c) 26%,transparent);
+  border-color:color-mix(in srgb,var(--c) 48%,transparent);
+  transform:scale(1.08) rotate(-4deg);
 }
 .c-arrow{
   font-size:13px;color:var(--text-3);opacity:0;transform:translateX(-5px);
@@ -646,12 +708,17 @@ h1.title .bar{
 h1.title .title-icon{
   display:inline-grid;place-items:center;vertical-align:middle;
   width:46px;height:46px;border-radius:13px;margin-right:14px;
-  background:var(--code);border:1px solid var(--border);
-  color:var(--accent);transform:translateY(-4px);
-  transition:transform .5s var(--ease),border-color .3s;
+  background:color-mix(in srgb,var(--c) 14%,transparent);
+  border:1px solid color-mix(in srgb,var(--c) 26%,transparent);
+  color:var(--c);transform:translateY(-4px);
+  transition:transform .5s var(--ease),border-color .3s,background .3s;
 }
 h1.title .title-icon svg{width:23px;height:23px}
-h1.title:hover .title-icon{transform:translateY(-4px) rotate(-6deg);border-color:var(--border-hi)}
+h1.title:hover .title-icon{
+  transform:translateY(-4px) rotate(-6deg);
+  border-color:color-mix(in srgb,var(--c) 48%,transparent);
+  background:color-mix(in srgb,var(--c) 22%,transparent);
+}
 .subtitle{margin-top:16px;color:var(--text-2);font-size:14.6px;max-width:780px;line-height:1.75}
 .toolbar{
   margin:22px 0 4px;font-size:12.8px;color:var(--text-3);
