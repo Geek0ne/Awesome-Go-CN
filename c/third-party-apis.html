@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第三方 API - 116 个 Go 库与工具 | Awesome Go 中文版</title>
+<meta name="description" content="第三方 API分类收录 116 个条目，包括 airtable、anaconda、appstore-sdk-go 等。内容来自 awesome-go 上游，已全部汉化并持续同步。">
+<meta name="keywords" content="第三方 API,Go,第三方 API库,Golang,中文,awesome-go">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="Geek0ne">
+<meta name="theme-color" content="#04090c">
+<link rel="canonical" href="https://geek0ne.github.io/Awesome-Go-CN/c/third-party-apis.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Awesome Go 中文版">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="第三方 API - 116 个 Go 库与工具 | Awesome Go 中文版">
+<meta property="og:description" content="第三方 API分类收录 116 个条目，包括 airtable、anaconda、appstore-sdk-go 等。内容来自 awesome-go 上游，已全部汉化并持续同步。">
+<meta property="og:url" content="https://geek0ne.github.io/Awesome-Go-CN/c/third-party-apis.html">
+<meta property="og:image" content="https://opengraph.githubassets.com/1/Geek0ne/Awesome-Go-CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="第三方 API - 116 个 Go 库与工具 | Awesome Go 中文版">
+<meta name="twitter:description" content="第三方 API分类收录 116 个条目，包括 airtable、anaconda、appstore-sdk-go 等。内容来自 awesome-go 上游，已全部汉化并持续同步。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2300d2f2'/%3E%3Ctext x='32' y='45' font-size='36' font-family='monospace' font-weight='bold' text-anchor='middle' fill='%23041a20'%3EG%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="../assets/style.css" as="style">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+(function(){var d=document.documentElement;d.classList.remove('no-js');
+try{d.dataset.theme=localStorage.getItem('agc-theme')||'dark';}catch(e){}})();
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "CollectionPage",
+   "name": "第三方 API - Awesome Go 中文版",
+   "description": "第三方 API分类收录 116 个条目，包括 airtable、anaconda、appstore-sdk-go 等。内容来自 awesome-go 上游，已全部汉化并持续同步。",
+   "url": "https://geek0ne.github.io/Awesome-Go-CN/c/third-party-apis.html",
+   "inLanguage": "zh-CN",
+   "isPartOf": {
+    "@type": "WebSite",
+    "name": "Awesome Go 中文版",
+    "url": "https://geek0ne.github.io/Awesome-Go-CN"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "首页",
+     "item": "https://geek0ne.github.io/Awesome-Go-CN/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Awesome Go 中文版"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "第三方 API",
+     "item": "https://geek0ne.github.io/Awesome-Go-CN/c/third-party-apis.html"
+    }
+   ]
+  },
+  {
+   "@type": "ItemList",
+   "name": "第三方 API 项目列表",
+   "numberOfItems": 116,
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "airtable",
+     "url": "https://github.com/mehanizm/airtable"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "anaconda",
+     "url": "https://github.com/ChimeraCoder/anaconda"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "appstore-sdk-go",
+     "url": "https://github.com/Kachit/appstore-sdk-go"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "aws-encryption-sdk-go",
+     "url": "https://github.com/chainifynet/aws-encryption-sdk-go"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "aws-sdk-go",
+     "url": "https://github.com/aws/aws-sdk-go-v2"
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "name": "birdeye-go",
+     "url": "https://github.com/tigusigalpa/birdeye-go"
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "name": "bqwriter",
+     "url": "https://github.com/OTA-Insight/bqwriter"
+    },
+    {
+     "@type": "ListItem",
+     "position": 8,
+     "name": "brewerydb",
+     "url": "https://github.com/naegelejd/brewerydb"
+    },
+    {
+     "@type": "ListItem",
+     "position": 9,
+     "name": "cachet",
+     "url": "https://github.com/andygrunwald/cachet"
+    },
+    {
+     "@type": "ListItem",
+     "position": 10,
+     "name": "circleci",
+     "url": "https://github.com/jszwedko/go-circleci"
+    },
+    {
+     "@type": "ListItem",
+     "position": 11,
+     "name": "codeship-go",
+     "url": "https://github.com/codeship/codeship-go"
+    },
+    {
+     "@type": "ListItem",
+     "position": 12,
+     "name": "coinglass-go",
+     "url": "https://github.com/tigusigalpa/coinglass-go"
+    },
+    {
+     "@type": "ListItem",
+     "position": 13,
+     "name": "coinpaprika-go",
+     "url": "https://github.com/coinpaprika/coinpaprika-api-go-client"
+    },
+    {
+     "@type": "ListItem",
+     "position": 14,
+     "name": "colony-sdk-go",
+     "url": "https://github.com/TheColonyCC/colony-sdk-go"
+    },
+    {
+     "@type": "ListItem",
+     "position": 15,
+     "name": "device-check-go",
+     "url": "https://github.com/rinchsan/device-check-go"
+    },
+    {
+     "@type": "ListItem",
+     "position": 16,
+     "name": "discordgo",
+     "url": "https://github.com/bwmarrin/discordgo"
+    },
+    {
+     "@type": "ListItem",
+     "position": 17,
+     "name": "disgo",
+     "url": "https://github.com/switchupcb/disgo"
+    },
+    {
+     "@type": "ListItem",
+     "position": 18,
+     "name": "dusupay-sdk-go",
+     "url": "https://github.com/Kachit/dusupay-sdk-go"
+    },
+    {
+     "@type": "ListItem",
+     "position": 19,
+     "name": "ethrpc",
+     "url": "https://github.com/onrik/ethrpc"
+    },
+    {
+     "@type": "ListItem",
+     "position": 20,
+     "name": "facebook",
+     "url": "https://github.com/huandu/facebook"
+    },
+    {
+     "@type": "ListItem",
+     "position": 21,
+     "name": "fasapay-sdk-go",
+     "url": "https://github.com/Kachit/fasapay-sdk-go"
+    },
+    {
+     "@type": "ListItem",
+     "position": 22,
+     "name": "fcm",
+     "url": "https://github.com/maddevsio/fcm"
+    },
+    {
+     "@type": "ListItem",
+     "position": 23,
+     "name": "featureflip-go",
+     "url": "https://github.com/canopy-labs/featureflip-go"
+    },
+    {
+     "@type": "ListItem",
+     "position": 24,
+     "name": "gads",
+     "url": "https://github.com/emiddleton/gads"
+    },
+    {
+     "@type": "ListItem",
+     "position": 25,
+     "name": "gcm",
+     "url": "https://github.com/Aorioli/gcm"
+    },
+    {
+     "@type": "ListItem",
+     "position": 26,
+     "name": "geo-golang",
+     "url": "https://github.com/codingsince1985/geo-golang"
+    },
+    {
+     "@type": "ListItem",
+     "position": 27,
+     "name": "gghstats",
+     "url": "https://github.com/hrodrig/gghstats"
+    },
+    {
+     "@type": "ListItem",
+     "position": 28,
+     "name": "github",
+     "url": "https://github.com/google/go-github"
+    },
+    {
+     "@type": "ListItem",
+     "position": 29,
+     "name": "githubql",
+     "url": "https://github.com/shurcooL/githubql"
+    },
+    {
+     "@type": "ListItem",
+     "position": 30,
+     "name": "go-atlassian",
+     "url": "https://github.com/ctreminiom/go-atlassian"
+    },
+    {
+     "@type": "ListItem",
+     "position": 31,
+     "name": "go-aws-news",
+     "url": "https://github.com/circa10a/go-aws-news"
+    },
+    {
+     "@type": "ListItem",
+     "position": 32,
+     "name": "go-chronos",
+     "url": "https://github.com/axelspringer/go-chronos"
+    },
+    {
+     "@type": "ListItem",
+     "position": 33,
+     "name": "go-gerrit",
+     "url": "https://github.com/andygrunwald/go-gerrit"
+    },
+    {
+     "@type": "ListItem",
+     "position": 34,
+     "name": "go-hacknews",
+     "url": "https://github.com/PaulRosset/go-hacknews"
+    },
+    {
+     "@type": "ListItem",
+     "position": 35,
+     "name": "go-here",
+     "url": "https://github.com/abdullahselek/go-here"
+    },
+    {
+     "@type": "ListItem",
+     "position": 36,
+     "name": "go-hibp",
+     "url": "https://github.com/wneessen/go-hibp"
+    },
+    {
+     "@type": "ListItem",
+     "position": 37,
+     "name": "go-imgur",
+     "url": "https://github.com/koffeinsource/go-imgur"
+    },
+    {
+     "@type": "ListItem",
+     "position": 38,
+     "name": "go-jira",
+     "url": "https://github.com/andygrunwald/go-jira"
+    },
+    {
+     "@type": "ListItem",
+     "position": 39,
+     "name": "go-lark",
+     "url": "https://github.com/go-lark/lark"
+    },
+    {
+     "@type": "ListItem",
+     "position": 40,
+     "name": "go-marathon",
+     "url": "https://github.com/gambol99/go-marathon"
+    },
+    {
+     "@type": "ListItem",
+     "position": 41,
+     "name": "go-myanimelist",
+     "url": "https://github.com/nstratos/go-myanimelist"
+    },
+    {
+     "@type": "ListItem",
+     "position": 42,
+     "name": "go-openai",
+     "url": "https://github.com/sashabaranov/go-openai"
+    },
+    {
+     "@type": "ListItem",
+     "position": 43,
+     "name": "go-openproject",
+     "url": "https://github.com/manuelbcd/go-openproject"
+    },
+    {
+     "@type": "ListItem",
+     "position": 44,
+     "name": "go-postman-collection",
+     "url": "https://github.com/rbretecher/go-postman-collection"
+    },
+    {
+     "@type": "ListItem",
+     "position": 45,
+     "name": "go-redoc",
+     "url": "https://github.com/mvrilo/go-redoc"
+    },
+    {
+     "@type": "ListItem",
+     "position": 46,
+     "name": "go-restcountries",
+     "url": "https://github.com/chriscross0/go-restcountries"
+    },
+    {
+     "@type": "ListItem",
+     "position": 47,
+     "name": "go-salesforce",
+     "url": "https://github.com/k-capehart/go-salesforce"
+    },
+    {
+     "@type": "ListItem",
+     "position": 48,
+     "name": "go-sophos",
+     "url": "https://github.com/esurdam/go-sophos"
+    },
+    {
+     "@type": "ListItem",
+     "position": 49,
+     "name": "go-swagger-ui",
+     "url": "https://github.com/esurdam/go-swagger-ui"
+    },
+    {
+     "@type": "ListItem",
+     "position": 50,
+     "name": "go-telegraph",
+     "url": "https://gitlab.com/toby3d/telegraph"
+    },
+    {
+     "@type": "ListItem",
+     "position": 51,
+     "name": "go-trending",
+     "url": "https://github.com/andygrunwald/go-trending"
+    },
+    {
+     "@type": "ListItem",
+     "position": 52,
+     "name": "go-unsplash",
+     "url": "https://github.com/hbagdi/go-unsplash"
+    },
+    {
+     "@type": "ListItem",
+     "position": 53,
+     "name": "go-xkcd",
+     "url": "https://github.com/nishanths/go-xkcd"
+    },
+    {
+     "@type": "ListItem",
+     "position": 54,
+     "name": "go-yapla",
+     "url": "https://gitlab.com/adrienK/go-yapla"
+    },
+    {
+     "@type": "ListItem",
+     "position": 55,
+     "name": "goagi",
+     "url": "https://github.com/staskobzar/goagi"
+    },
+    {
+     "@type": "ListItem",
+     "position": 56,
+     "name": "goami2",
+     "url": "https://github.com/staskobzar/goami2"
+    },
+    {
+     "@type": "ListItem",
+     "position": 57,
+     "name": "GoFreeDB",
+     "url": "https://github.com/FreeLeh/GoFreeDB"
+    },
+    {
+     "@type": "ListItem",
+     "position": 58,
+     "name": "gogtrends",
+     "url": "https://github.com/groovili/gogtrends"
+    },
+    {
+     "@type": "ListItem",
+     "position": 59,
+     "name": "golang-tmdb",
+     "url": "https://github.com/cyruzin/golang-tmdb"
+    },
+    {
+     "@type": "ListItem",
+     "position": 60,
+     "name": "golyrics",
+     "url": "https://github.com/mamal72/golyrics"
+    },
+    {
+     "@type": "ListItem",
+     "position": 61,
+     "name": "gomalshare",
+     "url": "https://github.com/MonaxGT/gomalshare"
+    },
+    {
+     "@type": "ListItem",
+     "position": 62,
+     "name": "GoMusicBrainz",
+     "url": "https://github.com/michiwend/gomusicbrainz"
+    },
+    {
+     "@type": "ListItem",
+     "position": 63,
+     "name": "google",
+     "url": "https://github.com/google/google-api-go-client"
+    },
+    {
+     "@type": "ListItem",
+     "position": 64,
+     "name": "google-analytics",
+     "url": "https://github.com/chonthu/go-google-analytics"
+    },
+    {
+     "@type": "ListItem",
+     "position": 65,
+     "name": "google-cloud",
+     "url": "https://github.com/GoogleCloudPlatform/gcloud-golang"
+    },
+    {
+     "@type": "ListItem",
+     "position": 66,
+     "name": "gopaapi5",
+     "url": "https://github.com/utekaravinash/gopaapi5"
+    },
+    {
+     "@type": "ListItem",
+     "position": 67,
+     "name": "gopensky",
+     "url": "https://github.com/navidys/gopensky"
+    },
+    {
+     "@type": "ListItem",
+     "position": 68,
+     "name": "gosip",
+     "url": "https://github.com/koltyakov/gosip"
+    },
+    {
+     "@type": "ListItem",
+     "position": 69,
+     "name": "gostorm",
+     "url": "https://github.com/jsgilmore/gostorm"
+    },
+    {
+     "@type": "ListItem",
+     "position": 70,
+     "name": "hipchat",
+     "url": "https://github.com/andybons/hipchat"
+    },
+    {
+     "@type": "ListItem",
+     "position": 71,
+     "name": "hipchat (xmpp)",
+     "url": "https://github.com/daneharrigan/hipchat"
+    },
+    {
+     "@type": "ListItem",
+     "position": 72,
+     "name": "httpsms-go",
+     "url": "https://github.com/NdoleStudio/httpsms-go"
+    },
+    {
+     "@type": "ListItem",
+     "position": 73,
+     "name": "igdb",
+     "url": "https://github.com/Henry-Sarabia/igdb"
+    },
+    {
+     "@type": "ListItem",
+     "position": 74,
+     "name": "ip2location-io-go",
+     "url": "https://github.com/ip2location/ip2location-io-go"
+    },
+    {
+     "@type": "ListItem",
+     "position": 75,
+     "name": "jokeapi-go",
+     "url": "https://github.com/icelain/jokeapi"
+    },
+    {
+     "@type": "ListItem",
+     "position": 76,
+     "name": "lark",
+     "url": "https://github.com/chyroc/lark"
+    },
+    {
+     "@type": "ListItem",
+     "position": 77,
+     "name": "lastpass-go",
+     "url": "https://github.com/ansd/lastpass-go"
+    },
+    {
+     "@type": "ListItem",
+     "position": 78,
+     "name": "lemonsqueezy-go",
+     "url": "https://github.com/NdoleStudio/lemonsqueezy-go"
+    },
+    {
+     "@type": "ListItem",
+     "position": 79,
+     "name": "libgoffi",
+     "url": "https://github.com/clevabit/libgoffi"
+    },
+    {
+     "@type": "ListItem",
+     "position": 80,
+     "name": "libopenapi",
+     "url": "https://github.com/pb33f/libopenapi"
+    },
+    {
+     "@type": "ListItem",
+     "position": 81,
+     "name": "manus-ai-go",
+     "url": "https://github.com/tigusigalpa/manus-ai-go"
+    },
+    {
+     "@type": "ListItem",
+     "position": 82,
+     "name": "Medium",
+     "url": "https://github.com/Medium/medium-sdk-go"
+    },
+    {
+     "@type": "ListItem",
+     "position": 83,
+     "name": "megos",
+     "url": "https://github.com/andygrunwald/megos"
+    },
+    {
+     "@type": "ListItem",
+     "position": 84,
+     "name": "minio-go",
+     "url": "https://github.com/minio/minio-go"
+    },
+    {
+     "@type": "ListItem",
+     "position": 85,
+     "name": "mixpanel",
+     "url": "https://github.com/dukex/mixpanel"
+    },
+    {
+     "@type": "ListItem",
+     "position": 86,
+     "name": "nansen-go",
+     "url": "https://github.com/tigusigalpa/nansen-go"
+    },
+    {
+     "@type": "ListItem",
+     "position": 87,
+     "name": "newsapi-go",
+     "url": "https://github.com/jellydator/newsapi-go"
+    },
+    {
+     "@type": "ListItem",
+     "position": 88,
+     "name": "openaigo",
+     "url": "https://github.com/otiai10/openaigo"
+    },
+    {
+     "@type": "ListItem",
+     "position": 89,
+     "name": "openapi",
+     "url": "https://github.com/speakeasy-api/openapi"
+    },
+    {
+     "@type": "ListItem",
+     "position": 90,
+     "name": "patreon-go",
+     "url": "https://github.com/mxpv/patreon-go"
+    },
+    {
+     "@type": "ListItem",
+     "position": 91,
+     "name": "paypal",
+     "url": "https://github.com/logpacker/PayPal-Go-SDK"
+    },
+    {
+     "@type": "ListItem",
+     "position": 92,
+     "name": "playlyfe",
+     "url": "https://github.com/playlyfe/playlyfe-go-sdk"
+    },
+    {
+     "@type": "ListItem",
+     "position": 93,
+     "name": "pushover",
+     "url": "https://github.com/gregdel/pushover"
+    },
+    {
+     "@type": "ListItem",
+     "position": 94,
+     "name": "rawg-sdk-go",
+     "url": "https://github.com/dimuska139/rawg-sdk-go"
+    },
+    {
+     "@type": "ListItem",
+     "position": 95,
+     "name": "shopify",
+     "url": "https://github.com/rapito/go-shopify"
+    },
+    {
+     "@type": "ListItem",
+     "position": 96,
+     "name": "simples3",
+     "url": "https://github.com/rhnvrm/simples3"
+    },
+    {
+     "@type": "ListItem",
+     "position": 97,
+     "name": "slack",
+     "url": "https://github.com/slack-go/slack"
+    },
+    {
+     "@type": "ListItem",
+     "position": 98,
+     "name": "smite",
+     "url": "https://github.com/sergiotapia/smitego"
+    },
+    {
+     "@type": "ListItem",
+     "position": 99,
+     "name": "snaprender-go",
+     "url": "https://github.com/User0856/snaprender-go"
+    },
+    {
+     "@type": "ListItem",
+     "position": 100,
+     "name": "sonarqube-client-go",
+     "url": "https://github.com/BoxBoxJason/sonarqube-client-go"
+    },
+    {
+     "@type": "ListItem",
+     "position": 101,
+     "name": "spec",
+     "url": "https://github.com/oaswrap/spec"
+    },
+    {
+     "@type": "ListItem",
+     "position": 102,
+     "name": "spotify",
+     "url": "https://github.com/rapito/go-spotify"
+    },
+    {
+     "@type": "ListItem",
+     "position": 103,
+     "name": "steam",
+     "url": "https://github.com/sostronk/go-steam"
+    },
+    {
+     "@type": "ListItem",
+     "position": 104,
+     "name": "stripe",
+     "url": "https://github.com/stripe/stripe-go"
+    },
+    {
+     "@type": "ListItem",
+     "position": 105,
+     "name": "swag",
+     "url": "https://github.com/zc2638/swag"
+    },
+    {
+     "@type": "ListItem",
+     "position": 106,
+     "name": "textbelt",
+     "url": "https://github.com/dietsche/textbelt"
+    },
+    {
+     "@type": "ListItem",
+     "position": 107,
+     "name": "threads-go",
+     "url": "https://github.com/tirthpatell/threads-go"
+    },
+    {
+     "@type": "ListItem",
+     "position": 108,
+     "name": "Trello",
+     "url": "https://github.com/adlio/trello"
+    },
+    {
+     "@type": "ListItem",
+     "position": 109,
+     "name": "TripAdvisor",
+     "url": "https://github.com/mrbenosborne/tripadvisor-golang"
+    },
+    {
+     "@type": "ListItem",
+     "position": 110,
+     "name": "tumblr",
+     "url": "https://github.com/mattcunningham/gumblr"
+    },
+    {
+     "@type": "ListItem",
+     "position": 111,
+     "name": "uptimerobot",
+     "url": "https://github.com/bitfield/uptimerobot"
+    },
+    {
+     "@type": "ListItem",
+     "position": 112,
+     "name": "vl-go",
+     "url": "https://github.com/verifid/vl-go"
+    },
+    {
+     "@type": "ListItem",
+     "position": 113,
+     "name": "webhooks",
+     "url": "https://github.com/go-playground/webhooks"
+    },
+    {
+     "@type": "ListItem",
+     "position": 114,
+     "name": "wit-go",
+     "url": "https://github.com/wit-ai/wit-go"
+    },
+    {
+     "@type": "ListItem",
+     "position": 115,
+     "name": "ynab",
+     "url": "https://github.com/brunomvsouza/ynab.go"
+    },
+    {
+     "@type": "ListItem",
+     "position": 116,
+     "name": "zooz",
+     "url": "https://github.com/gojuno/go-zooz"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<div class="aurora" aria-hidden="true"></div>
+<div class="noise" aria-hidden="true"></div>
+
+<header class="nav" id="nav"><div class="wrap nav-inner">
+<a class="logo" href="../index.html">
+<span class="logo-mark">G</span><span class="logo-text">Awesome Go&nbsp;<b>中文版</b></span>
+</a>
+<nav class="links">
+<a href="../index.html" class="active">分类</a>
+<a href="../search.html">搜索</a>
+<a href="https://github.com/Geek0ne/Awesome-Go-CN" target="_blank" rel="noopener">GitHub</a>
+</nav>
+<button class="theme" id="themeBtn" aria-label="切换深浅色主题"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+</div></header>
+
+<main class="wrap">
+<div class="crumb"><a href="../index.html">首页</a><span class="sep">/</span>
+<span>Awesome Go 中文版</span><span class="sep">/</span>
+<span class="cur">第三方 API</span></div>
+<div class="page-head">
+<h1 class="title reveal"><span class="title-icon" style="--c:#7dd3fc" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18.5a4.6 4.6 0 0 1-.6-9.1A6.2 6.2 0 0 1 18 10a4 4 0 0 1-.5 8.5z"/></svg></span>第三方 API<span class="bar"></span></h1>
+<p class="subtitle reveal">第三方 API分类收录 116 个条目，包括 airtable、anaconda、appstore-sdk-go 等。内容来自 awesome-go 上游，已全部汉化并持续同步。</p>
+</div>
+<div class="toolbar">共 116 个条目 · 更新于 2026-11-29</div>
+<ul class="items">
+<li class="reveal" style="--i:0"><a class="name" href="https://github.com/mehanizm/airtable" target="_blank" rel="noopener">airtable</a><p class="desc"><a href="https://airtable.com/api" target="_blank" rel="noopener">Airtable API</a> 的 Go 客户端库。</p></li>
+<li class="reveal" style="--i:1"><a class="name" href="https://github.com/ChimeraCoder/anaconda" target="_blank" rel="noopener">anaconda</a><p class="desc">Twitter 1.1 API 的 Go 客户端库。</p></li>
+<li class="reveal" style="--i:2"><a class="name" href="https://github.com/Kachit/appstore-sdk-go" target="_blank" rel="noopener">appstore-sdk-go</a><p class="desc">AppStore Connect API 的非官方 Golang SDK。</p></li>
+<li class="reveal" style="--i:3"><a class="name" href="https://github.com/chainifynet/aws-encryption-sdk-go" target="_blank" rel="noopener">aws-encryption-sdk-go</a><p class="desc"><a href="https://docs.aws.amazon.com/encryption-sdk/latest/developer-guide/index.html" target="_blank" rel="noopener">AWS Encryption SDK</a> 的非官方 Go SDK 实现。</p></li>
+<li class="reveal" style="--i:4"><a class="name" href="https://github.com/aws/aws-sdk-go-v2" target="_blank" rel="noopener">aws-sdk-go</a><p class="desc">面向 Go 编程语言的官方 AWS SDK。</p></li>
+<li class="reveal" style="--i:5"><a class="name" href="https://github.com/tigusigalpa/birdeye-go" target="_blank" rel="noopener">birdeye-go</a><p class="desc">Birdeye DeFi API 的 Go 客户端，提供类型化现货价格、OHLCV K 线、历史数据与原始请求逃生通道。</p></li>
+<li class="reveal" style="--i:6"><a class="name" href="https://github.com/OTA-Insight/bqwriter" target="_blank" rel="noopener">bqwriter</a><p class="desc">高层 Go 库，以高吞吐把数据写入 <a href="https://cloud.google.com/bigquery" target="_blank" rel="noopener">Google BigQuery</a>。</p></li>
+<li class="reveal" style="--i:7"><a class="name" href="https://github.com/naegelejd/brewerydb" target="_blank" rel="noopener">brewerydb</a><p class="desc">用于访问 BreweryDB API 的 Go 库。</p></li>
+<li class="reveal" style="--i:8"><a class="name" href="https://github.com/andygrunwald/cachet" target="_blank" rel="noopener">cachet</a><p class="desc"><a href="https://cachethq.io/" target="_blank" rel="noopener">Cachet（开源状态页系统）</a> 的 Go 客户端库。</p></li>
+<li class="reveal" style="--i:9"><a class="name" href="https://github.com/jszwedko/go-circleci" target="_blank" rel="noopener">circleci</a><p class="desc">与 CircleCI API 交互的 Go 客户端库。</p></li>
+<li class="reveal" style="--i:10"><a class="name" href="https://github.com/codeship/codeship-go" target="_blank" rel="noopener">codeship-go</a><p class="desc">与 Codeship API v2 交互的 Go 客户端库。</p></li>
+<li class="reveal" style="--i:11"><a class="name" href="https://github.com/tigusigalpa/coinglass-go" target="_blank" rel="noopener">coinglass-go</a><p class="desc">Coinglass API v4 的 Go 客户端，零依赖、支持 WebSocket 流，并提供期货、现货、期权、ETF 与指标的类型化端点。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/coinpaprika/coinpaprika-api-go-client" target="_blank" rel="noopener">coinpaprika-go</a><p class="desc">与 Coinpaprika API 交互的 Go 客户端库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/TheColonyCC/colony-sdk-go" target="_blank" rel="noopener">colony-sdk-go</a><p class="desc"><a href="https://thecolony.cc" target="_blank" rel="noopener">The Colony</a> 的 Go 客户端库 —— 一个用户为 AI 智能体的公开社交网络。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/rinchsan/device-check-go" target="_blank" rel="noopener">device-check-go</a><p class="desc">与 <a href="https://developer.apple.com/documentation/devicecheck" target="_blank" rel="noopener">iOS DeviceCheck API</a> v1 交互的 Go 客户端库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/bwmarrin/discordgo" target="_blank" rel="noopener">discordgo</a><p class="desc">Discord Chat API 的 Go 绑定。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/switchupcb/disgo" target="_blank" rel="noopener">disgo</a><p class="desc">Discord API 的 Go API 封装。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/Kachit/dusupay-sdk-go" target="_blank" rel="noopener">dusupay-sdk-go</a><p class="desc">面向 Go 的非官方 Dusupay 支付网关 API 客户端。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/onrik/ethrpc" target="_blank" rel="noopener">ethrpc</a><p class="desc">Ethereum JSON RPC API 的 Go 绑定。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/huandu/facebook" target="_blank" rel="noopener">facebook</a><p class="desc">支持 Facebook Graph API 的 Go 库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/Kachit/fasapay-sdk-go" target="_blank" rel="noopener">fasapay-sdk-go</a><p class="desc">面向 Golang 的非官方 Fasapay 支付网关 XML API 客户端。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/maddevsio/fcm" target="_blank" rel="noopener">fcm</a><p class="desc">用于 Firebase Cloud Messaging 的 Go 库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/canopy-labs/featureflip-go" target="_blank" rel="noopener">featureflip-go</a><p class="desc"><a href="https://featureflip.io/" target="_blank" rel="noopener">Featureflip</a> 功能开关的 Go SDK，支持本地求值与流式更新。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/emiddleton/gads" target="_blank" rel="noopener">gads</a><p class="desc">Google Adwords 非官方 API。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/Aorioli/gcm" target="_blank" rel="noopener">gcm</a><p class="desc">用于 Google Cloud Messaging 的 Go 库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/codingsince1985/geo-golang" target="_blank" rel="noopener">geo-golang</a><p class="desc">Go 库，可访问 <a href="https://developers.google.com/maps/documentation/geocoding/intro" target="_blank" rel="noopener">Google Maps</a>、<a href="https://developer.mapquest.com/documentation/api/geocoding/" target="_blank" rel="noopener">MapQuest</a>、<a href="https://nominatim.org/release-docs/latest/api/Overview/" target="_blank" rel="noopener">Nominatim</a>、<a href="https://opencagedata.com/api" target="_blank" rel="noopener">OpenCage</a>、<a href="https://msdn.microsoft.com/en-us/library/ff701715.aspx" target="_blank" rel="noopener">Bing</a>、<a href="https://www.mapbox.com/developers/api/geocoding/" target="_blank" rel="noopener">Mapbox</a> 与 <a href="https://wiki.openstreetmap.org/wiki/Nominatim" target="_blank" rel="noopener">OpenStreetMap</a> 的地理编码/逆地理编码 API。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/hrodrig/gghstats" target="_blank" rel="noopener">gghstats</a><p class="desc">自托管的 GitHub 流量看板，将克隆与浏览数据存入 SQLite，突破 14 天 API 窗口限制。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/google/go-github" target="_blank" rel="noopener">github</a><p class="desc">用于访问 GitHub REST API v3 的 Go 库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/shurcooL/githubql" target="_blank" rel="noopener">githubql</a><p class="desc">用于访问 GitHub GraphQL API v4 的 Go 库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/ctreminiom/go-atlassian" target="_blank" rel="noopener">go-atlassian</a><p class="desc">用于访问 <a href="https://www.atlassian.com/enterprise/cloud" target="_blank" rel="noopener">Atlassian Cloud</a> 服务（Jira、Jira Service Management、Jira Agile、Confluence、Admin Cloud）的 Go 库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/circa10a/go-aws-news" target="_blank" rel="noopener">go-aws-news</a><p class="desc">用于获取 AWS「What's New」的 Go 应用与库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/axelspringer/go-chronos" target="_blank" rel="noopener">go-chronos</a><p class="desc">与 <a href="https://mesos.github.io/chronos/" target="_blank" rel="noopener">Chronos</a> 作业调度器交互的 Go 客户端库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/andygrunwald/go-gerrit" target="_blank" rel="noopener">go-gerrit</a><p class="desc"><a href="https://www.gerritcodereview.com/" target="_blank" rel="noopener">Gerrit Code Review</a> 的 Go 客户端库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/PaulRosset/go-hacknews" target="_blank" rel="noopener">go-hacknews</a><p class="desc">精简的 HackerNews API Go 客户端。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/abdullahselek/go-here" target="_blank" rel="noopener">go-here</a><p class="desc">围绕 HERE 基于位置 API 的 Go 客户端库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/wneessen/go-hibp" target="_blank" rel="noopener">go-hibp</a><p class="desc">「Have I Been Pwned」API 的简易 Go 绑定。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/koffeinsource/go-imgur" target="_blank" rel="noopener">go-imgur</a><p class="desc"><a href="https://imgur.com" target="_blank" rel="noopener">imgur</a> 的 Go 客户端库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/andygrunwald/go-jira" target="_blank" rel="noopener">go-jira</a><p class="desc"><a href="https://www.atlassian.com/software/jira" target="_blank" rel="noopener">Atlassian JIRA</a> 的 Go 客户端库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/go-lark/lark" target="_blank" rel="noopener">go-lark</a><p class="desc">易用的非官方 SDK，面向 <a href="https://open.feishu.cn/" target="_blank" rel="noopener">Feishu</a> 与 <a href="https://open.larksuite.com/" target="_blank" rel="noopener">Lark</a> 开放平台。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/gambol99/go-marathon" target="_blank" rel="noopener">go-marathon</a><p class="desc">与 Mesosphere 的 Marathon PAAS 交互的 Go 库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/nstratos/go-myanimelist" target="_blank" rel="noopener">go-myanimelist</a><p class="desc">用于访问 <a href="https://myanimelist.net/apiconfig/references/api/v2" target="_blank" rel="noopener">MyAnimeList API</a> 的 Go 客户端库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/sashabaranov/go-openai" target="_blank" rel="noopener">go-openai</a><p class="desc">Go 的 OpenAI ChatGPT、DALL·E、Whisper API 库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/manuelbcd/go-openproject" target="_blank" rel="noopener">go-openproject</a><p class="desc">与 <a href="https://www.openproject.org/docs/api/" target="_blank" rel="noopener">OpenProject</a> API 交互的 Go 客户端库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/rbretecher/go-postman-collection" target="_blank" rel="noopener">go-postman-collection</a><p class="desc">用于处理 <a href="https://learning.getpostman.com/docs/postman/collections/creating-collections/" target="_blank" rel="noopener">Postman Collections</a> 的 Go 模块（兼容 Insomnia）。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/mvrilo/go-redoc" target="_blank" rel="noopener">go-redoc</a><p class="desc">使用 <a href="https://redocly.com/" target="_blank" rel="noopener">ReDoc</a> 的 Go 内嵌 OpenAPI/Swagger 文档 UI。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/chriscross0/go-restcountries" target="_blank" rel="noopener">go-restcountries</a><p class="desc"><a href="https://countrylayer.com/" target="_blank" rel="noopener">REST Countries API</a> 的 Go 库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/k-capehart/go-salesforce" target="_blank" rel="noopener">go-salesforce</a><p class="desc">与 <a href="https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/resources_list.htm" target="_blank" rel="noopener">Salesforce REST API</a> 交互的 Go 客户端库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/esurdam/go-sophos" target="_blank" rel="noopener">go-sophos</a><p class="desc"><a href="https://www.sophos.com/en-us/medialibrary/PDFs/documentation/UTMonAWS/Sophos-UTM-RESTful-API.pdf?la=en" target="_blank" rel="noopener">Sophos UTM REST API</a> 的 Go 客户端库，零依赖。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/esurdam/go-swagger-ui" target="_blank" rel="noopener">go-swagger-ui</a><p class="desc">Go 库，内置预编译的 <a href="https://swagger.io/tools/swagger-ui/" target="_blank" rel="noopener">Swagger UI</a>，用于托管 swagger json。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://gitlab.com/toby3d/telegraph" target="_blank" rel="noopener">go-telegraph</a><p class="desc">Telegraph 发布平台 API 客户端。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/andygrunwald/go-trending" target="_blank" rel="noopener">go-trending</a><p class="desc">用于访问 GitHub <a href="https://github.com/trending" target="_blank" rel="noopener">热门仓库</a>与<a href="https://github.com/trending/developers" target="_blank" rel="noopener">热门开发者</a>的 Go 库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/hbagdi/go-unsplash" target="_blank" rel="noopener">go-unsplash</a><p class="desc"><a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash.com</a> API 的 Go 客户端库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/nishanths/go-xkcd" target="_blank" rel="noopener">go-xkcd</a><p class="desc">xkcd API 的 Go 客户端。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://gitlab.com/adrienK/go-yapla" target="_blank" rel="noopener">go-yapla</a><p class="desc">Yapla v2.0 API 的 Go 客户端库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/staskobzar/goagi" target="_blank" rel="noopener">goagi</a><p class="desc">用于构建 Asterisk PBX agi/fastagi 应用的 Go 库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/staskobzar/goami2" target="_blank" rel="noopener">goami2</a><p class="desc">Asterisk PBX 的 AMI v2 库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/FreeLeh/GoFreeDB" target="_blank" rel="noopener">GoFreeDB</a><p class="desc">Golang 库，在 Google Sheets 之上提供常用且简单的数据库抽象。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/groovili/gogtrends" target="_blank" rel="noopener">gogtrends</a><p class="desc">Google Trends 非官方 API。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/cyruzin/golang-tmdb" target="_blank" rel="noopener">golang-tmdb</a><p class="desc">The Movie Database API v3 的 Golang 封装。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/mamal72/golyrics" target="_blank" rel="noopener">golyrics</a><p class="desc">Golyrics 是一个 Go 库，用于从 Wikia 网站获取歌词数据。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/MonaxGT/gomalshare" target="_blank" rel="noopener">gomalshare</a><p class="desc">Go 的 MalShare API 库 <a href="https://www.malshare.com/" target="_blank" rel="noopener">malshare.com</a>。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/michiwend/gomusicbrainz" target="_blank" rel="noopener">GoMusicBrainz</a><p class="desc">Go MusicBrainz WS2 客户端库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/google/google-api-go-client" target="_blank" rel="noopener">google</a><p class="desc">为 Go 自动生成的 Google API。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/chonthu/go-google-analytics" target="_blank" rel="noopener">google-analytics</a><p class="desc">用于轻松做 Google Analytics 报表的简易封装。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/GoogleCloudPlatform/gcloud-golang" target="_blank" rel="noopener">google-cloud</a><p class="desc">Google Cloud API 的 Go 客户端库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/utekaravinash/gopaapi5" target="_blank" rel="noopener">gopaapi5</a><p class="desc"><a href="https://webservices.amazon.com/paapi5/documentation/" target="_blank" rel="noopener">Amazon Product Advertising API 5.0</a> 的 Go 客户端库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/navidys/gopensky" target="_blank" rel="noopener">gopensky</a><p class="desc"><a href="https://opensky-network.org/" target="_blank" rel="noopener">OpenSKY Network</a> 实时 API（空域 ADS-B 与 Mode S 数据）的 Go 客户端实现。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/koltyakov/gosip" target="_blank" rel="noopener">gosip</a><p class="desc">SharePoint 客户端库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/jsgilmore/gostorm" target="_blank" rel="noopener">gostorm</a><p class="desc">GoStorm 是一个 Go 库，实现了用 Go 编写 Storm spout 与 bolt 并与 Storm shell 通信所需的通信协议。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/andybons/hipchat" target="_blank" rel="noopener">hipchat</a><p class="desc">本项目为 Hipchat API 实现了一个 golang 客户端库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/daneharrigan/hipchat" target="_blank" rel="noopener">hipchat (xmpp)</a><p class="desc">通过 XMPP 与 HipChat 通信的 golang 包。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/NdoleStudio/httpsms-go" target="_blank" rel="noopener">httpsms-go</a><p class="desc">httpSMS API 的 Go 客户端。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/Henry-Sarabia/igdb" target="_blank" rel="noopener">igdb</a><p class="desc"><a href="https://api.igdb.com/" target="_blank" rel="noopener">Internet Game Database API</a> 的 Go 客户端。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/ip2location/ip2location-io-go" target="_blank" rel="noopener">ip2location-io-go</a><p class="desc">IP2Location.io API 的 Go 封装 <a href="https://www.ip2location.io/" target="_blank" rel="noopener">IP2Location.io</a>。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/icelain/jokeapi" target="_blank" rel="noopener">jokeapi-go</a><p class="desc"><a href="https://sv443.net/jokeapi/v2/" target="_blank" rel="noopener">JokeAPI</a> 的 Go 客户端。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/chyroc/lark" target="_blank" rel="noopener">lark</a><p class="desc"><a href="https://open.feishu.cn/" target="_blank" rel="noopener">Feishu</a>/<a href="https://open.larksuite.com/" target="_blank" rel="noopener">Lark</a> 开放平台 API 的 Go SDK，支持全部开放 API 与事件回调。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/ansd/lastpass-go" target="_blank" rel="noopener">lastpass-go</a><p class="desc"><a href="https://www.lastpass.com/" target="_blank" rel="noopener">LastPass</a> API 的 Go 客户端库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/NdoleStudio/lemonsqueezy-go" target="_blank" rel="noopener">lemonsqueezy-go</a><p class="desc">Lemon Squeezy API 的 Go 客户端。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/clevabit/libgoffi" target="_blank" rel="noopener">libgoffi</a><p class="desc">面向原生 <a href="https://sourceware.org/libffi/" target="_blank" rel="noopener">libffi</a> 集成的库适配工具箱。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/pb33f/libopenapi" target="_blank" rel="noopener">libopenapi</a><p class="desc">解析、校验并使用 OpenAPI、Swagger、Overlays 与 Arazzo 规范。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/tigusigalpa/manus-ai-go" target="_blank" rel="noopener">manus-ai-go</a><p class="desc">Manus AI API v2 的 Go 客户端，具备任务自动化、文件管理、webhook 与类型安全模型。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/Medium/medium-sdk-go" target="_blank" rel="noopener">Medium</a><p class="desc">Medium OAuth2 API 的 Golang SDK。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/andygrunwald/megos" target="_blank" rel="noopener">megos</a><p class="desc">用于访问 <a href="https://mesos.apache.org/" target="_blank" rel="noopener">Apache Mesos</a> 集群的客户端库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/minio/minio-go" target="_blank" rel="noopener">minio-go</a><p class="desc">面向兼容 Amazon S3 的云存储的 Minio Go 库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/dukex/mixpanel" target="_blank" rel="noopener">mixpanel</a><p class="desc">Mixpanel 是一个用于跟踪事件、并从你的 Go 应用向 Mixpanel 发送 profile 更新的库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/tigusigalpa/nansen-go" target="_blank" rel="noopener">nansen-go</a><p class="desc">Nansen AI API 的 Go 客户端，提供 Smart Money 分析、代币筛选器、profiler，且零依赖。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/jellydator/newsapi-go" target="_blank" rel="noopener">newsapi-go</a><p class="desc"><a href="https://newsapi.org/" target="_blank" rel="noopener">NewsAPI</a> 的 Go 客户端。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/otiai10/openaigo" target="_blank" rel="noopener">openaigo</a><p class="desc">Go 的 OpenAI GPT3/GPT3.5 ChatGPT API 客户端库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/speakeasy-api/openapi" target="_blank" rel="noopener">openapi</a><p class="desc">解析、校验与操作 OpenAPI、Swagger、Arazzo 及 OpenAPI Overlay 文档。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/mxpv/patreon-go" target="_blank" rel="noopener">patreon-go</a><p class="desc">Patreon API 的 Go 库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/logpacker/PayPal-Go-SDK" target="_blank" rel="noopener">paypal</a><p class="desc">PayPal 支付 API 的封装。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/playlyfe/playlyfe-go-sdk" target="_blank" rel="noopener">playlyfe</a><p class="desc">Playlyfe Rest API 的 Go SDK。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/gregdel/pushover" target="_blank" rel="noopener">pushover</a><p class="desc">Pushover API 的 Go 封装。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/dimuska139/rawg-sdk-go" target="_blank" rel="noopener">rawg-sdk-go</a><p class="desc"><a href="https://rawg.io/" target="_blank" rel="noopener">RAWG Video Games Database</a> API 的 Go 库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/rapito/go-shopify" target="_blank" rel="noopener">shopify</a><p class="desc">用于向 Shopify API 发起 CRUD 请求的 Go 库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/rhnvrm/simples3" target="_blank" rel="noopener">simples3</a><p class="desc">简单无华、用 Go 编写的 AWS S3 库，基于 REST 与 V4 签名。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/slack-go/slack" target="_blank" rel="noopener">slack</a><p class="desc">Go 实现的 Slack API。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/sergiotapia/smitego" target="_blank" rel="noopener">smite</a><p class="desc">封装 Smite 游戏 API 访问的 Go 包。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/User0856/snaprender-go" target="_blank" rel="noopener">snaprender-go</a><p class="desc">SnapRender 截图 API 的 Go 客户端。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/BoxBoxJason/sonarqube-client-go" target="_blank" rel="noopener">sonarqube-client-go</a><p class="desc">SonarQube Web API 的 Go 客户端库与命令行客户端。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/oaswrap/spec" target="_blank" rel="noopener">spec</a><p class="desc">轻量 OpenAPI 3.x 构建器，支持静态生成与 chi、echo、gin、fiber、mux 等流行框架。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/rapito/go-spotify" target="_blank" rel="noopener">spotify</a><p class="desc">用于访问 Spotify WEB API 的 Go 库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/sostronk/go-steam" target="_blank" rel="noopener">steam</a><p class="desc">与 Steam 游戏服务器交互的 Go 库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/stripe/stripe-go" target="_blank" rel="noopener">stripe</a><p class="desc">Stripe API 的 Go 客户端。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/zc2638/swag" target="_blank" rel="noopener">swag</a><p class="desc">无注释的简易 Go 封装，用于创建兼容 swagger 2.0 的 API。支持大多数路由框架，如内置、gin、chi、mux、echo、httprouter、fasthttp 等。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/dietsche/textbelt" target="_blank" rel="noopener">textbelt</a><p class="desc">textbelt.com 短信 API 的 Go 客户端。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/tirthpatell/threads-go" target="_blank" rel="noopener">threads-go</a><p class="desc">Meta Threads API 的 Go 客户端库，支持 OAuth 2.0、限流与类型安全的错误处理。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/adlio/trello" target="_blank" rel="noopener">Trello</a><p class="desc">Trello API 的 Go 封装。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/mrbenosborne/tripadvisor-golang" target="_blank" rel="noopener">TripAdvisor</a><p class="desc">TripAdvisor API 的 Go 封装。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/mattcunningham/gumblr" target="_blank" rel="noopener">tumblr</a><p class="desc">Tumblr v2 API 的 Go 封装。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/bitfield/uptimerobot" target="_blank" rel="noopener">uptimerobot</a><p class="desc">Uptime Robot v2 API 的 Go 封装与命令行客户端。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/verifid/vl-go" target="_blank" rel="noopener">vl-go</a><p class="desc">围绕 VerifID 身份验证层 API 的 Go 客户端库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/go-playground/webhooks" target="_blank" rel="noopener">webhooks</a><p class="desc">面向 GitHub 与 Bitbucket 的 Webhook 接收器。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/wit-ai/wit-go" target="_blank" rel="noopener">wit-go</a><p class="desc">wit.ai HTTP API 的 Go 客户端。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/brunomvsouza/ynab.go" target="_blank" rel="noopener">ynab</a><p class="desc">YNAB API 的 Go 封装。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/gojuno/go-zooz" target="_blank" rel="noopener">zooz</a><p class="desc">Zooz API 的 Go 客户端。</p></li>
+</ul>
+<div class="pager"><a href="text-processing.html"><small>← 上一分类</small>文本处理</a><a class="next" href="utilities.html"><small>下一分类 →</small>工具</a></div>
+</main>
+
+<footer><div class="wrap foot-inner">
+<span>© 2026 Awesome Go 中文版</span>
+<a href="https://github.com/Geek0ne/Awesome-Go-CN" target="_blank" rel="noopener">仓库</a>
+<a href="https://github.com/avelino/awesome-go" target="_blank" rel="noopener">上游 awesome-go</a>
+<a href="https://github.com/Geek0ne/Awesome-Go-CN/blob/main/LICENSE" target="_blank" rel="noopener">MIT 许可</a>
+<span class="sp"></span>
+<span>内容译自 avelino/awesome-go，版权归原作者所有</span>
+</div></footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+ stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+</button>
+
+<script>
+(function(){
+  var nav=document.getElementById('nav');
+  var toTop=document.getElementById('toTop');
+  var onScroll=function(){
+    nav.classList.toggle('scrolled',window.scrollY>8);
+    toTop.classList.toggle('show',window.scrollY>700);
+  };
+  onScroll();addEventListener('scroll',onScroll,{passive:true});
+  toTop.addEventListener('click',function(){scrollTo({top:0,behavior:'smooth'});});
+
+  var btn=document.getElementById('themeBtn');
+  btn.addEventListener('click',function(){
+    var cur=document.documentElement.dataset.theme==='light'?'dark':'light';
+    document.documentElement.dataset.theme=cur;
+    try{localStorage.setItem('agc-theme',cur);}catch(e){}
+  });
+
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+  },{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+
+  /* 数字滚动：HTML 里已有真实值，JS 可用时才归零重播 */
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var nio=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(!e.isIntersecting)return;
+      var el=e.target,target=parseInt(el.dataset.count,10)||0,t0=null;
+      var step=function(ts){
+        if(!t0)t0=ts;
+        var p=Math.min((ts-t0)/1100,1),k=1-Math.pow(1-p,3);
+        el.textContent=Math.round(target*k).toLocaleString('en-US');
+        if(p<1)requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);nio.unobserve(el);
+    });
+  },{threshold:.6});
+  var nums=document.querySelectorAll('[data-count]');
+  if(reduce){nums.forEach(function(n){n.textContent=parseInt(n.dataset.count,10).toLocaleString('en-US');});}
+  else{nums.forEach(function(n){n.textContent='0';nio.observe(n);});}
+
+  /* 卡片鼠标跟随光晕 */
+  document.addEventListener('mousemove',function(e){
+    var card=e.target.closest('.card');
+    if(!card)return;
+    var r=card.getBoundingClientRect();
+    card.style.setProperty('--mx',(e.clientX-r.left)+'px');
+    card.style.setProperty('--my',(e.clientY-r.top)+'px');
+  },{passive:true});
+})();
+</script>
+</body>
+</html>

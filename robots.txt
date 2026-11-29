@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /search.html
+
+Sitemap: https://geek0ne.github.io/Awesome-Go-CN/sitemap.xml

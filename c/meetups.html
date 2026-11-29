@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meetup 聚会 - 65 个 Go 库与工具 | Awesome Go 中文版</title>
+<meta name="description" content="Meetup 聚会分类收录 65 个条目，包括 Basel Go Meetup、Belfast Gophers、Belgrade Golang Meetup 等。内容来自 awesome-go 上游，已全部汉化并持续同步。">
+<meta name="keywords" content="Meetup 聚会,Go,Meetup 聚会库,Golang,中文,awesome-go">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="Geek0ne">
+<meta name="theme-color" content="#04090c">
+<link rel="canonical" href="https://geek0ne.github.io/Awesome-Go-CN/c/meetups.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Awesome Go 中文版">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="Meetup 聚会 - 65 个 Go 库与工具 | Awesome Go 中文版">
+<meta property="og:description" content="Meetup 聚会分类收录 65 个条目，包括 Basel Go Meetup、Belfast Gophers、Belgrade Golang Meetup 等。内容来自 awesome-go 上游，已全部汉化并持续同步。">
+<meta property="og:url" content="https://geek0ne.github.io/Awesome-Go-CN/c/meetups.html">
+<meta property="og:image" content="https://opengraph.githubassets.com/1/Geek0ne/Awesome-Go-CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Meetup 聚会 - 65 个 Go 库与工具 | Awesome Go 中文版">
+<meta name="twitter:description" content="Meetup 聚会分类收录 65 个条目，包括 Basel Go Meetup、Belfast Gophers、Belgrade Golang Meetup 等。内容来自 awesome-go 上游，已全部汉化并持续同步。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2300d2f2'/%3E%3Ctext x='32' y='45' font-size='36' font-family='monospace' font-weight='bold' text-anchor='middle' fill='%23041a20'%3EG%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="../assets/style.css" as="style">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+(function(){var d=document.documentElement;d.classList.remove('no-js');
+try{d.dataset.theme=localStorage.getItem('agc-theme')||'dark';}catch(e){}})();
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "CollectionPage",
+   "name": "Meetup 聚会 - Awesome Go 中文版",
+   "description": "Meetup 聚会分类收录 65 个条目，包括 Basel Go Meetup、Belfast Gophers、Belgrade Golang Meetup 等。内容来自 awesome-go 上游，已全部汉化并持续同步。",
+   "url": "https://geek0ne.github.io/Awesome-Go-CN/c/meetups.html",
+   "inLanguage": "zh-CN",
+   "isPartOf": {
+    "@type": "WebSite",
+    "name": "Awesome Go 中文版",
+    "url": "https://geek0ne.github.io/Awesome-Go-CN"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "首页",
+     "item": "https://geek0ne.github.io/Awesome-Go-CN/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "相关资源"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Meetup 聚会",
+     "item": "https://geek0ne.github.io/Awesome-Go-CN/c/meetups.html"
+    }
+   ]
+  },
+  {
+   "@type": "ItemList",
+   "name": "Meetup 聚会 项目列表",
+   "numberOfItems": 65,
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Basel Go Meetup",
+     "url": "https://www.meetup.com/Basel-Go-Meetup/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Belfast Gophers",
+     "url": "https://www.meetup.com/Belfast-Gophers/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Belgrade Golang Meetup",
+     "url": "https://www.meetup.com/golang-serbia/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Berlin Golang",
+     "url": "https://www.meetup.com/golang-users-berlin/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Brisbane Gophers",
+     "url": "https://www.meetup.com/Brisbane-Golang-Meetup/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "name": "Bärner Go Meetup - Berne, Switzerland",
+     "url": "https://www.meetup.com/berner-go-meetup/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "name": "Go Ireland - Dublin",
+     "url": "https://www.meetup.com/goireland/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 8,
+     "name": "Go Language NYC",
+     "url": "https://www.meetup.com/golanguagenewyork/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 9,
+     "name": "Go London User Group",
+     "url": "https://www.meetup.com/Go-London-User-Group/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 10,
+     "name": "Go Remote Meetup",
+     "url": "https://www.meetup.com/Go-Remote-Meetup/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 11,
+     "name": "Go Toronto",
+     "url": "https://www.meetup.com/go-toronto/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 12,
+     "name": "Go User Group Atlanta",
+     "url": "https://www.meetup.com/Go-Users-Group-Atlanta/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 13,
+     "name": "GoBandung",
+     "url": "https://www.meetup.com/GoBandung/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 14,
+     "name": "GoBridge, San Francisco, CA",
+     "url": "https://www.meetup.com/gobridge/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 15,
+     "name": "GoCracow - Krakow, Poland",
+     "url": "https://www.meetup.com/GoCracow/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 16,
+     "name": "GoJakarta",
+     "url": "https://www.meetup.com/GoJakarta/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 17,
+     "name": "Golang Amsterdam",
+     "url": "https://www.meetup.com/golang-amsterdam/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 18,
+     "name": "Golang Argentina",
+     "url": "https://www.meetup.com/Golang-Argentina/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 19,
+     "name": "Golang Athens",
+     "url": "https://www.meetup.com/Athens-Gophers/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 20,
+     "name": "Golang Baltimore, MD",
+     "url": "https://www.meetup.com/BaltimoreGolang/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 21,
+     "name": "Golang Bangalore",
+     "url": "https://www.meetup.com/Golang-Bangalore/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 22,
+     "name": "Golang Belo Horizonte - Brazil",
+     "url": "https://www.meetup.com/go-belo-horizonte/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 23,
+     "name": "Golang Boston",
+     "url": "https://www.meetup.com/bostongo/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 24,
+     "name": "Golang Bulgaria",
+     "url": "https://www.meetup.com/Golang-Bulgaria/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 25,
+     "name": "Golang Cardiff, UK",
+     "url": "https://www.meetup.com/Cardiff-Go-Meetup/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 26,
+     "name": "Golang Copenhagen",
+     "url": "https://www.meetup.com/Go-Cph/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 27,
+     "name": "Golang Curitiba - Brazil",
+     "url": "https://www.meetup.com/GolangCWB/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 28,
+     "name": "Golang DC, Arlington, VA",
+     "url": "https://www.meetup.com/Golang-DC/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 29,
+     "name": "Golang Dorset, UK",
+     "url": "https://www.meetup.com/golang-dorset/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 30,
+     "name": "Golang Estonia",
+     "url": "https://www.meetup.com/Golang-Estonia/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 31,
+     "name": "Golang Gurgaon, India",
+     "url": "https://www.meetup.com/Gurgaon-Go-Meetup/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 32,
+     "name": "Golang Hamburg - Germany",
+     "url": "https://www.meetup.com/Go-User-Group-Hamburg/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 33,
+     "name": "Golang Israel",
+     "url": "https://www.meetup.com/Go-Israel/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 34,
+     "name": "Golang Kathmandu",
+     "url": "https://www.meetup.com/Golang-Kathmandu/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 35,
+     "name": "Golang Lima - Peru",
+     "url": "https://www.meetup.com/Golang-Peru/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 36,
+     "name": "Golang Lyon",
+     "url": "https://www.meetup.com/Golang-Lyon/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 37,
+     "name": "Golang Marseille",
+     "url": "https://www.meetup.com/fr-FR/Golang-Marseille/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 38,
+     "name": "Golang Melbourne",
+     "url": "https://www.meetup.com/golang-mel/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 39,
+     "name": "Golang Milano",
+     "url": "https://www.meetup.com/golang-milano/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 40,
+     "name": "Golang North East",
+     "url": "https://www.meetup.com/en-AU/Golang-North-East/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 41,
+     "name": "Golang Paris",
+     "url": "https://www.meetup.com/Golang-Paris/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 42,
+     "name": "Golang Poland",
+     "url": "https://www.meetup.com/Golang-Poland/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 43,
+     "name": "Golang Pune",
+     "url": "https://www.meetup.com/Golang-Pune/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 44,
+     "name": "Golang Roma",
+     "url": "https://www.meetup.com/golangroma/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 45,
+     "name": "Golang Rotterdam",
+     "url": "https://www.meetup.com/golang-rotterdam/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 46,
+     "name": "Golang Singapore",
+     "url": "https://www.meetup.com/golangsg/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 47,
+     "name": "Golang Stockholm",
+     "url": "https://www.meetup.com/Go-Stockholm/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 48,
+     "name": "Golang Sydney, AU",
+     "url": "https://www.meetup.com/golang-syd/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 49,
+     "name": "Golang São Paulo - Brazil",
+     "url": "https://www.meetup.com/golangbr/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 50,
+     "name": "Golang Taipei",
+     "url": "https://www.meetup.com/golang-taipei-meetup/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 51,
+     "name": "Golang Thessaloniki",
+     "url": "https://www.meetup.com/thessaloniki-golang-meetup/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 52,
+     "name": "Golang Torino",
+     "url": "https://www.meetup.com/golang-torino/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 53,
+     "name": "Golang Turkey",
+     "url": "https://kommunity.com/goturkiye"
+    },
+    {
+     "@type": "ListItem",
+     "position": 54,
+     "name": "Golang Vancouver, BC",
+     "url": "https://www.meetup.com/golangvan/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 55,
+     "name": "Golang Vienna, Austria",
+     "url": "https://www.meetup.com/viennago/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 56,
+     "name": "Golang Москва",
+     "url": "https://www.meetup.com/Golang-Moscow/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 57,
+     "name": "GoSF - San Francisco, CA",
+     "url": "https://www.meetup.com/golangsf"
+    },
+    {
+     "@type": "ListItem",
+     "position": 58,
+     "name": "Istanbul Golang",
+     "url": "https://www.meetup.com/Istanbul-Golang/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 59,
+     "name": "Lagos Gophers",
+     "url": "https://www.meetup.com/GolangNigeria/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 60,
+     "name": "Nairobi Gophers",
+     "url": "https://www.meetup.com/nairobi-gophers/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 61,
+     "name": "Seattle Go Programmers",
+     "url": "https://www.meetup.com/golang/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 62,
+     "name": "Ukrainian Golang User Groups",
+     "url": "https://www.meetup.com/uagolang/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 63,
+     "name": "Utah Go User Group",
+     "url": "https://www.meetup.com/utahgophers/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 64,
+     "name": "Women Who Go - San Francisco, CA",
+     "url": "https://www.meetup.com/Women-Who-Go/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 65,
+     "name": "Zürich Gophers - Zurich, Switzerland",
+     "url": "https://www.meetup.com/zurich-gophers/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<div class="aurora" aria-hidden="true"></div>
+<div class="noise" aria-hidden="true"></div>
+
+<header class="nav" id="nav"><div class="wrap nav-inner">
+<a class="logo" href="../index.html">
+<span class="logo-mark">G</span><span class="logo-text">Awesome Go&nbsp;<b>中文版</b></span>
+</a>
+<nav class="links">
+<a href="../index.html" class="active">分类</a>
+<a href="../search.html">搜索</a>
+<a href="https://github.com/Geek0ne/Awesome-Go-CN" target="_blank" rel="noopener">GitHub</a>
+</nav>
+<button class="theme" id="themeBtn" aria-label="切换深浅色主题"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+</div></header>
+
+<main class="wrap">
+<div class="crumb"><a href="../index.html">首页</a><span class="sep">/</span>
+<span>相关资源</span><span class="sep">/</span>
+<span class="cur">Meetup 聚会</span></div>
+<div class="page-head">
+<h1 class="title reveal"><span class="title-icon" style="--c:#fcd34d" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M8 3v4M16 3v4M3 10h18"/><circle cx="12" cy="14.5" r="1.8"/><path d="M9 19a3 3 0 0 1 6 0"/></svg></span>Meetup 聚会<span class="bar"></span></h1>
+<p class="subtitle reveal">Meetup 聚会分类收录 65 个条目，包括 Basel Go Meetup、Belfast Gophers、Belgrade Golang Meetup 等。内容来自 awesome-go 上游，已全部汉化并持续同步。</p>
+</div>
+<div class="toolbar">共 65 个条目 · 更新于 2026-11-29</div>
+<ul class="items">
+<li class="reveal" style="--i:0"><a class="name" href="https://www.meetup.com/Basel-Go-Meetup/" target="_blank" rel="noopener">Basel Go Meetup</a></li>
+<li class="reveal" style="--i:1"><a class="name" href="https://www.meetup.com/Belfast-Gophers/" target="_blank" rel="noopener">Belfast Gophers</a></li>
+<li class="reveal" style="--i:2"><a class="name" href="https://www.meetup.com/golang-serbia/" target="_blank" rel="noopener">Belgrade Golang Meetup</a></li>
+<li class="reveal" style="--i:3"><a class="name" href="https://www.meetup.com/golang-users-berlin/" target="_blank" rel="noopener">Berlin Golang</a></li>
+<li class="reveal" style="--i:4"><a class="name" href="https://www.meetup.com/Brisbane-Golang-Meetup/" target="_blank" rel="noopener">Brisbane Gophers</a></li>
+<li class="reveal" style="--i:5"><a class="name" href="https://www.meetup.com/berner-go-meetup/" target="_blank" rel="noopener">Bärner Go Meetup - Berne, Switzerland</a></li>
+<li class="reveal" style="--i:6"><a class="name" href="https://www.meetup.com/goireland/" target="_blank" rel="noopener">Go Ireland - Dublin</a></li>
+<li class="reveal" style="--i:7"><a class="name" href="https://www.meetup.com/golanguagenewyork/" target="_blank" rel="noopener">Go Language NYC</a></li>
+<li class="reveal" style="--i:8"><a class="name" href="https://www.meetup.com/Go-London-User-Group/" target="_blank" rel="noopener">Go London User Group</a></li>
+<li class="reveal" style="--i:9"><a class="name" href="https://www.meetup.com/Go-Remote-Meetup/" target="_blank" rel="noopener">Go Remote Meetup</a></li>
+<li class="reveal" style="--i:10"><a class="name" href="https://www.meetup.com/go-toronto/" target="_blank" rel="noopener">Go Toronto</a></li>
+<li class="reveal" style="--i:11"><a class="name" href="https://www.meetup.com/Go-Users-Group-Atlanta/" target="_blank" rel="noopener">Go User Group Atlanta</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/GoBandung/" target="_blank" rel="noopener">GoBandung</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/gobridge/" target="_blank" rel="noopener">GoBridge, San Francisco, CA</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/GoCracow/" target="_blank" rel="noopener">GoCracow - Krakow, Poland</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/GoJakarta/" target="_blank" rel="noopener">GoJakarta</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/golang-amsterdam/" target="_blank" rel="noopener">Golang Amsterdam</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/Golang-Argentina/" target="_blank" rel="noopener">Golang Argentina</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/Athens-Gophers/" target="_blank" rel="noopener">Golang Athens</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/BaltimoreGolang/" target="_blank" rel="noopener">Golang Baltimore, MD</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/Golang-Bangalore/" target="_blank" rel="noopener">Golang Bangalore</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/go-belo-horizonte/" target="_blank" rel="noopener">Golang Belo Horizonte - Brazil</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/bostongo/" target="_blank" rel="noopener">Golang Boston</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/Golang-Bulgaria/" target="_blank" rel="noopener">Golang Bulgaria</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/Cardiff-Go-Meetup/" target="_blank" rel="noopener">Golang Cardiff, UK</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/Go-Cph/" target="_blank" rel="noopener">Golang Copenhagen</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/GolangCWB/" target="_blank" rel="noopener">Golang Curitiba - Brazil</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/Golang-DC/" target="_blank" rel="noopener">Golang DC, Arlington, VA</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/golang-dorset/" target="_blank" rel="noopener">Golang Dorset, UK</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/Golang-Estonia/" target="_blank" rel="noopener">Golang Estonia</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/Gurgaon-Go-Meetup/" target="_blank" rel="noopener">Golang Gurgaon, India</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/Go-User-Group-Hamburg/" target="_blank" rel="noopener">Golang Hamburg - Germany</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/Go-Israel/" target="_blank" rel="noopener">Golang Israel</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/Golang-Kathmandu/" target="_blank" rel="noopener">Golang Kathmandu</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/Golang-Peru/" target="_blank" rel="noopener">Golang Lima - Peru</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/Golang-Lyon/" target="_blank" rel="noopener">Golang Lyon</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/fr-FR/Golang-Marseille/" target="_blank" rel="noopener">Golang Marseille</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/golang-mel/" target="_blank" rel="noopener">Golang Melbourne</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/golang-milano/" target="_blank" rel="noopener">Golang Milano</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/en-AU/Golang-North-East/" target="_blank" rel="noopener">Golang North East</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/Golang-Paris/" target="_blank" rel="noopener">Golang Paris</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/Golang-Poland/" target="_blank" rel="noopener">Golang Poland</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/Golang-Pune/" target="_blank" rel="noopener">Golang Pune</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/golangroma/" target="_blank" rel="noopener">Golang Roma</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/golang-rotterdam/" target="_blank" rel="noopener">Golang Rotterdam</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/golangsg/" target="_blank" rel="noopener">Golang Singapore</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/Go-Stockholm/" target="_blank" rel="noopener">Golang Stockholm</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/golang-syd/" target="_blank" rel="noopener">Golang Sydney, AU</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/golangbr/" target="_blank" rel="noopener">Golang São Paulo - Brazil</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/golang-taipei-meetup/" target="_blank" rel="noopener">Golang Taipei</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/thessaloniki-golang-meetup/" target="_blank" rel="noopener">Golang Thessaloniki</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/golang-torino/" target="_blank" rel="noopener">Golang Torino</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://kommunity.com/goturkiye" target="_blank" rel="noopener">Golang Turkey</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/golangvan/" target="_blank" rel="noopener">Golang Vancouver, BC</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/viennago/" target="_blank" rel="noopener">Golang Vienna, Austria</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/Golang-Moscow/" target="_blank" rel="noopener">Golang Москва</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/golangsf" target="_blank" rel="noopener">GoSF - San Francisco, CA</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/Istanbul-Golang/" target="_blank" rel="noopener">Istanbul Golang</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/GolangNigeria/" target="_blank" rel="noopener">Lagos Gophers</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/nairobi-gophers/" target="_blank" rel="noopener">Nairobi Gophers</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/golang/" target="_blank" rel="noopener">Seattle Go Programmers</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/uagolang/" target="_blank" rel="noopener">Ukrainian Golang User Groups</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/utahgophers/" target="_blank" rel="noopener">Utah Go User Group</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/Women-Who-Go/" target="_blank" rel="noopener">Women Who Go - San Francisco, CA</a></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://www.meetup.com/zurich-gophers/" target="_blank" rel="noopener">Zürich Gophers - Zurich, Switzerland</a></li>
+</ul>
+<div class="pager"><a href="gophers.html"><small>← 上一分类</small>Gopher 社区</a><a class="next" href="style-guides.html"><small>下一分类 →</small>风格指南</a></div>
+</main>
+
+<footer><div class="wrap foot-inner">
+<span>© 2026 Awesome Go 中文版</span>
+<a href="https://github.com/Geek0ne/Awesome-Go-CN" target="_blank" rel="noopener">仓库</a>
+<a href="https://github.com/avelino/awesome-go" target="_blank" rel="noopener">上游 awesome-go</a>
+<a href="https://github.com/Geek0ne/Awesome-Go-CN/blob/main/LICENSE" target="_blank" rel="noopener">MIT 许可</a>
+<span class="sp"></span>
+<span>内容译自 avelino/awesome-go，版权归原作者所有</span>
+</div></footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+ stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+</button>
+
+<script>
+(function(){
+  var nav=document.getElementById('nav');
+  var toTop=document.getElementById('toTop');
+  var onScroll=function(){
+    nav.classList.toggle('scrolled',window.scrollY>8);
+    toTop.classList.toggle('show',window.scrollY>700);
+  };
+  onScroll();addEventListener('scroll',onScroll,{passive:true});
+  toTop.addEventListener('click',function(){scrollTo({top:0,behavior:'smooth'});});
+
+  var btn=document.getElementById('themeBtn');
+  btn.addEventListener('click',function(){
+    var cur=document.documentElement.dataset.theme==='light'?'dark':'light';
+    document.documentElement.dataset.theme=cur;
+    try{localStorage.setItem('agc-theme',cur);}catch(e){}
+  });
+
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+  },{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+
+  /* 数字滚动：HTML 里已有真实值，JS 可用时才归零重播 */
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var nio=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(!e.isIntersecting)return;
+      var el=e.target,target=parseInt(el.dataset.count,10)||0,t0=null;
+      var step=function(ts){
+        if(!t0)t0=ts;
+        var p=Math.min((ts-t0)/1100,1),k=1-Math.pow(1-p,3);
+        el.textContent=Math.round(target*k).toLocaleString('en-US');
+        if(p<1)requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);nio.unobserve(el);
+    });
+  },{threshold:.6});
+  var nums=document.querySelectorAll('[data-count]');
+  if(reduce){nums.forEach(function(n){n.textContent=parseInt(n.dataset.count,10).toLocaleString('en-US');});}
+  else{nums.forEach(function(n){n.textContent='0';nio.observe(n);});}
+
+  /* 卡片鼠标跟随光晕 */
+  document.addEventListener('mousemove',function(e){
+    var card=e.target.closest('.card');
+    if(!card)return;
+    var r=card.getBoundingClientRect();
+    card.style.setProperty('--mx',(e.clientX-r.left)+'px');
+    card.style.setProperty('--my',(e.clientY-r.top)+'px');
+  },{passive:true});
+})();
+</script>
+</body>
+</html>

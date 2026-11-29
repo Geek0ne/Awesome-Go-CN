@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>数据校验 - 19 个 Go 库与工具 | Awesome Go 中文版</title>
+<meta name="description" content="数据校验分类收录 19 个条目，包括 checkdigit、checker、go-validator 等。内容来自 awesome-go 上游，已全部汉化并持续同步。">
+<meta name="keywords" content="数据校验,Go,数据校验库,Golang,中文,awesome-go">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="Geek0ne">
+<meta name="theme-color" content="#04090c">
+<link rel="canonical" href="https://geek0ne.github.io/Awesome-Go-CN/c/validation.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Awesome Go 中文版">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="数据校验 - 19 个 Go 库与工具 | Awesome Go 中文版">
+<meta property="og:description" content="数据校验分类收录 19 个条目，包括 checkdigit、checker、go-validator 等。内容来自 awesome-go 上游，已全部汉化并持续同步。">
+<meta property="og:url" content="https://geek0ne.github.io/Awesome-Go-CN/c/validation.html">
+<meta property="og:image" content="https://opengraph.githubassets.com/1/Geek0ne/Awesome-Go-CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="数据校验 - 19 个 Go 库与工具 | Awesome Go 中文版">
+<meta name="twitter:description" content="数据校验分类收录 19 个条目，包括 checkdigit、checker、go-validator 等。内容来自 awesome-go 上游，已全部汉化并持续同步。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2300d2f2'/%3E%3Ctext x='32' y='45' font-size='36' font-family='monospace' font-weight='bold' text-anchor='middle' fill='%23041a20'%3EG%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="../assets/style.css" as="style">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+(function(){var d=document.documentElement;d.classList.remove('no-js');
+try{d.dataset.theme=localStorage.getItem('agc-theme')||'dark';}catch(e){}})();
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "CollectionPage",
+   "name": "数据校验 - Awesome Go 中文版",
+   "description": "数据校验分类收录 19 个条目，包括 checkdigit、checker、go-validator 等。内容来自 awesome-go 上游，已全部汉化并持续同步。",
+   "url": "https://geek0ne.github.io/Awesome-Go-CN/c/validation.html",
+   "inLanguage": "zh-CN",
+   "isPartOf": {
+    "@type": "WebSite",
+    "name": "Awesome Go 中文版",
+    "url": "https://geek0ne.github.io/Awesome-Go-CN"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "首页",
+     "item": "https://geek0ne.github.io/Awesome-Go-CN/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Awesome Go 中文版"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "数据校验",
+     "item": "https://geek0ne.github.io/Awesome-Go-CN/c/validation.html"
+    }
+   ]
+  },
+  {
+   "@type": "ItemList",
+   "name": "数据校验 项目列表",
+   "numberOfItems": 19,
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "checkdigit",
+     "url": "https://github.com/osamingo/checkdigit"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "checker",
+     "url": "https://github.com/cinar/checker"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "go-validator",
+     "url": "https://github.com/tiendc/go-validator"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "gody",
+     "url": "https://github.com/guiferpa/gody"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "govalid",
+     "url": "https://github.com/twharmon/govalid"
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "name": "govalidator",
+     "url": "https://github.com/asaskevich/govalidator"
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "name": "govalidator",
+     "url": "https://github.com/thedevsaddam/govalidator"
+    },
+    {
+     "@type": "ListItem",
+     "position": 8,
+     "name": "govy",
+     "url": "https://github.com/nobl9/govy"
+    },
+    {
+     "@type": "ListItem",
+     "position": 9,
+     "name": "hvalid",
+     "url": "https://github.com/lyonnee/hvalid"
+    },
+    {
+     "@type": "ListItem",
+     "position": 10,
+     "name": "jio",
+     "url": "https://github.com/faceair/jio"
+    },
+    {
+     "@type": "ListItem",
+     "position": 11,
+     "name": "ozzo-validation",
+     "url": "https://github.com/go-ozzo/ozzo-validation"
+    },
+    {
+     "@type": "ListItem",
+     "position": 12,
+     "name": "shak",
+     "url": "https://github.com/yashx/shak"
+    },
+    {
+     "@type": "ListItem",
+     "position": 13,
+     "name": "validate",
+     "url": "https://github.com/gookit/validate"
+    },
+    {
+     "@type": "ListItem",
+     "position": 14,
+     "name": "validate",
+     "url": "https://github.com/gobuffalo/validate"
+    },
+    {
+     "@type": "ListItem",
+     "position": 15,
+     "name": "validator",
+     "url": "https://github.com/go-playground/validator"
+    },
+    {
+     "@type": "ListItem",
+     "position": 16,
+     "name": "Validator",
+     "url": "https://github.com/go-the-way/validator"
+    },
+    {
+     "@type": "ListItem",
+     "position": 17,
+     "name": "valix",
+     "url": "https://github.com/marrow16/valix"
+    },
+    {
+     "@type": "ListItem",
+     "position": 18,
+     "name": "vx",
+     "url": "https://github.com/sevlyar/vx"
+    },
+    {
+     "@type": "ListItem",
+     "position": 19,
+     "name": "Zog",
+     "url": "https://github.com/Oudwins/zog"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<div class="aurora" aria-hidden="true"></div>
+<div class="noise" aria-hidden="true"></div>
+
+<header class="nav" id="nav"><div class="wrap nav-inner">
+<a class="logo" href="../index.html">
+<span class="logo-mark">G</span><span class="logo-text">Awesome Go&nbsp;<b>中文版</b></span>
+</a>
+<nav class="links">
+<a href="../index.html" class="active">分类</a>
+<a href="../search.html">搜索</a>
+<a href="https://github.com/Geek0ne/Awesome-Go-CN" target="_blank" rel="noopener">GitHub</a>
+</nav>
+<button class="theme" id="themeBtn" aria-label="切换深浅色主题"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+</div></header>
+
+<main class="wrap">
+<div class="crumb"><a href="../index.html">首页</a><span class="sep">/</span>
+<span>Awesome Go 中文版</span><span class="sep">/</span>
+<span class="cur">数据校验</span></div>
+<div class="page-head">
+<h1 class="title reveal"><span class="title-icon" style="--c:#4ade80" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8 12.2 2.8 2.8L16.2 9"/></svg></span>数据校验<span class="bar"></span></h1>
+<p class="subtitle reveal">数据校验分类收录 19 个条目，包括 checkdigit、checker、go-validator 等。内容来自 awesome-go 上游，已全部汉化并持续同步。</p>
+</div>
+<div class="toolbar">共 19 个条目 · 更新于 2026-11-29</div>
+<ul class="items">
+<li class="reveal" style="--i:0"><a class="name" href="https://github.com/osamingo/checkdigit" target="_blank" rel="noopener">checkdigit</a><p class="desc">提供校验位算法（Luhn、Verhoeff、Damm）与计算器（ISBN、EAN、JAN、UPC 等）。</p></li>
+<li class="reveal" style="--i:1"><a class="name" href="https://github.com/cinar/checker" target="_blank" rel="noopener">checker</a><p class="desc">零依赖的输入校验与就地归一化，基于结构体标签，支持 23 种区域设置与 JSON Schema 生成。</p></li>
+<li class="reveal" style="--i:2"><a class="name" href="https://github.com/tiendc/go-validator" target="_blank" rel="noopener">go-validator</a><p class="desc">使用泛型的校验库。</p></li>
+<li class="reveal" style="--i:3"><a class="name" href="https://github.com/guiferpa/gody" target="_blank" rel="noopener">gody</a><p class="desc">:balloon: Go 的轻量结构体验证库。</p></li>
+<li class="reveal" style="--i:4"><a class="name" href="https://github.com/twharmon/govalid" target="_blank" rel="noopener">govalid</a><p class="desc">基于标签的结构体快速校验。</p></li>
+<li class="reveal" style="--i:5"><a class="name" href="https://github.com/asaskevich/govalidator" target="_blank" rel="noopener">govalidator</a><p class="desc">面向字符串、数值、切片与结构体的校验器与清洗器。</p></li>
+<li class="reveal" style="--i:6"><a class="name" href="https://github.com/thedevsaddam/govalidator" target="_blank" rel="noopener">govalidator</a><p class="desc">用简单规则校验 Golang 请求数据，高度借鉴 Laravel 的请求校验。</p></li>
+<li class="reveal" style="--i:7"><a class="name" href="https://github.com/nobl9/govy" target="_blank" rel="noopener">govy</a><p class="desc">基于函数接口的强类型校验规则，由泛型驱动、无需反射，重点打磨出清晰且信息丰富的错误信息。</p></li>
+<li class="reveal" style="--i:8"><a class="name" href="https://github.com/lyonnee/hvalid" target="_blank" rel="noopener">hvalid</a><p class="desc">hvalid 是用 Go 语言编写的轻量校验库。它提供自定义校验器接口与一系列常用校验函数，帮助开发者快速实现数据校验。</p></li>
+<li class="reveal" style="--i:9"><a class="name" href="https://github.com/faceair/jio" target="_blank" rel="noopener">jio</a><p class="desc">jio 是一个类 <a href="https://github.com/hapijs/joi" target="_blank" rel="noopener">joi</a> 的 JSON schema 校验器。</p></li>
+<li class="reveal" style="--i:10"><a class="name" href="https://github.com/go-ozzo/ozzo-validation" target="_blank" rel="noopener">ozzo-validation</a><p class="desc">支持校验多种数据类型（结构体、字符串、映射、切片等），校验规则可用常规代码结构表达以替代结构体标签，且可配置、可扩展。</p></li>
+<li class="reveal" style="--i:11"><a class="name" href="https://github.com/yashx/shak" target="_blank" rel="noopener">shak</a><p class="desc">由泛型、可组合的规则函数构建的类型安全校验库，无需反射或 struct 标签。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/gookit/validate" target="_blank" rel="noopener">validate</a><p class="desc">Go 的数据校验与过滤包。支持校验 Map、Struct、Request（Form、JSON、url.Values、上传文件）数据及更多特性。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/gobuffalo/validate" target="_blank" rel="noopener">validate</a><p class="desc">该包为编写 Go 应用的校验逻辑提供了一个框架。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/go-playground/validator" target="_blank" rel="noopener">validator</a><p class="desc">Go 结构体与字段校验，含跨字段、跨结构体、Map、切片与数组的深入校验。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/go-the-way/validator" target="_blank" rel="noopener">Validator</a><p class="desc">用 Go 编写的轻量模型校验器，内置 VFs：Min、Max、MinLength、MaxLength、Length、Enum、Regex。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/marrow16/valix" target="_blank" rel="noopener">valix</a><p class="desc">用于校验请求的 Go 包。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/sevlyar/vx" target="_blank" rel="noopener">vx</a><p class="desc">由小型可组合检查构建而成的校验方案，零依赖且错误路径可重建。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/Oudwins/zog" target="_blank" rel="noopener">Zog</a><p class="desc">受 <a href="https://github.com/colinhacks/zod" target="_blank" rel="noopener">Zod</a> 启发的 schema 构建器，用于运行时的值解析与校验。</p></li>
+</ul>
+<div class="pager"><a href="uuid.html"><small>← 上一分类</small>UUID</a><a class="next" href="version-control.html"><small>下一分类 →</small>版本控制</a></div>
+</main>
+
+<footer><div class="wrap foot-inner">
+<span>© 2026 Awesome Go 中文版</span>
+<a href="https://github.com/Geek0ne/Awesome-Go-CN" target="_blank" rel="noopener">仓库</a>
+<a href="https://github.com/avelino/awesome-go" target="_blank" rel="noopener">上游 awesome-go</a>
+<a href="https://github.com/Geek0ne/Awesome-Go-CN/blob/main/LICENSE" target="_blank" rel="noopener">MIT 许可</a>
+<span class="sp"></span>
+<span>内容译自 avelino/awesome-go，版权归原作者所有</span>
+</div></footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+ stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+</button>
+
+<script>
+(function(){
+  var nav=document.getElementById('nav');
+  var toTop=document.getElementById('toTop');
+  var onScroll=function(){
+    nav.classList.toggle('scrolled',window.scrollY>8);
+    toTop.classList.toggle('show',window.scrollY>700);
+  };
+  onScroll();addEventListener('scroll',onScroll,{passive:true});
+  toTop.addEventListener('click',function(){scrollTo({top:0,behavior:'smooth'});});
+
+  var btn=document.getElementById('themeBtn');
+  btn.addEventListener('click',function(){
+    var cur=document.documentElement.dataset.theme==='light'?'dark':'light';
+    document.documentElement.dataset.theme=cur;
+    try{localStorage.setItem('agc-theme',cur);}catch(e){}
+  });
+
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+  },{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+
+  /* 数字滚动：HTML 里已有真实值，JS 可用时才归零重播 */
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var nio=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(!e.isIntersecting)return;
+      var el=e.target,target=parseInt(el.dataset.count,10)||0,t0=null;
+      var step=function(ts){
+        if(!t0)t0=ts;
+        var p=Math.min((ts-t0)/1100,1),k=1-Math.pow(1-p,3);
+        el.textContent=Math.round(target*k).toLocaleString('en-US');
+        if(p<1)requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);nio.unobserve(el);
+    });
+  },{threshold:.6});
+  var nums=document.querySelectorAll('[data-count]');
+  if(reduce){nums.forEach(function(n){n.textContent=parseInt(n.dataset.count,10).toLocaleString('en-US');});}
+  else{nums.forEach(function(n){n.textContent='0';nio.observe(n);});}
+
+  /* 卡片鼠标跟随光晕 */
+  document.addEventListener('mousemove',function(e){
+    var card=e.target.closest('.card');
+    if(!card)return;
+    var r=card.getBoundingClientRect();
+    card.style.setProperty('--mx',(e.clientX-r.left)+'px');
+    card.style.setProperty('--my',(e.clientY-r.top)+'px');
+  },{passive:true});
+})();
+</script>
+</body>
+</html>

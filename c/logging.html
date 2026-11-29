@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日志 - 74 个 Go 库与工具 | Awesome Go 中文版</title>
+<meta name="description" content="日志分类收录 74 个条目，包括 caarlos0/log、distillog、glg 等。内容来自 awesome-go 上游，已全部汉化并持续同步。">
+<meta name="keywords" content="日志,Go,日志库,Golang,中文,awesome-go">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="Geek0ne">
+<meta name="theme-color" content="#04090c">
+<link rel="canonical" href="https://geek0ne.github.io/Awesome-Go-CN/c/logging.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Awesome Go 中文版">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="日志 - 74 个 Go 库与工具 | Awesome Go 中文版">
+<meta property="og:description" content="日志分类收录 74 个条目，包括 caarlos0/log、distillog、glg 等。内容来自 awesome-go 上游，已全部汉化并持续同步。">
+<meta property="og:url" content="https://geek0ne.github.io/Awesome-Go-CN/c/logging.html">
+<meta property="og:image" content="https://opengraph.githubassets.com/1/Geek0ne/Awesome-Go-CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="日志 - 74 个 Go 库与工具 | Awesome Go 中文版">
+<meta name="twitter:description" content="日志分类收录 74 个条目，包括 caarlos0/log、distillog、glg 等。内容来自 awesome-go 上游，已全部汉化并持续同步。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2300d2f2'/%3E%3Ctext x='32' y='45' font-size='36' font-family='monospace' font-weight='bold' text-anchor='middle' fill='%23041a20'%3EG%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="../assets/style.css" as="style">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+(function(){var d=document.documentElement;d.classList.remove('no-js');
+try{d.dataset.theme=localStorage.getItem('agc-theme')||'dark';}catch(e){}})();
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "CollectionPage",
+   "name": "日志 - Awesome Go 中文版",
+   "description": "日志分类收录 74 个条目，包括 caarlos0/log、distillog、glg 等。内容来自 awesome-go 上游，已全部汉化并持续同步。",
+   "url": "https://geek0ne.github.io/Awesome-Go-CN/c/logging.html",
+   "inLanguage": "zh-CN",
+   "isPartOf": {
+    "@type": "WebSite",
+    "name": "Awesome Go 中文版",
+    "url": "https://geek0ne.github.io/Awesome-Go-CN"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "首页",
+     "item": "https://geek0ne.github.io/Awesome-Go-CN/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Awesome Go 中文版"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "日志",
+     "item": "https://geek0ne.github.io/Awesome-Go-CN/c/logging.html"
+    }
+   ]
+  },
+  {
+   "@type": "ItemList",
+   "name": "日志 项目列表",
+   "numberOfItems": 74,
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "caarlos0/log",
+     "url": "https://github.com/caarlos0/log"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "distillog",
+     "url": "https://github.com/amoghe/distillog"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "glg",
+     "url": "https://github.com/kpango/glg"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "glo",
+     "url": "https://github.com/lajosbencz/glo"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "glog",
+     "url": "https://github.com/golang/glog"
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "name": "go-cronowriter",
+     "url": "https://github.com/utahta/go-cronowriter"
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "name": "go-log",
+     "url": "https://github.com/pieterclaerhout/go-log"
+    },
+    {
+     "@type": "ListItem",
+     "position": 8,
+     "name": "go-log",
+     "url": "https://github.com/subchen/go-log"
+    },
+    {
+     "@type": "ListItem",
+     "position": 9,
+     "name": "go-log",
+     "url": "https://github.com/siddontang/go-log"
+    },
+    {
+     "@type": "ListItem",
+     "position": 10,
+     "name": "go-log",
+     "url": "https://github.com/ian-kent/go-log"
+    },
+    {
+     "@type": "ListItem",
+     "position": 11,
+     "name": "go-log4g",
+     "url": "https://github.com/go-log4g/core"
+    },
+    {
+     "@type": "ListItem",
+     "position": 12,
+     "name": "go-logger",
+     "url": "https://github.com/apsdehal/go-logger"
+    },
+    {
+     "@type": "ListItem",
+     "position": 13,
+     "name": "GoLogX",
+     "url": "https://github.com/AyoubTadlaoui/GoLogX"
+    },
+    {
+     "@type": "ListItem",
+     "position": 14,
+     "name": "gone/log",
+     "url": "https://github.com/One-com/gone/tree/master/log"
+    },
+    {
+     "@type": "ListItem",
+     "position": 15,
+     "name": "gslog",
+     "url": "https://github.com/maguro/gslog"
+    },
+    {
+     "@type": "ListItem",
+     "position": 16,
+     "name": "httpretty",
+     "url": "https://github.com/henvic/httpretty"
+    },
+    {
+     "@type": "ListItem",
+     "position": 17,
+     "name": "journald",
+     "url": "https://github.com/ssgreg/journald"
+    },
+    {
+     "@type": "ListItem",
+     "position": 18,
+     "name": "kemba",
+     "url": "https://github.com/clok/kemba"
+    },
+    {
+     "@type": "ListItem",
+     "position": 19,
+     "name": "lazyjournal",
+     "url": "https://github.com/Lifailon/lazyjournal"
+    },
+    {
+     "@type": "ListItem",
+     "position": 20,
+     "name": "log",
+     "url": "https://github.com/aerogo/log"
+    },
+    {
+     "@type": "ListItem",
+     "position": 21,
+     "name": "log",
+     "url": "https://github.com/apex/log"
+    },
+    {
+     "@type": "ListItem",
+     "position": 22,
+     "name": "log",
+     "url": "https://github.com/go-playground/log"
+    },
+    {
+     "@type": "ListItem",
+     "position": 23,
+     "name": "log",
+     "url": "https://github.com/teris-io/log"
+    },
+    {
+     "@type": "ListItem",
+     "position": 24,
+     "name": "log",
+     "url": "https://github.com/heartwilltell/log"
+    },
+    {
+     "@type": "ListItem",
+     "position": 25,
+     "name": "log",
+     "url": "https://github.com/no-src/log"
+    },
+    {
+     "@type": "ListItem",
+     "position": 26,
+     "name": "log15",
+     "url": "https://github.com/inconshreveable/log15"
+    },
+    {
+     "@type": "ListItem",
+     "position": 27,
+     "name": "logdump",
+     "url": "https://github.com/ewwwwwqm/logdump"
+    },
+    {
+     "@type": "ListItem",
+     "position": 28,
+     "name": "logex",
+     "url": "https://github.com/chzyer/logex"
+    },
+    {
+     "@type": "ListItem",
+     "position": 29,
+     "name": "logger",
+     "url": "https://github.com/azer/logger"
+    },
+    {
+     "@type": "ListItem",
+     "position": 30,
+     "name": "logo",
+     "url": "https://github.com/mbndr/logo"
+    },
+    {
+     "@type": "ListItem",
+     "position": 31,
+     "name": "logrus",
+     "url": "https://github.com/Sirupsen/logrus"
+    },
+    {
+     "@type": "ListItem",
+     "position": 32,
+     "name": "logrusiowriter",
+     "url": "https://github.com/cabify/logrusiowriter"
+    },
+    {
+     "@type": "ListItem",
+     "position": 33,
+     "name": "logrusly",
+     "url": "https://github.com/sebest/logrusly"
+    },
+    {
+     "@type": "ListItem",
+     "position": 34,
+     "name": "logutils",
+     "url": "https://github.com/hashicorp/logutils"
+    },
+    {
+     "@type": "ListItem",
+     "position": 35,
+     "name": "logxi",
+     "url": "https://github.com/mgutz/logxi"
+    },
+    {
+     "@type": "ListItem",
+     "position": 36,
+     "name": "lumberjack",
+     "url": "https://github.com/natefinch/lumberjack"
+    },
+    {
+     "@type": "ListItem",
+     "position": 37,
+     "name": "mlog",
+     "url": "https://github.com/jbrodriguez/mlog"
+    },
+    {
+     "@type": "ListItem",
+     "position": 38,
+     "name": "noodlog",
+     "url": "https://github.com/gyozatech/noodlog"
+    },
+    {
+     "@type": "ListItem",
+     "position": 39,
+     "name": "onelog",
+     "url": "https://github.com/francoispqt/onelog"
+    },
+    {
+     "@type": "ListItem",
+     "position": 40,
+     "name": "ozzo-log",
+     "url": "https://github.com/go-ozzo/ozzo-log"
+    },
+    {
+     "@type": "ListItem",
+     "position": 41,
+     "name": "phuslu/log",
+     "url": "https://github.com/phuslu/log"
+    },
+    {
+     "@type": "ListItem",
+     "position": 42,
+     "name": "pp",
+     "url": "https://github.com/k0kubun/pp"
+    },
+    {
+     "@type": "ListItem",
+     "position": 43,
+     "name": "rollingwriter",
+     "url": "https://github.com/arthurkiller/rollingWriter"
+    },
+    {
+     "@type": "ListItem",
+     "position": 44,
+     "name": "seelog",
+     "url": "https://github.com/cihub/seelog"
+    },
+    {
+     "@type": "ListItem",
+     "position": 45,
+     "name": "sentry-go",
+     "url": "https://github.com/getsentry/sentry-go"
+    },
+    {
+     "@type": "ListItem",
+     "position": 46,
+     "name": "slf4g",
+     "url": "https://github.com/echocat/slf4g"
+    },
+    {
+     "@type": "ListItem",
+     "position": 47,
+     "name": "slog",
+     "url": "https://github.com/gookit/slog"
+    },
+    {
+     "@type": "ListItem",
+     "position": 48,
+     "name": "slog-configurator",
+     "url": "https://github.com/psyb0t/slog-configurator"
+    },
+    {
+     "@type": "ListItem",
+     "position": 49,
+     "name": "slog-datadog",
+     "url": "https://github.com/samber/slog-datadog"
+    },
+    {
+     "@type": "ListItem",
+     "position": 50,
+     "name": "slog-formatter",
+     "url": "https://github.com/samber/slog-formatter"
+    },
+    {
+     "@type": "ListItem",
+     "position": 51,
+     "name": "slog-logrus",
+     "url": "https://github.com/samber/slog-logrus"
+    },
+    {
+     "@type": "ListItem",
+     "position": 52,
+     "name": "slog-loki",
+     "url": "https://github.com/samber/slog-loki"
+    },
+    {
+     "@type": "ListItem",
+     "position": 53,
+     "name": "slog-multi",
+     "url": "https://github.com/samber/slog-multi"
+    },
+    {
+     "@type": "ListItem",
+     "position": 54,
+     "name": "slog-sentry",
+     "url": "https://github.com/samber/slog-sentry"
+    },
+    {
+     "@type": "ListItem",
+     "position": 55,
+     "name": "slog-slack",
+     "url": "https://github.com/samber/slog-slack"
+    },
+    {
+     "@type": "ListItem",
+     "position": 56,
+     "name": "slog-zap",
+     "url": "https://github.com/samber/slog-zap"
+    },
+    {
+     "@type": "ListItem",
+     "position": 57,
+     "name": "slog-zerolog",
+     "url": "https://github.com/samber/slog-zerolog"
+    },
+    {
+     "@type": "ListItem",
+     "position": 58,
+     "name": "slogor",
+     "url": "https://gitlab.com/greyxor/slogor"
+    },
+    {
+     "@type": "ListItem",
+     "position": 59,
+     "name": "spew",
+     "url": "https://github.com/davecgh/go-spew"
+    },
+    {
+     "@type": "ListItem",
+     "position": 60,
+     "name": "sqldb-logger",
+     "url": "https://github.com/simukti/sqldb-logger"
+    },
+    {
+     "@type": "ListItem",
+     "position": 61,
+     "name": "stdlog",
+     "url": "https://github.com/alexcesaro/log"
+    },
+    {
+     "@type": "ListItem",
+     "position": 62,
+     "name": "structy/log",
+     "url": "https://github.com/structy/log"
+    },
+    {
+     "@type": "ListItem",
+     "position": 63,
+     "name": "tail",
+     "url": "https://github.com/hpcloud/tail"
+    },
+    {
+     "@type": "ListItem",
+     "position": 64,
+     "name": "timberjack",
+     "url": "https://github.com/DeRuina/timberjack"
+    },
+    {
+     "@type": "ListItem",
+     "position": 65,
+     "name": "tint",
+     "url": "https://github.com/lmittmann/tint"
+    },
+    {
+     "@type": "ListItem",
+     "position": 66,
+     "name": "xlog",
+     "url": "https://github.com/xfxdev/xlog"
+    },
+    {
+     "@type": "ListItem",
+     "position": 67,
+     "name": "xlog",
+     "url": "https://github.com/rs/xlog"
+    },
+    {
+     "@type": "ListItem",
+     "position": 68,
+     "name": "xylog",
+     "url": "https://github.com/xybor-x/xylog"
+    },
+    {
+     "@type": "ListItem",
+     "position": 69,
+     "name": "yell",
+     "url": "https://github.com/jfcg/yell"
+    },
+    {
+     "@type": "ListItem",
+     "position": 70,
+     "name": "zap",
+     "url": "https://github.com/uber-go/zap"
+    },
+    {
+     "@type": "ListItem",
+     "position": 71,
+     "name": "zax",
+     "url": "https://github.com/yuseferi/zax"
+    },
+    {
+     "@type": "ListItem",
+     "position": 72,
+     "name": "zerolog",
+     "url": "https://github.com/rs/zerolog"
+    },
+    {
+     "@type": "ListItem",
+     "position": 73,
+     "name": "zkits-logger",
+     "url": "https://github.com/edoger/zkits-logger"
+    },
+    {
+     "@type": "ListItem",
+     "position": 74,
+     "name": "zl",
+     "url": "https://github.com/nkmr-jp/zl"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<div class="aurora" aria-hidden="true"></div>
+<div class="noise" aria-hidden="true"></div>
+
+<header class="nav" id="nav"><div class="wrap nav-inner">
+<a class="logo" href="../index.html">
+<span class="logo-mark">G</span><span class="logo-text">Awesome Go&nbsp;<b>中文版</b></span>
+</a>
+<nav class="links">
+<a href="../index.html" class="active">分类</a>
+<a href="../search.html">搜索</a>
+<a href="https://github.com/Geek0ne/Awesome-Go-CN" target="_blank" rel="noopener">GitHub</a>
+</nav>
+<button class="theme" id="themeBtn" aria-label="切换深浅色主题"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+</div></header>
+
+<main class="wrap">
+<div class="crumb"><a href="../index.html">首页</a><span class="sep">/</span>
+<span>Awesome Go 中文版</span><span class="sep">/</span>
+<span class="cur">日志</span></div>
+<div class="page-head">
+<h1 class="title reveal"><span class="title-icon" style="--c:#94a3b8" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 6h12M8.5 12h12M8.5 18h12"/><path d="M3.6 6h.01M3.6 12h.01M3.6 18h.01"/></svg></span>日志<span class="bar"></span></h1>
+<p class="subtitle reveal">日志分类收录 74 个条目，包括 caarlos0/log、distillog、glg 等。内容来自 awesome-go 上游，已全部汉化并持续同步。</p>
+</div>
+<div class="toolbar">共 74 个条目 · 更新于 2026-11-29</div>
+<ul class="items">
+<li class="reveal" style="--i:0"><a class="name" href="https://github.com/caarlos0/log" target="_blank" rel="noopener">caarlos0/log</a><p class="desc">彩色命令行日志工具。</p></li>
+<li class="reveal" style="--i:1"><a class="name" href="https://github.com/amoghe/distillog" target="_blank" rel="noopener">distillog</a><p class="desc">提炼的分级日志（可以理解为标准库 + 日志级别）。</p></li>
+<li class="reveal" style="--i:2"><a class="name" href="https://github.com/kpango/glg" target="_blank" rel="noopener">glg</a><p class="desc">glg 是简单快速的 Go 分级日志库。</p></li>
+<li class="reveal" style="--i:3"><a class="name" href="https://github.com/lajosbencz/glo" target="_blank" rel="noopener">glo</a><p class="desc">受 PHP Monolog 启发的日志设施，严重级别完全一致。</p></li>
+<li class="reveal" style="--i:4"><a class="name" href="https://github.com/golang/glog" target="_blank" rel="noopener">glog</a><p class="desc">面向 Go 的分级执行日志。</p></li>
+<li class="reveal" style="--i:5"><a class="name" href="https://github.com/utahta/go-cronowriter" target="_blank" rel="noopener">go-cronowriter</a><p class="desc">简单的写入器，可依据当前日期时间自动轮转日志文件，类似 cronolog。</p></li>
+<li class="reveal" style="--i:6"><a class="name" href="https://github.com/pieterclaerhout/go-log" target="_blank" rel="noopener">go-log</a><p class="desc">带堆栈追踪、对象转储与可选时间戳的日志库。</p></li>
+<li class="reveal" style="--i:7"><a class="name" href="https://github.com/subchen/go-log" target="_blank" rel="noopener">go-log</a><p class="desc">Go 中简单可配置的日志方案，支持级别、格式化器与写入器。</p></li>
+<li class="reveal" style="--i:8"><a class="name" href="https://github.com/siddontang/go-log" target="_blank" rel="noopener">go-log</a><p class="desc">支持级别与多处理器的日志库。</p></li>
+<li class="reveal" style="--i:9"><a class="name" href="https://github.com/ian-kent/go-log" target="_blank" rel="noopener">go-log</a><p class="desc">用 Go 实现的 Log4j。</p></li>
+<li class="reveal" style="--i:10"><a class="name" href="https://github.com/go-log4g/core" target="_blank" rel="noopener">go-log4g</a><p class="desc">Log4g 为 Go 的标准 log/slog 日志门面提供 Log4j 风格的配置与模式布局。</p></li>
+<li class="reveal" style="--i:11"><a class="name" href="https://github.com/apsdehal/go-logger" target="_blank" rel="noopener">go-logger</a><p class="desc">Go 程序的简易日志器，带级别处理器。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/AyoubTadlaoui/GoLogX" target="_blank" rel="noopener">GoLogX</a><p class="desc">仅追加、哈希链式、可选 Ed25519 签名的 slog 处理器，支持离线校验是否被篡改。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/One-com/gone/tree/master/log" target="_blank" rel="noopener">gone/log</a><p class="desc">快速可扩展、功能完整、与标准库源码兼容的日志库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/maguro/gslog" target="_blank" rel="noopener">gslog</a><p class="desc">面向 log/slog 的 Google Cloud Logging 处理器，集成 OpenTelemetry trace 与 baggage，以及 Kubernetes podinfo 标签。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/henvic/httpretty" target="_blank" rel="noopener">httpretty</a><p class="desc">在终端上美化打印常规 HTTP 请求以便调试（类似 http.DumpRequest）。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/ssgreg/journald" target="_blank" rel="noopener">journald</a><p class="desc">Go 实现的 systemd Journal 原生日志 API。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/clok/kemba" target="_blank" rel="noopener">kemba</a><p class="desc">受 <a href="https://github.com/visionmedia/debug" target="_blank" rel="noopener">debug</a> 启发的迷你调试日志工具，非常适合 CLI 工具与应用。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/Lifailon/lazyjournal" target="_blank" rel="noopener">lazyjournal</a><p class="desc">TUI，用于读取并过滤来自 journalctl、文件系统、Docker 与 Podman 容器以及 Kubernetes Pod 的日志。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/aerogo/log" target="_blank" rel="noopener">log</a><p class="desc">O(1) 日志系统，可将一条日志同时接入多个写入器（如标准输出、文件与 TCP 连接）。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/apex/log" target="_blank" rel="noopener">log</a><p class="desc">面向 Go 的结构化日志包。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/go-playground/log" target="_blank" rel="noopener">log</a><p class="desc">简单、可配置、可扩展的 Go 结构化日志方案。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/teris-io/log" target="_blank" rel="noopener">log</a><p class="desc">Go 的结构化日志接口，清晰地分离了日志门面与其实现。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/heartwilltell/log" target="_blank" rel="noopener">log</a><p class="desc">对标准 log 包的简单分级封装。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/no-src/log" target="_blank" rel="noopener">log</a><p class="desc">开箱即用的简易日志框架。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/inconshreveable/log15" target="_blank" rel="noopener">log15</a><p class="desc">简单、强大的 Go 日志方案。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/ewwwwwqm/logdump" target="_blank" rel="noopener">logdump</a><p class="desc">多级日志包。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/chzyer/logex" target="_blank" rel="noopener">logex</a><p class="desc">Golang 日志库，支持跟踪与级别控制，基于标准 log 库封装。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/azer/logger" target="_blank" rel="noopener">logger</a><p class="desc">极简的 Go 日志库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/mbndr/logo" target="_blank" rel="noopener">logo</a><p class="desc">面向不同可配置写入器的 Golang 日志器。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/Sirupsen/logrus" target="_blank" rel="noopener">logrus</a><p class="desc">面向 Go 的结构化日志器。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/cabify/logrusiowriter" target="_blank" rel="noopener">logrusiowriter</a><p class="desc">使用 <a href="https://github.com/sirupsen/logrus" target="_blank" rel="noopener">logrus</a> 日志器实现的 <code>io.Writer</code>。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/sebest/logrusly" target="_blank" rel="noopener">logrusly</a><p class="desc"><a href="https://github.com/sirupsen/logrus" target="_blank" rel="noopener">logrus</a> 插件，将错误发送到 <a href="https://www.loggly.com/" target="_blank" rel="noopener">Loggly</a>。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/hashicorp/logutils" target="_blank" rel="noopener">logutils</a><p class="desc">为改进 Go (Golang) 日志体验的工具集，扩展了标准日志器。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/mgutz/logxi" target="_blank" rel="noopener">logxi</a><p class="desc">符合 12-factor 的应用日志器，快速且让人愉悦。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/natefinch/lumberjack" target="_blank" rel="noopener">lumberjack</a><p class="desc">简单的滚动日志器，实现 io.WriteCloser。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/jbrodriguez/mlog" target="_blank" rel="noopener">mlog</a><p class="desc">简单的 Go 日志模块，含 5 个级别、可选的日志轮转功能以及标准输出/错误输出。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/gyozatech/noodlog" target="_blank" rel="noopener">noodlog</a><p class="desc">参数化的 JSON 日志库，可对敏感数据脱敏并封送任意类型的内容。不再出现打印指针而非值，也不再有 JSON 字符串的转义字符。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/francoispqt/onelog" target="_blank" rel="noopener">onelog</a><p class="desc">Onelog 是极简但极为高效的 JSON 日志器，在所有场景下都是最快的 JSON 日志器之一，同时也是分配开销最低的日志器之一。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/go-ozzo/ozzo-log" target="_blank" rel="noopener">ozzo-log</a><p class="desc">高性能日志，支持日志严重级别、分类与过滤。可将过滤后的日志消息发往各类目标（如控制台、网络、邮件）。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/phuslu/log" target="_blank" rel="noopener">phuslu/log</a><p class="desc">高性能结构化日志。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/k0kubun/pp" target="_blank" rel="noopener">pp</a><p class="desc">Go 语言的彩色格式化打印工具。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/arthurkiller/rollingWriter" target="_blank" rel="noopener">rollingwriter</a><p class="desc">RollingWriter 是自动轮转的 <code>io.Writer</code> 实现，支持多种策略以实现日志文件轮转。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/cihub/seelog" target="_blank" rel="noopener">seelog</a><p class="desc">具备灵活分发、过滤与格式化能力的日志方案。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/getsentry/sentry-go" target="_blank" rel="noopener">sentry-go</a><p class="desc">Go 的 Sentry SDK。帮助你实时告警并监控追踪错误，附带性能监控。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/echocat/slf4g" target="_blank" rel="noopener">slf4g</a><p class="desc">Golang 的简易日志门面：简单的结构化日志，但强大、可扩展、可定制，融汇了数十年来历代日志框架的心血。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/gookit/slog" target="_blank" rel="noopener">slog</a><p class="desc">轻量、可配置、可扩展的 Go 日志器。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/psyb0t/slog-configurator" target="_blank" rel="noopener">slog-configurator</a><p class="desc">通过环境变量配置标准库 log/slog 日志器：级别、格式、源码位置以及标准输出/错误输出分流。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/samber/slog-datadog" target="_blank" rel="noopener">slog-datadog</a><p class="desc">面向 Datadog 的 slog 处理器。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/samber/slog-formatter" target="_blank" rel="noopener">slog-formatter</a><p class="desc">面向 slog 的常用格式化器，以及构建自定义处理器的辅助工具。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/samber/slog-logrus" target="_blank" rel="noopener">slog-logrus</a><p class="desc">面向 Logrus 的 slog 处理器。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/samber/slog-loki" target="_blank" rel="noopener">slog-loki</a><p class="desc">面向 Grafana Loki 的 slog 处理器。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/samber/slog-multi" target="_blank" rel="noopener">slog-multi</a><p class="desc">slog.Handler 链（管线、扇出等）。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/samber/slog-sentry" target="_blank" rel="noopener">slog-sentry</a><p class="desc">面向 Sentry 的 slog 处理器。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/samber/slog-slack" target="_blank" rel="noopener">slog-slack</a><p class="desc">面向 Slack 的 slog 处理器。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/samber/slog-zap" target="_blank" rel="noopener">slog-zap</a><p class="desc">面向 Zap 的 slog 处理器。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/samber/slog-zerolog" target="_blank" rel="noopener">slog-zerolog</a><p class="desc">面向 Zerolog 的 slog 处理器。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://gitlab.com/greyxor/slogor" target="_blank" rel="noopener">slogor</a><p class="desc">彩色的 slog 处理器。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/davecgh/go-spew" target="_blank" rel="noopener">spew</a><p class="desc">为 Go 数据结构实现深度美化打印器，辅助调试。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/simukti/sqldb-logger" target="_blank" rel="noopener">sqldb-logger</a><p class="desc">面向 Go SQL 数据库驱动的日志器，无需改动现有 \*sql.DB 标准库用法。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/alexcesaro/log" target="_blank" rel="noopener">stdlog</a><p class="desc">Stdlog 是一个提供分级日志的面向对象库，对定时任务非常有用。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/structy/log" target="_blank" rel="noopener">structy/log</a><p class="desc">易于使用的日志系统，极简但具备调试与消息区分所需的特性。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/hpcloud/tail" target="_blank" rel="noopener">tail</a><p class="desc">力求模拟 BSD tail 程序特性的 Go 包。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/DeRuina/timberjack" target="_blank" rel="noopener">timberjack</a><p class="desc">滚动日志器，支持基于大小、基于时间与基于定时时钟的轮转，并支持压缩与清理。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/lmittmann/tint" target="_blank" rel="noopener">tint</a><p class="desc">写入着色日志的 slog.Handler。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/xfxdev/xlog" target="_blank" rel="noopener">xlog</a><p class="desc">面向 Go 的插件化架构与灵活日志系统，支持级别控制、多日志目标与自定义日志格式。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/rs/xlog" target="_blank" rel="noopener">xlog</a><p class="desc">面向 <code>net/context</code> 感知型 HTTP 处理器的结构化日志器，支持灵活分发。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/xybor-x/xylog" target="_blank" rel="noopener">xylog</a><p class="desc">分级且结构化的日志，支持动态字段、高性能、zone 管理、简易配置与可读语法。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/jfcg/yell" target="_blank" rel="noopener">yell</a><p class="desc">又一个极简日志库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/uber-go/zap" target="_blank" rel="noopener">zap</a><p class="desc">Go 中快速、结构化、分级的日志方案。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/yuseferi/zax" target="_blank" rel="noopener">zax</a><p class="desc">把 Context 与 Zap 日志器集成，让 Go 日志具备更多灵活性。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/rs/zerolog" target="_blank" rel="noopener">zerolog</a><p class="desc">零分配 JSON 日志器。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/edoger/zkits-logger" target="_blank" rel="noopener">zkits-logger</a><p class="desc">强大的零依赖 JSON 日志器。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/nkmr-jp/zl" target="_blank" rel="noopener">zl</a><p class="desc">开发者体验出色的基于 zap 的日志器。功能丰富却易于配置。</p></li>
+</ul>
+<div class="pager"><a href="json.html"><small>← 上一分类</small>JSON</a><a class="next" href="machine-learning.html"><small>下一分类 →</small>机器学习</a></div>
+</main>
+
+<footer><div class="wrap foot-inner">
+<span>© 2026 Awesome Go 中文版</span>
+<a href="https://github.com/Geek0ne/Awesome-Go-CN" target="_blank" rel="noopener">仓库</a>
+<a href="https://github.com/avelino/awesome-go" target="_blank" rel="noopener">上游 awesome-go</a>
+<a href="https://github.com/Geek0ne/Awesome-Go-CN/blob/main/LICENSE" target="_blank" rel="noopener">MIT 许可</a>
+<span class="sp"></span>
+<span>内容译自 avelino/awesome-go，版权归原作者所有</span>
+</div></footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+ stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+</button>
+
+<script>
+(function(){
+  var nav=document.getElementById('nav');
+  var toTop=document.getElementById('toTop');
+  var onScroll=function(){
+    nav.classList.toggle('scrolled',window.scrollY>8);
+    toTop.classList.toggle('show',window.scrollY>700);
+  };
+  onScroll();addEventListener('scroll',onScroll,{passive:true});
+  toTop.addEventListener('click',function(){scrollTo({top:0,behavior:'smooth'});});
+
+  var btn=document.getElementById('themeBtn');
+  btn.addEventListener('click',function(){
+    var cur=document.documentElement.dataset.theme==='light'?'dark':'light';
+    document.documentElement.dataset.theme=cur;
+    try{localStorage.setItem('agc-theme',cur);}catch(e){}
+  });
+
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+  },{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+
+  /* 数字滚动：HTML 里已有真实值，JS 可用时才归零重播 */
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var nio=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(!e.isIntersecting)return;
+      var el=e.target,target=parseInt(el.dataset.count,10)||0,t0=null;
+      var step=function(ts){
+        if(!t0)t0=ts;
+        var p=Math.min((ts-t0)/1100,1),k=1-Math.pow(1-p,3);
+        el.textContent=Math.round(target*k).toLocaleString('en-US');
+        if(p<1)requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);nio.unobserve(el);
+    });
+  },{threshold:.6});
+  var nums=document.querySelectorAll('[data-count]');
+  if(reduce){nums.forEach(function(n){n.textContent=parseInt(n.dataset.count,10).toLocaleString('en-US');});}
+  else{nums.forEach(function(n){n.textContent='0';nio.observe(n);});}
+
+  /* 卡片鼠标跟随光晕 */
+  document.addEventListener('mousemove',function(e){
+    var card=e.target.closest('.card');
+    if(!card)return;
+    var r=card.getBoundingClientRect();
+    card.style.setProperty('--mx',(e.clientX-r.left)+'px');
+    card.style.setProperty('--my',(e.clientY-r.top)+'px');
+  },{passive:true});
+})();
+</script>
+</body>
+</html>

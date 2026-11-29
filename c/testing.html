@@ -1,0 +1,934 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>测试 - 107 个 Go 库与工具 | Awesome Go 中文版</title>
+<meta name="description" content="测试分类收录 107 个条目，包括 apitest、arch-go、assay 等。内容来自 awesome-go 上游，已全部汉化并持续同步。">
+<meta name="keywords" content="测试,Go,测试库,Golang,中文,awesome-go">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="Geek0ne">
+<meta name="theme-color" content="#04090c">
+<link rel="canonical" href="https://geek0ne.github.io/Awesome-Go-CN/c/testing.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Awesome Go 中文版">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="测试 - 107 个 Go 库与工具 | Awesome Go 中文版">
+<meta property="og:description" content="测试分类收录 107 个条目，包括 apitest、arch-go、assay 等。内容来自 awesome-go 上游，已全部汉化并持续同步。">
+<meta property="og:url" content="https://geek0ne.github.io/Awesome-Go-CN/c/testing.html">
+<meta property="og:image" content="https://opengraph.githubassets.com/1/Geek0ne/Awesome-Go-CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="测试 - 107 个 Go 库与工具 | Awesome Go 中文版">
+<meta name="twitter:description" content="测试分类收录 107 个条目，包括 apitest、arch-go、assay 等。内容来自 awesome-go 上游，已全部汉化并持续同步。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2300d2f2'/%3E%3Ctext x='32' y='45' font-size='36' font-family='monospace' font-weight='bold' text-anchor='middle' fill='%23041a20'%3EG%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="../assets/style.css" as="style">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+(function(){var d=document.documentElement;d.classList.remove('no-js');
+try{d.dataset.theme=localStorage.getItem('agc-theme')||'dark';}catch(e){}})();
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "CollectionPage",
+   "name": "测试 - Awesome Go 中文版",
+   "description": "测试分类收录 107 个条目，包括 apitest、arch-go、assay 等。内容来自 awesome-go 上游，已全部汉化并持续同步。",
+   "url": "https://geek0ne.github.io/Awesome-Go-CN/c/testing.html",
+   "inLanguage": "zh-CN",
+   "isPartOf": {
+    "@type": "WebSite",
+    "name": "Awesome Go 中文版",
+    "url": "https://geek0ne.github.io/Awesome-Go-CN"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "首页",
+     "item": "https://geek0ne.github.io/Awesome-Go-CN/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Awesome Go 中文版"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "测试",
+     "item": "https://geek0ne.github.io/Awesome-Go-CN/c/testing.html"
+    }
+   ]
+  },
+  {
+   "@type": "ItemList",
+   "name": "测试 项目列表",
+   "numberOfItems": 107,
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "apitest",
+     "url": "https://apitest.dev"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "arch-go",
+     "url": "https://github.com/arch-go/arch-go"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "assay",
+     "url": "https://github.com/tushariitr-19/assay"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "assert",
+     "url": "https://github.com/go-playground/assert"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "axiom",
+     "url": "https://github.com/Nikita-Filonov/axiom"
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "name": "baloo",
+     "url": "https://github.com/h2non/baloo"
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "name": "be",
+     "url": "https://github.com/carlmjohnson/be"
+    },
+    {
+     "@type": "ListItem",
+     "position": 8,
+     "name": "biff",
+     "url": "https://github.com/fulldump/biff"
+    },
+    {
+     "@type": "ListItem",
+     "position": 9,
+     "name": "charlatan",
+     "url": "https://github.com/percolate/charlatan"
+    },
+    {
+     "@type": "ListItem",
+     "position": 10,
+     "name": "commander",
+     "url": "https://github.com/SimonBaeumer/commander"
+    },
+    {
+     "@type": "ListItem",
+     "position": 11,
+     "name": "coverage",
+     "url": "https://github.com/jbunds/coverage"
+    },
+    {
+     "@type": "ListItem",
+     "position": 12,
+     "name": "cupaloy",
+     "url": "https://github.com/bradleyjkemp/cupaloy"
+    },
+    {
+     "@type": "ListItem",
+     "position": 13,
+     "name": "dbcleaner",
+     "url": "https://github.com/khaiql/dbcleaner"
+    },
+    {
+     "@type": "ListItem",
+     "position": 14,
+     "name": "dft",
+     "url": "https://github.com/abecodes/dft"
+    },
+    {
+     "@type": "ListItem",
+     "position": 15,
+     "name": "dsunit",
+     "url": "https://github.com/viant/dsunit"
+    },
+    {
+     "@type": "ListItem",
+     "position": 16,
+     "name": "embedded-postgres",
+     "url": "https://github.com/fergusstrange/embedded-postgres"
+    },
+    {
+     "@type": "ListItem",
+     "position": 17,
+     "name": "endly",
+     "url": "https://github.com/viant/endly"
+    },
+    {
+     "@type": "ListItem",
+     "position": 18,
+     "name": "envite",
+     "url": "https://github.com/PerimeterX/envite"
+    },
+    {
+     "@type": "ListItem",
+     "position": 19,
+     "name": "fixenv",
+     "url": "https://github.com/rekby/fixenv"
+    },
+    {
+     "@type": "ListItem",
+     "position": 20,
+     "name": "flute",
+     "url": "https://github.com/suzuki-shunsuke/flute"
+    },
+    {
+     "@type": "ListItem",
+     "position": 21,
+     "name": "frisby",
+     "url": "https://github.com/verdverm/frisby"
+    },
+    {
+     "@type": "ListItem",
+     "position": 22,
+     "name": "gherkingen",
+     "url": "https://github.com/hedhyw/gherkingen"
+    },
+    {
+     "@type": "ListItem",
+     "position": 23,
+     "name": "ginkgo",
+     "url": "https://onsi.github.io/ginkgo/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 24,
+     "name": "gnomock",
+     "url": "https://github.com/orlangure/gnomock"
+    },
+    {
+     "@type": "ListItem",
+     "position": 25,
+     "name": "go-carpet",
+     "url": "https://github.com/msoap/go-carpet"
+    },
+    {
+     "@type": "ListItem",
+     "position": 26,
+     "name": "go-cmp",
+     "url": "https://github.com/google/go-cmp"
+    },
+    {
+     "@type": "ListItem",
+     "position": 27,
+     "name": "go-hit",
+     "url": "https://github.com/Eun/go-hit"
+    },
+    {
+     "@type": "ListItem",
+     "position": 28,
+     "name": "go-httpbin",
+     "url": "https://github.com/mccutchen/go-httpbin"
+    },
+    {
+     "@type": "ListItem",
+     "position": 29,
+     "name": "go-mutesting",
+     "url": "https://github.com/jonbaldie/go-mutesting"
+    },
+    {
+     "@type": "ListItem",
+     "position": 30,
+     "name": "go-mysql-test-container",
+     "url": "https://github.com/arikama/go-mysql-test-container"
+    },
+    {
+     "@type": "ListItem",
+     "position": 31,
+     "name": "go-snaps",
+     "url": "http://github.com/gkampitakis/go-snaps"
+    },
+    {
+     "@type": "ListItem",
+     "position": 32,
+     "name": "go-test-coverage",
+     "url": "https://github.com/vladopajic/go-test-coverage"
+    },
+    {
+     "@type": "ListItem",
+     "position": 33,
+     "name": "go-testdeep",
+     "url": "https://github.com/maxatome/go-testdeep"
+    },
+    {
+     "@type": "ListItem",
+     "position": 34,
+     "name": "go-testing",
+     "url": "https://github.com/tkrop/go-testing"
+    },
+    {
+     "@type": "ListItem",
+     "position": 35,
+     "name": "go-testpredicate",
+     "url": "https://github.com/maargenton/go-testpredicate"
+    },
+    {
+     "@type": "ListItem",
+     "position": 36,
+     "name": "go-vcr",
+     "url": "https://github.com/dnaeon/go-vcr"
+    },
+    {
+     "@type": "ListItem",
+     "position": 37,
+     "name": "goblin",
+     "url": "https://github.com/franela/goblin"
+    },
+    {
+     "@type": "ListItem",
+     "position": 38,
+     "name": "goc",
+     "url": "https://github.com/qiniu/goc"
+    },
+    {
+     "@type": "ListItem",
+     "position": 39,
+     "name": "gocheck",
+     "url": "https://labix.org/gocheck"
+    },
+    {
+     "@type": "ListItem",
+     "position": 40,
+     "name": "GoConvey",
+     "url": "https://github.com/smartystreets/goconvey/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 41,
+     "name": "gocrest",
+     "url": "https://github.com/corbym/gocrest"
+    },
+    {
+     "@type": "ListItem",
+     "position": 42,
+     "name": "godog",
+     "url": "https://github.com/cucumber/godog"
+    },
+    {
+     "@type": "ListItem",
+     "position": 43,
+     "name": "gofight",
+     "url": "https://github.com/appleboy/gofight"
+    },
+    {
+     "@type": "ListItem",
+     "position": 44,
+     "name": "gogiven",
+     "url": "https://github.com/corbym/gogiven"
+    },
+    {
+     "@type": "ListItem",
+     "position": 45,
+     "name": "gomatch",
+     "url": "https://github.com/jfilipczyk/gomatch"
+    },
+    {
+     "@type": "ListItem",
+     "position": 46,
+     "name": "gomega",
+     "url": "https://onsi.github.io/gomega/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 47,
+     "name": "gospecify",
+     "url": "https://github.com/stesla/gospecify"
+    },
+    {
+     "@type": "ListItem",
+     "position": 48,
+     "name": "gosuite",
+     "url": "https://github.com/pavlo/gosuite"
+    },
+    {
+     "@type": "ListItem",
+     "position": 49,
+     "name": "got",
+     "url": "https://github.com/ysmood/got"
+    },
+    {
+     "@type": "ListItem",
+     "position": 50,
+     "name": "gotest.tools",
+     "url": "https://github.com/gotestyourself/gotest.tools"
+    },
+    {
+     "@type": "ListItem",
+     "position": 51,
+     "name": "Hamcrest",
+     "url": "https://github.com/rdrdr/hamcrest"
+    },
+    {
+     "@type": "ListItem",
+     "position": 52,
+     "name": "httper",
+     "url": "https://github.com/gustofarbi/httper"
+    },
+    {
+     "@type": "ListItem",
+     "position": 53,
+     "name": "httpexpect",
+     "url": "https://github.com/gavv/httpexpect"
+    },
+    {
+     "@type": "ListItem",
+     "position": 54,
+     "name": "is",
+     "url": "https://github.com/matryer/is"
+    },
+    {
+     "@type": "ListItem",
+     "position": 55,
+     "name": "jsonassert",
+     "url": "https://github.com/kinbiko/jsonassert"
+    },
+    {
+     "@type": "ListItem",
+     "position": 56,
+     "name": "keploy",
+     "url": "https://github.com/keploy/keploy"
+    },
+    {
+     "@type": "ListItem",
+     "position": 57,
+     "name": "omg.testingtools",
+     "url": "https://github.com/dedalqq/omg.testingtools"
+    },
+    {
+     "@type": "ListItem",
+     "position": 58,
+     "name": "prettycov",
+     "url": "https://github.com/screwyprof/prettycov"
+    },
+    {
+     "@type": "ListItem",
+     "position": 59,
+     "name": "restit",
+     "url": "https://github.com/yookoala/restit"
+    },
+    {
+     "@type": "ListItem",
+     "position": 60,
+     "name": "schema",
+     "url": "https://github.com/jgroeneveld/schema"
+    },
+    {
+     "@type": "ListItem",
+     "position": 61,
+     "name": "should",
+     "url": "https://github.com/Kairum-Labs/should"
+    },
+    {
+     "@type": "ListItem",
+     "position": 62,
+     "name": "stop-and-go",
+     "url": "https://github.com/elgohr/stop-and-go"
+    },
+    {
+     "@type": "ListItem",
+     "position": 63,
+     "name": "testcase",
+     "url": "https://github.com/adamluzsi/testcase"
+    },
+    {
+     "@type": "ListItem",
+     "position": 64,
+     "name": "testcerts",
+     "url": "https://github.com/madflojo/testcerts"
+    },
+    {
+     "@type": "ListItem",
+     "position": 65,
+     "name": "testcontainers-go",
+     "url": "https://github.com/testcontainers/testcontainers-go"
+    },
+    {
+     "@type": "ListItem",
+     "position": 66,
+     "name": "testfixtures",
+     "url": "https://github.com/go-testfixtures/testfixtures"
+    },
+    {
+     "@type": "ListItem",
+     "position": 67,
+     "name": "Testify",
+     "url": "https://github.com/stretchr/testify"
+    },
+    {
+     "@type": "ListItem",
+     "position": 68,
+     "name": "Testo",
+     "url": "https://github.com/ozontech/testo"
+    },
+    {
+     "@type": "ListItem",
+     "position": 69,
+     "name": "testsql",
+     "url": "https://github.com/zhulongcheng/testsql"
+    },
+    {
+     "@type": "ListItem",
+     "position": 70,
+     "name": "testza",
+     "url": "https://github.com/MarvinJWendt/testza"
+    },
+    {
+     "@type": "ListItem",
+     "position": 71,
+     "name": "tparse",
+     "url": "https://github.com/mfridman/tparse"
+    },
+    {
+     "@type": "ListItem",
+     "position": 72,
+     "name": "trial",
+     "url": "https://github.com/jgroeneveld/trial"
+    },
+    {
+     "@type": "ListItem",
+     "position": 73,
+     "name": "Tt",
+     "url": "https://github.com/vcaesar/tt"
+    },
+    {
+     "@type": "ListItem",
+     "position": 74,
+     "name": "wstest",
+     "url": "https://github.com/posener/wstest"
+    },
+    {
+     "@type": "ListItem",
+     "position": 75,
+     "name": "auth0-mock",
+     "url": "https://github.com/sergiught/auth0-mock"
+    },
+    {
+     "@type": "ListItem",
+     "position": 76,
+     "name": "counterfeiter",
+     "url": "https://github.com/maxbrunsfeld/counterfeiter"
+    },
+    {
+     "@type": "ListItem",
+     "position": 77,
+     "name": "fabricator",
+     "url": "https://github.com/Goldziher/fabricator"
+    },
+    {
+     "@type": "ListItem",
+     "position": 78,
+     "name": "genmock",
+     "url": "https://gitlab.com/so_literate/genmock"
+    },
+    {
+     "@type": "ListItem",
+     "position": 79,
+     "name": "go-localstack",
+     "url": "https://github.com/elgohr/go-localstack"
+    },
+    {
+     "@type": "ListItem",
+     "position": 80,
+     "name": "go-sqlmock",
+     "url": "https://github.com/DATA-DOG/go-sqlmock"
+    },
+    {
+     "@type": "ListItem",
+     "position": 81,
+     "name": "go-txdb",
+     "url": "https://github.com/DATA-DOG/go-txdb"
+    },
+    {
+     "@type": "ListItem",
+     "position": 82,
+     "name": "gomock",
+     "url": "https://github.com/uber-go/mock"
+    },
+    {
+     "@type": "ListItem",
+     "position": 83,
+     "name": "gomock",
+     "url": "https://github.com/vibridi/gomock"
+    },
+    {
+     "@type": "ListItem",
+     "position": 84,
+     "name": "gomocker",
+     "url": "https://github.com/zhongjie-cai/gomocker"
+    },
+    {
+     "@type": "ListItem",
+     "position": 85,
+     "name": "govcr",
+     "url": "https://github.com/seborama/govcr"
+    },
+    {
+     "@type": "ListItem",
+     "position": 86,
+     "name": "hoverfly",
+     "url": "https://github.com/SpectoLabs/hoverfly"
+    },
+    {
+     "@type": "ListItem",
+     "position": 87,
+     "name": "httpmock",
+     "url": "https://github.com/jarcoal/httpmock"
+    },
+    {
+     "@type": "ListItem",
+     "position": 88,
+     "name": "minimock",
+     "url": "https://github.com/gojuno/minimock"
+    },
+    {
+     "@type": "ListItem",
+     "position": 89,
+     "name": "mockery",
+     "url": "https://github.com/vektra/mockery"
+    },
+    {
+     "@type": "ListItem",
+     "position": 90,
+     "name": "mockfs",
+     "url": "https://github.com/balinomad/go-mockfs"
+    },
+    {
+     "@type": "ListItem",
+     "position": 91,
+     "name": "mockhttp",
+     "url": "https://github.com/tv42/mockhttp"
+    },
+    {
+     "@type": "ListItem",
+     "position": 92,
+     "name": "mooncake",
+     "url": "https://github.com/GuilhermeCaruso/mooncake"
+    },
+    {
+     "@type": "ListItem",
+     "position": 93,
+     "name": "moq",
+     "url": "https://github.com/matryer/moq"
+    },
+    {
+     "@type": "ListItem",
+     "position": 94,
+     "name": "moxie",
+     "url": "https://lesiw.io/moxie"
+    },
+    {
+     "@type": "ListItem",
+     "position": 95,
+     "name": "pgxmock",
+     "url": "https://github.com/pashagolub/pgxmock"
+    },
+    {
+     "@type": "ListItem",
+     "position": 96,
+     "name": "timex",
+     "url": "https://github.com/cabify/timex"
+    },
+    {
+     "@type": "ListItem",
+     "position": 97,
+     "name": "wsmock",
+     "url": "https://github.com/sing198/wsmock"
+    },
+    {
+     "@type": "ListItem",
+     "position": 98,
+     "name": "xgo",
+     "url": "https://github.com/xhd2015/xgo"
+    },
+    {
+     "@type": "ListItem",
+     "position": 99,
+     "name": "go-fuzz",
+     "url": "https://github.com/dvyukov/go-fuzz"
+    },
+    {
+     "@type": "ListItem",
+     "position": 100,
+     "name": "Tavor",
+     "url": "https://github.com/zimmski/tavor"
+    },
+    {
+     "@type": "ListItem",
+     "position": 101,
+     "name": "bonk",
+     "url": "https://github.com/joakimcarlsson/bonk"
+    },
+    {
+     "@type": "ListItem",
+     "position": 102,
+     "name": "cdp",
+     "url": "https://github.com/mafredri/cdp"
+    },
+    {
+     "@type": "ListItem",
+     "position": 103,
+     "name": "chromedp",
+     "url": "https://github.com/knq/chromedp"
+    },
+    {
+     "@type": "ListItem",
+     "position": 104,
+     "name": "playwright-go",
+     "url": "https://github.com/mxschmitt/playwright-go"
+    },
+    {
+     "@type": "ListItem",
+     "position": 105,
+     "name": "rod",
+     "url": "https://github.com/go-rod/rod"
+    },
+    {
+     "@type": "ListItem",
+     "position": 106,
+     "name": "selenosis",
+     "url": "https://github.com/alcounit/selenosis"
+    },
+    {
+     "@type": "ListItem",
+     "position": 107,
+     "name": "failpoint",
+     "url": "https://github.com/pingcap/failpoint"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<div class="aurora" aria-hidden="true"></div>
+<div class="noise" aria-hidden="true"></div>
+
+<header class="nav" id="nav"><div class="wrap nav-inner">
+<a class="logo" href="../index.html">
+<span class="logo-mark">G</span><span class="logo-text">Awesome Go&nbsp;<b>中文版</b></span>
+</a>
+<nav class="links">
+<a href="../index.html" class="active">分类</a>
+<a href="../search.html">搜索</a>
+<a href="https://github.com/Geek0ne/Awesome-Go-CN" target="_blank" rel="noopener">GitHub</a>
+</nav>
+<button class="theme" id="themeBtn" aria-label="切换深浅色主题"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+</div></header>
+
+<main class="wrap">
+<div class="crumb"><a href="../index.html">首页</a><span class="sep">/</span>
+<span>Awesome Go 中文版</span><span class="sep">/</span>
+<span class="cur">测试</span></div>
+<div class="page-head">
+<h1 class="title reveal"><span class="title-icon" style="--c:#86efac" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg></span>测试<span class="bar"></span></h1>
+<p class="subtitle reveal">测试分类收录 107 个条目，包括 apitest、arch-go、assay 等。内容来自 awesome-go 上游，已全部汉化并持续同步。</p>
+</div>
+<div class="toolbar">共 107 个条目 · 更新于 2026-11-29</div>
+<h3 class="sub reveal">测试框架</h3>
+<ul class="items">
+<li class="reveal" style="--i:0"><a class="name" href="https://apitest.dev" target="_blank" rel="noopener">apitest</a><p class="desc">简单可扩展的行为测试库，面向 REST 服务或 HTTP 处理器，支持模拟外部 http 调用与时序图渲染。</p></li>
+<li class="reveal" style="--i:1"><a class="name" href="https://github.com/arch-go/arch-go" target="_blank" rel="noopener">arch-go</a><p class="desc">面向 Go 项目的架构测试工具。</p></li>
+<li class="reveal" style="--i:2"><a class="name" href="https://github.com/tushariitr-19/assay" target="_blank" rel="noopener">assay</a><p class="desc">与框架无关的求值库，用于测试 Go 智能体与 MCP 服务器，具备确定性检查、CI 就绪的退出码，以及零代码的 YAML 测试。</p></li>
+<li class="reveal" style="--i:3"><a class="name" href="https://github.com/go-playground/assert" target="_blank" rel="noopener">assert</a><p class="desc">与 Go 原生 testing 搭配使用的基础断言库，并提供构建自定义断言的积木块。</p></li>
+<li class="reveal" style="--i:4"><a class="name" href="https://github.com/Nikita-Filonov/axiom" target="_blank" rel="noopener">axiom</a><p class="desc">可组合的 Go 测试框架，具备 fixtures、钩子、重试、元数据、插件与并行执行。</p></li>
+<li class="reveal" style="--i:5"><a class="name" href="https://github.com/h2non/baloo" target="_blank" rel="noopener">baloo</a><p class="desc">让表达力强、用途广泛的端到端 HTTP API 测试变得轻松。</p></li>
+<li class="reveal" style="--i:6"><a class="name" href="https://github.com/carlmjohnson/be" target="_blank" rel="noopener">be</a><p class="desc">极简的泛型测试断言库。</p></li>
+<li class="reveal" style="--i:7"><a class="name" href="https://github.com/fulldump/biff" target="_blank" rel="noopener">biff</a><p class="desc">分叉测试（mutation testing）框架，兼容 BDD。</p></li>
+<li class="reveal" style="--i:8"><a class="name" href="https://github.com/percolate/charlatan" target="_blank" rel="noopener">charlatan</a><p class="desc">为测试生成接口伪实现的工具。</p></li>
+<li class="reveal" style="--i:9"><a class="name" href="https://github.com/SimonBaeumer/commander" target="_blank" rel="noopener">commander</a><p class="desc">在 Windows、Linux 与 macOS 上测试 CLI 应用的工具。</p></li>
+<li class="reveal" style="--i:10"><a class="name" href="https://github.com/jbunds/coverage" target="_blank" rel="noopener">coverage</a><p class="desc">用于展示 Go 测试覆盖率的简易 Web UI，以及可复用的 <a href="https://github.com/marketplace/actions/go-test-coverage-html-report" target="_blank" rel="noopener">go-test-coverage-html-report</a> GitHub Action。</p></li>
+<li class="reveal" style="--i:11"><a class="name" href="https://github.com/bradleyjkemp/cupaloy" target="_blank" rel="noopener">cupaloy</a><p class="desc">为你的测试框架提供的简易快照测试插件。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/khaiql/dbcleaner" target="_blank" rel="noopener">dbcleaner</a><p class="desc">用于测试的干净数据库方案，灵感源自 Ruby 的 <code>database_cleaner</code>。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/abecodes/dft" target="_blank" rel="noopener">dft</a><p class="desc">轻量、零依赖的测试用 Docker 容器（用途不止于此）。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/viant/dsunit" target="_blank" rel="noopener">dsunit</a><p class="desc">面向 SQL、NoSQL 与结构化文件的数据存储测试。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/fergusstrange/embedded-postgres" target="_blank" rel="noopener">embedded-postgres</a><p class="desc">在 Linux、OSX 或 Windows 上把真实 Postgres 数据库作为另一个 Go 应用或测试的一部分本地运行。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/viant/endly" target="_blank" rel="noopener">endly</a><p class="desc">声明式端到端功能测试。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/PerimeterX/envite" target="_blank" rel="noopener">envite</a><p class="desc">开发与测试环境管理框架。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/rekby/fixenv" target="_blank" rel="noopener">fixenv</a><p class="desc">Fixture 管理引擎，灵感源自 pytest fixtures。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/suzuki-shunsuke/flute" target="_blank" rel="noopener">flute</a><p class="desc">HTTP 客户端测试框架。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/verdverm/frisby" target="_blank" rel="noopener">frisby</a><p class="desc">REST API 测试框架。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/hedhyw/gherkingen" target="_blank" rel="noopener">gherkingen</a><p class="desc">BDD 样板代码生成器与框架。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://onsi.github.io/ginkgo/" target="_blank" rel="noopener">ginkgo</a><p class="desc">Go 的 BDD 测试框架。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/orlangure/gnomock" target="_blank" rel="noopener">gnomock</a><p class="desc">在 Docker 中运行真实依赖（数据库、缓存，甚至 Kubernetes 或 AWS）的集成测试，无需 mock。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/msoap/go-carpet" target="_blank" rel="noopener">go-carpet</a><p class="desc">在终端中查看测试覆盖率的工具。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/google/go-cmp" target="_blank" rel="noopener">go-cmp</a><p class="desc">用于在测试中比较 Go 值的包。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/Eun/go-hit" target="_blank" rel="noopener">go-hit</a><p class="desc">Hit 是用 golang 编写的 http 集成测试框架。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/mccutchen/go-httpbin" target="_blank" rel="noopener">go-httpbin</a><p class="desc">HTTP 测试与调试工具，提供多种端点用于客户端测试。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/jonbaldie/go-mutesting" target="_blank" rel="noopener">go-mutesting</a><p class="desc">Go 的变异测试，具备 CI 质量门禁、覆盖率感知的 MSI、基线追踪与 git-diff 过滤。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/arikama/go-mysql-test-container" target="_blank" rel="noopener">go-mysql-test-container</a><p class="desc">Golang MySQL testcontainer，助你进行 MySQL 集成测试。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="http://github.com/gkampitakis/go-snaps" target="_blank" rel="noopener">go-snaps</a><p class="desc">Golang 中类 Jest 的快照测试。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/vladopajic/go-test-coverage" target="_blank" rel="noopener">go-test-coverage</a><p class="desc">报告低于设定阈值的文件覆盖率的工具。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/maxatome/go-testdeep" target="_blank" rel="noopener">go-testdeep</a><p class="desc">极其灵活的 golang 深度比较，扩展了 go testing 包。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/tkrop/go-testing" target="_blank" rel="noopener">go-testing</a><p class="desc">Go 测试扩展，支持简洁地搭建强隔离的单元、组件与集成测试，并提供进阶 mock 支持（扩展自 gomock 与 gock）。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/maargenton/go-testpredicate" target="_blank" rel="noopener">go-testpredicate</a><p class="desc">以测试断言式（predicate）风格的断言库，配备详尽的诊断输出。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/dnaeon/go-vcr" target="_blank" rel="noopener">go-vcr</a><p class="desc">录制并回放你的 HTTP 交互，实现快速、确定且准确的测试。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/franela/goblin" target="_blank" rel="noopener">goblin</a><p class="desc">类 Mocha 的 Go 测试框架。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/qiniu/goc" target="_blank" rel="noopener">goc</a><p class="desc">Goc 是面向 Go 编程语言的完备覆盖率测试系统。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://labix.org/gocheck" target="_blank" rel="noopener">gocheck</a><p class="desc">比 gotest 更高级的测试框架替代方案。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/smartystreets/goconvey/" target="_blank" rel="noopener">GoConvey</a><p class="desc">BDD 风格框架，带 Web 界面与实时重载。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/corbym/gocrest" target="_blank" rel="noopener">gocrest</a><p class="desc">为 Go 断言提供的可组合类 hamcrest 匹配器。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/cucumber/godog" target="_blank" rel="noopener">godog</a><p class="desc">Go 的 Cucumber BDD 框架。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/appleboy/gofight" target="_blank" rel="noopener">gofight</a><p class="desc">面向 Golang 路由框架的 API 处理器测试。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/corbym/gogiven" target="_blank" rel="noopener">gogiven</a><p class="desc">类 YATSPEC 的 Go BDD 测试框架。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/jfilipczyk/gomatch" target="_blank" rel="noopener">gomatch</a><p class="desc">为按模式校验 JSON 而创建的库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://onsi.github.io/gomega/" target="_blank" rel="noopener">gomega</a><p class="desc">类 RSpec 的匹配器/断言库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/stesla/gospecify" target="_blank" rel="noopener">gospecify</a><p class="desc">为测试你的 Go 代码提供 BDD 语法。用过 rspec 之类库的人都会觉得熟悉。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/pavlo/gosuite" target="_blank" rel="noopener">gosuite</a><p class="desc">借助 Go1.7 的 Subtests，为 <code>testing</code> 带来带 setup/teardown 设施的轻量测试套件。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/ysmood/got" target="_blank" rel="noopener">got</a><p class="desc">令人愉悦的 golang 测试框架。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/gotestyourself/gotest.tools" target="_blank" rel="noopener">gotest.tools</a><p class="desc">一组用于增强 go testing 包并支持常见模式的包。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/rdrdr/hamcrest" target="_blank" rel="noopener">Hamcrest</a><p class="desc">用于声明式 Matcher 对象的流畅框架，应用到输入值后产生自描述的结果。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/gustofarbi/httper" target="_blank" rel="noopener">httper</a><p class="desc">用于运行 JetBrains .http 文件的 CLI 运行器，支持脚本、断言、gRPC 与负载测试。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/gavv/httpexpect" target="_blank" rel="noopener">httpexpect</a><p class="desc">简洁、声明式、易用的端到端 HTTP 与 REST API 测试。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/matryer/is" target="_blank" rel="noopener">is</a><p class="desc">面向 Go 的专业轻量测试迷你框架。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/kinbiko/jsonassert" target="_blank" rel="noopener">jsonassert</a><p class="desc">用于校验你的 JSON 载荷是否被正确序列化的包。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/keploy/keploy" target="_blank" rel="noopener">keploy</a><p class="desc">自动从 API 调用生成测试用例与数据 mock。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/dedalqq/omg.testingtools" target="_blank" rel="noopener">omg.testingtools</a><p class="desc">用于在测试中修改私有字段值的简单库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/screwyprof/prettycov" target="_blank" rel="noopener">prettycov</a><p class="desc">将 Go 覆盖率剖析绘制为包树，每行显示总计。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/yookoala/restit" target="_blank" rel="noopener">restit</a><p class="desc">Go 微框架，帮助编写 RESTful API 集成测试。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/jgroeneveld/schema" target="_blank" rel="noopener">schema</a><p class="desc">快速易用的 JSON schema 表达式匹配，用于请求与响应。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/Kairum-Labs/should" target="_blank" rel="noopener">should</a><p class="desc">零依赖的测试库，提供详尽的结构体差异对比与人类可读的错误信息。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/elgohr/stop-and-go" target="_blank" rel="noopener">stop-and-go</a><p class="desc">并发测试辅助工具。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/adamluzsi/testcase" target="_blank" rel="noopener">testcase</a><p class="desc">行为驱动开发的惯用测试框架。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/madflojo/testcerts" target="_blank" rel="noopener">testcerts</a><p class="desc">在测试函数中动态生成自签名证书与证书颁发机构。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/testcontainers/testcontainers-go" target="_blank" rel="noopener">testcontainers-go</a><p class="desc">Go 包，让创建与清理基于容器的依赖变得简单，用于自动化集成/冒烟测试。干净易用的 API 让开发者能以编程方式定义测试中应运行的容器，并在测试结束时清理这些资源。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/go-testfixtures/testfixtures" target="_blank" rel="noopener">testfixtures</a><p class="desc">类 Rails 测试 fixtures 的辅助工具，用于测试数据库应用。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/stretchr/testify" target="_blank" rel="noopener">Testify</a><p class="desc">标准 go testing 包的 Sacred 扩展。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/ozontech/testo" target="_blank" rel="noopener">Testo</a><p class="desc">基于插件的测试框架，具备测试套件、并行测试、钩子与参数化。灵感源自 Pytest。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/zhulongcheng/testsql" target="_blank" rel="noopener">testsql</a><p class="desc">测试前从 SQL 文件生成测试数据，测试结束后清除。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/MarvinJWendt/testza" target="_blank" rel="noopener">testza</a><p class="desc">功能完备的测试框架，配有精美的彩色输出。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/mfridman/tparse" target="_blank" rel="noopener">tparse</a><p class="desc">用于汇总 go test 输出的命令行工具。对管道友好，兼容 go test 的各类 flag。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/jgroeneveld/trial" target="_blank" rel="noopener">trial</a><p class="desc">快速易用、可扩展的断言，几乎不引入样板代码。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/vcaesar/tt" target="_blank" rel="noopener">Tt</a><p class="desc">简单又色彩丰富的测试工具。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/posener/wstest" target="_blank" rel="noopener">wstest</a><p class="desc">用于单元测试 WebSocket http.Handler 的客户端。</p></li>
+</ul><h3 class="sub reveal">Mock</h3>
+<ul class="items">
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/sergiught/auth0-mock" target="_blank" rel="noopener">auth0-mock</a><p class="desc">用于测试与本地开发的 Auth0 mock 服务器，支持签名 JWT、OIDC 登录流程与 Management API。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/maxbrunsfeld/counterfeiter" target="_blank" rel="noopener">counterfeiter</a><p class="desc">生成自包含 mock 对象的工具。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/Goldziher/fabricator" target="_blank" rel="noopener">fabricator</a><p class="desc">面向 Go 的类型安全工厂，受 factory_boy 与 interface-forge 启发，用于生成 mock 与假数据。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://gitlab.com/so_literate/genmock" target="_blank" rel="noopener">genmock</a><p class="desc">Go mock 系统，附带用于构建接口方法调用的代码生成器。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/elgohr/go-localstack" target="_blank" rel="noopener">go-localstack</a><p class="desc">在 AWS 测试中使用 localstack 的工具。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/DATA-DOG/go-sqlmock" target="_blank" rel="noopener">go-sqlmock</a><p class="desc">用于测试数据库交互的 mock SQL 驱动。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/DATA-DOG/go-txdb" target="_blank" rel="noopener">go-txdb</a><p class="desc">基于单事务的数据库驱动，主要用于测试。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/uber-go/mock" target="_blank" rel="noopener">gomock</a><p class="desc">Go 编程语言的 mock 框架。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/vibridi/gomock" target="_blank" rel="noopener">gomock</a><p class="desc">用于生成类型化、框架无关的接口 mock 的命令行工具，支持泛型。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/zhongjie-cai/gomocker" target="_blank" rel="noopener">gomocker</a><p class="desc">面向 Golang 函数与方法的实时 mock 库，用于单元测试，语法流畅，无需代码生成。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/seborama/govcr" target="_blank" rel="noopener">govcr</a><p class="desc">Golang 的 HTTP mock：录制并回放 HTTP 交互以便离线测试。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/SpectoLabs/hoverfly" target="_blank" rel="noopener">hoverfly</a><p class="desc">用于录制与模拟 REST/SOAP API 的 HTTP(S) 代理，具备可扩展中间件与易用 CLI。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/jarcoal/httpmock" target="_blank" rel="noopener">httpmock</a><p class="desc">轻松 mock 来自外部资源的 HTTP 响应。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/gojuno/minimock" target="_blank" rel="noopener">minimock</a><p class="desc">Go 接口的 mock 生成器。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/vektra/mockery" target="_blank" rel="noopener">mockery</a><p class="desc">用于生成 Go 接口的工具。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/balinomad/go-mockfs" target="_blank" rel="noopener">mockfs</a><p class="desc">面向 Go 测试的 mock 文件系统，支持错误注入与延迟模拟，构建于 <code>testing/fstest.MapFS</code> 之上。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/tv42/mockhttp" target="_blank" rel="noopener">mockhttp</a><p class="desc">面向 Go http.ResponseWriter 的 mock 对象。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/GuilhermeCaruso/mooncake" target="_blank" rel="noopener">mooncake</a><p class="desc">一种为多种用途生成 mock 的简便方式。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/matryer/moq" target="_blank" rel="noopener">moq</a><p class="desc">从任意接口生成结构体的工具。该结构体可在测试代码中充当接口的 mock。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://lesiw.io/moxie" target="_blank" rel="noopener">moxie</a><p class="desc">为嵌入结构体生成 mock 方法。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/pashagolub/pgxmock" target="_blank" rel="noopener">pgxmock</a><p class="desc">实现 <a href="https://github.com/jackc/pgx/" target="_blank" rel="noopener">pgx - PostgreSQL 驱动与工具包</a>的 mock 库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/cabify/timex" target="_blank" rel="noopener">timex</a><p class="desc">对原生 <code>time</code> 包更友好的测试替身。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/sing198/wsmock" target="_blank" rel="noopener">wsmock</a><p class="desc">表达力强、零样板的 WebSocket mock 服务器，支持故障注入与断言。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/xhd2015/xgo" target="_blank" rel="noopener">xgo</a><p class="desc">通用多用途的函数 mock 库。</p></li>
+</ul><h3 class="sub reveal">模糊测试与增量调试/缩减/收缩</h3>
+<ul class="items">
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/dvyukov/go-fuzz" target="_blank" rel="noopener">go-fuzz</a><p class="desc">随机化测试系统。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/zimmski/tavor" target="_blank" rel="noopener">Tavor</a><p class="desc">泛型模糊测试与增量调试框架。</p></li>
+</ul><h3 class="sub reveal">Selenium 与浏览器控制工具</h3>
+<ul class="items">
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/joakimcarlsson/bonk" target="_blank" rel="noopener">bonk</a><p class="desc">快速、以隐蔽性为先的浏览器自动化库，通过 WebSocket 上的 Chrome DevTools Protocol 工作，无外部依赖。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/mafredri/cdp" target="_blank" rel="noopener">cdp</a><p class="desc">Chrome 调试协议的类型安全绑定，可与浏览器或实现该协议的其他调试目标配合使用。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/knq/chromedp" target="_blank" rel="noopener">chromedp</a><p class="desc">驱动/测试 Chrome、Safari、Edge、Android WebView 以及其他支持 Chrome 调试协议的浏览器。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/mxschmitt/playwright-go" target="_blank" rel="noopener">playwright-go</a><p class="desc">浏览器自动化库，用单一 API 控制 Chromium、Firefox 与 WebKit。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/go-rod/rod" target="_blank" rel="noopener">rod</a><p class="desc">DevTools 驱动，让 web 自动化与抓取变得轻松。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/alcounit/selenosis" target="_blank" rel="noopener">selenosis</a><p class="desc">无状态的 Kubernetes 原生 hub，通过自定义资源把 Selenium、Playwright 与 MCP 会话路由到按需启动的浏览器 Pod。</p></li>
+</ul><h3 class="sub reveal">故障注入</h3>
+<ul class="items">
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/pingcap/failpoint" target="_blank" rel="noopener">failpoint</a><p class="desc"><a href="https://www.freebsd.org/cgi/man.cgi?query=fail" target="_blank" rel="noopener">failpoints</a> 的 Golang 实现。</p></li>
+</ul>
+<div class="pager"><a href="template-engines.html"><small>← 上一分类</small>模板引擎</a><a class="next" href="text-processing.html"><small>下一分类 →</small>文本处理</a></div>
+</main>
+
+<footer><div class="wrap foot-inner">
+<span>© 2026 Awesome Go 中文版</span>
+<a href="https://github.com/Geek0ne/Awesome-Go-CN" target="_blank" rel="noopener">仓库</a>
+<a href="https://github.com/avelino/awesome-go" target="_blank" rel="noopener">上游 awesome-go</a>
+<a href="https://github.com/Geek0ne/Awesome-Go-CN/blob/main/LICENSE" target="_blank" rel="noopener">MIT 许可</a>
+<span class="sp"></span>
+<span>内容译自 avelino/awesome-go，版权归原作者所有</span>
+</div></footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+ stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+</button>
+
+<script>
+(function(){
+  var nav=document.getElementById('nav');
+  var toTop=document.getElementById('toTop');
+  var onScroll=function(){
+    nav.classList.toggle('scrolled',window.scrollY>8);
+    toTop.classList.toggle('show',window.scrollY>700);
+  };
+  onScroll();addEventListener('scroll',onScroll,{passive:true});
+  toTop.addEventListener('click',function(){scrollTo({top:0,behavior:'smooth'});});
+
+  var btn=document.getElementById('themeBtn');
+  btn.addEventListener('click',function(){
+    var cur=document.documentElement.dataset.theme==='light'?'dark':'light';
+    document.documentElement.dataset.theme=cur;
+    try{localStorage.setItem('agc-theme',cur);}catch(e){}
+  });
+
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+  },{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+
+  /* 数字滚动：HTML 里已有真实值，JS 可用时才归零重播 */
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var nio=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(!e.isIntersecting)return;
+      var el=e.target,target=parseInt(el.dataset.count,10)||0,t0=null;
+      var step=function(ts){
+        if(!t0)t0=ts;
+        var p=Math.min((ts-t0)/1100,1),k=1-Math.pow(1-p,3);
+        el.textContent=Math.round(target*k).toLocaleString('en-US');
+        if(p<1)requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);nio.unobserve(el);
+    });
+  },{threshold:.6});
+  var nums=document.querySelectorAll('[data-count]');
+  if(reduce){nums.forEach(function(n){n.textContent=parseInt(n.dataset.count,10).toLocaleString('en-US');});}
+  else{nums.forEach(function(n){n.textContent='0';nio.observe(n);});}
+
+  /* 卡片鼠标跟随光晕 */
+  document.addEventListener('mousemove',function(e){
+    var card=e.target.closest('.card');
+    if(!card)return;
+    var r=card.getBoundingClientRect();
+    card.style.setProperty('--mx',(e.clientX-r.left)+'px');
+    card.style.setProperty('--my',(e.clientY-r.top)+'px');
+  },{passive:true});
+})();
+</script>
+</body>
+</html>

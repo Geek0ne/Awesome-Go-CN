@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>服务器应用 - 40 个 Go 库与工具 | Awesome Go 中文版</title>
+<meta name="description" content="服务器应用分类收录 40 个条目，包括 algernon、Caddy、Casdoor 等。内容来自 awesome-go 上游，已全部汉化并持续同步。">
+<meta name="keywords" content="服务器应用,Go,服务器应用库,Golang,中文,awesome-go">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="Geek0ne">
+<meta name="theme-color" content="#04090c">
+<link rel="canonical" href="https://geek0ne.github.io/Awesome-Go-CN/c/server-applications.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Awesome Go 中文版">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="服务器应用 - 40 个 Go 库与工具 | Awesome Go 中文版">
+<meta property="og:description" content="服务器应用分类收录 40 个条目，包括 algernon、Caddy、Casdoor 等。内容来自 awesome-go 上游，已全部汉化并持续同步。">
+<meta property="og:url" content="https://geek0ne.github.io/Awesome-Go-CN/c/server-applications.html">
+<meta property="og:image" content="https://opengraph.githubassets.com/1/Geek0ne/Awesome-Go-CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="服务器应用 - 40 个 Go 库与工具 | Awesome Go 中文版">
+<meta name="twitter:description" content="服务器应用分类收录 40 个条目，包括 algernon、Caddy、Casdoor 等。内容来自 awesome-go 上游，已全部汉化并持续同步。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2300d2f2'/%3E%3Ctext x='32' y='45' font-size='36' font-family='monospace' font-weight='bold' text-anchor='middle' fill='%23041a20'%3EG%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="../assets/style.css" as="style">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+(function(){var d=document.documentElement;d.classList.remove('no-js');
+try{d.dataset.theme=localStorage.getItem('agc-theme')||'dark';}catch(e){}})();
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "CollectionPage",
+   "name": "服务器应用 - Awesome Go 中文版",
+   "description": "服务器应用分类收录 40 个条目，包括 algernon、Caddy、Casdoor 等。内容来自 awesome-go 上游，已全部汉化并持续同步。",
+   "url": "https://geek0ne.github.io/Awesome-Go-CN/c/server-applications.html",
+   "inLanguage": "zh-CN",
+   "isPartOf": {
+    "@type": "WebSite",
+    "name": "Awesome Go 中文版",
+    "url": "https://geek0ne.github.io/Awesome-Go-CN"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "首页",
+     "item": "https://geek0ne.github.io/Awesome-Go-CN/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Awesome Go 中文版"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "服务器应用",
+     "item": "https://geek0ne.github.io/Awesome-Go-CN/c/server-applications.html"
+    }
+   ]
+  },
+  {
+   "@type": "ItemList",
+   "name": "服务器应用 项目列表",
+   "numberOfItems": 40,
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "algernon",
+     "url": "https://github.com/xyproto/algernon"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Caddy",
+     "url": "https://github.com/caddyserver/caddy"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Casdoor",
+     "url": "https://github.com/casdoor/casdoor"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "consul",
+     "url": "https://www.consul.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "cortex-tenant",
+     "url": "https://github.com/blind-oracle/cortex-tenant"
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "name": "devd",
+     "url": "https://github.com/cortesi/devd"
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "name": "discovery",
+     "url": "https://github.com/Bilibili/discovery"
+    },
+    {
+     "@type": "ListItem",
+     "position": 8,
+     "name": "dudeldu",
+     "url": "https://github.com/krotik/dudeldu"
+    },
+    {
+     "@type": "ListItem",
+     "position": 9,
+     "name": "Easegress",
+     "url": "https://github.com/megaease/easegress"
+    },
+    {
+     "@type": "ListItem",
+     "position": 10,
+     "name": "Engity's Bifröst",
+     "url": "https://bifroest.engity.org/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 11,
+     "name": "etcd",
+     "url": "https://github.com/etcd-io/etcd"
+    },
+    {
+     "@type": "ListItem",
+     "position": 12,
+     "name": "Euterpe",
+     "url": "https://github.com/ironsmile/euterpe"
+    },
+    {
+     "@type": "ListItem",
+     "position": 13,
+     "name": "Fider",
+     "url": "https://github.com/getfider/fider"
+    },
+    {
+     "@type": "ListItem",
+     "position": 14,
+     "name": "Flagr",
+     "url": "https://github.com/checkr/flagr"
+    },
+    {
+     "@type": "ListItem",
+     "position": 15,
+     "name": "flipt",
+     "url": "https://github.com/markphelps/flipt"
+    },
+    {
+     "@type": "ListItem",
+     "position": 16,
+     "name": "flue",
+     "url": "https://github.com/karnstack/flue"
+    },
+    {
+     "@type": "ListItem",
+     "position": 17,
+     "name": "go-feature-flag",
+     "url": "https://github.com/thomaspoignant/go-feature-flag"
+    },
+    {
+     "@type": "ListItem",
+     "position": 18,
+     "name": "go-proxy-cache",
+     "url": "https://github.com/fabiocicerchia/go-proxy-cache"
+    },
+    {
+     "@type": "ListItem",
+     "position": 19,
+     "name": "gondola",
+     "url": "https://github.com/bmf-san/gondola"
+    },
+    {
+     "@type": "ListItem",
+     "position": 20,
+     "name": "goshs",
+     "url": "https://github.com/patrickhener/goshs"
+    },
+    {
+     "@type": "ListItem",
+     "position": 21,
+     "name": "Hugo Admin",
+     "url": "https://github.com/sun-praise/hugo-admin"
+    },
+    {
+     "@type": "ListItem",
+     "position": 22,
+     "name": "Kono",
+     "url": "https://github.com/starwalkn/kono"
+    },
+    {
+     "@type": "ListItem",
+     "position": 23,
+     "name": "lets-proxy2",
+     "url": "https://github.com/rekby/lets-proxy2"
+    },
+    {
+     "@type": "ListItem",
+     "position": 24,
+     "name": "minio",
+     "url": "https://github.com/pgsty/minio"
+    },
+    {
+     "@type": "ListItem",
+     "position": 25,
+     "name": "Moxy",
+     "url": "https://github.com/sinhashubham95/moxy"
+    },
+    {
+     "@type": "ListItem",
+     "position": 26,
+     "name": "nginx-prometheus",
+     "url": "https://github.com/blind-oracle/nginx-prometheus"
+    },
+    {
+     "@type": "ListItem",
+     "position": 27,
+     "name": "nsq",
+     "url": "https://nsq.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 28,
+     "name": "OpenRun",
+     "url": "https://github.com/openrundev/openrun"
+    },
+    {
+     "@type": "ListItem",
+     "position": 29,
+     "name": "pocketbase",
+     "url": "https://github.com/pocketbase/pocketbase"
+    },
+    {
+     "@type": "ListItem",
+     "position": 30,
+     "name": "protoxy",
+     "url": "https://github.com/camgraff/protoxy"
+    },
+    {
+     "@type": "ListItem",
+     "position": 31,
+     "name": "psql-streamer",
+     "url": "https://github.com/blind-oracle/psql-streamer"
+    },
+    {
+     "@type": "ListItem",
+     "position": 32,
+     "name": "relay",
+     "url": "https://github.com/valtors/relay"
+    },
+    {
+     "@type": "ListItem",
+     "position": 33,
+     "name": "riemann-relay",
+     "url": "https://github.com/blind-oracle/riemann-relay"
+    },
+    {
+     "@type": "ListItem",
+     "position": 34,
+     "name": "RoadRunner",
+     "url": "https://github.com/spiral/roadrunner"
+    },
+    {
+     "@type": "ListItem",
+     "position": 35,
+     "name": "SFTPGo",
+     "url": "https://github.com/drakkan/sftpgo"
+    },
+    {
+     "@type": "ListItem",
+     "position": 36,
+     "name": "simpleconf",
+     "url": "https://github.com/shaunlee/simpleconf"
+    },
+    {
+     "@type": "ListItem",
+     "position": 37,
+     "name": "Trickster",
+     "url": "https://github.com/tricksterproxy/trickster"
+    },
+    {
+     "@type": "ListItem",
+     "position": 38,
+     "name": "wd-41",
+     "url": "https://github.com/baalimago/wd-41"
+    },
+    {
+     "@type": "ListItem",
+     "position": 39,
+     "name": "whois",
+     "url": "https://github.com/KincaidYang/whois"
+    },
+    {
+     "@type": "ListItem",
+     "position": 40,
+     "name": "Wish",
+     "url": "https://github.com/charmbracelet/wish"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<div class="aurora" aria-hidden="true"></div>
+<div class="noise" aria-hidden="true"></div>
+
+<header class="nav" id="nav"><div class="wrap nav-inner">
+<a class="logo" href="../index.html">
+<span class="logo-mark">G</span><span class="logo-text">Awesome Go&nbsp;<b>中文版</b></span>
+</a>
+<nav class="links">
+<a href="../index.html" class="active">分类</a>
+<a href="../search.html">搜索</a>
+<a href="https://github.com/Geek0ne/Awesome-Go-CN" target="_blank" rel="noopener">GitHub</a>
+</nav>
+<button class="theme" id="themeBtn" aria-label="切换深浅色主题"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+</div></header>
+
+<main class="wrap">
+<div class="crumb"><a href="../index.html">首页</a><span class="sep">/</span>
+<span>Awesome Go 中文版</span><span class="sep">/</span>
+<span class="cur">服务器应用</span></div>
+<div class="page-head">
+<h1 class="title reveal"><span class="title-icon" style="--c:#22d3ee" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg></span>服务器应用<span class="bar"></span></h1>
+<p class="subtitle reveal">服务器应用分类收录 40 个条目，包括 algernon、Caddy、Casdoor 等。内容来自 awesome-go 上游，已全部汉化并持续同步。</p>
+</div>
+<div class="toolbar">共 40 个条目 · 更新于 2026-11-29</div>
+<ul class="items">
+<li class="reveal" style="--i:0"><a class="name" href="https://github.com/xyproto/algernon" target="_blank" rel="noopener">algernon</a><p class="desc">HTTP/2 Web 服务器，内置对 Lua、Markdown、GCSS 与 Amber 的支持。</p></li>
+<li class="reveal" style="--i:1"><a class="name" href="https://github.com/caddyserver/caddy" target="_blank" rel="noopener">Caddy</a><p class="desc">Caddy 是另一款易于配置与使用的 HTTP/2 Web 服务器。</p></li>
+<li class="reveal" style="--i:2"><a class="name" href="https://github.com/casdoor/casdoor" target="_blank" rel="noopener">Casdoor</a><p class="desc">身份与访问管理（IAM）及单点登录（SSO）服务器，带 Web 界面，支持 OAuth 2.0、OIDC、SAML、CAS 与 LDAP。</p></li>
+<li class="reveal" style="--i:3"><a class="name" href="https://www.consul.io/" target="_blank" rel="noopener">consul</a><p class="desc">Consul 是用于服务发现、监控与配置的工具。</p></li>
+<li class="reveal" style="--i:4"><a class="name" href="https://github.com/blind-oracle/cortex-tenant" target="_blank" rel="noopener">cortex-tenant</a><p class="desc">Prometheus remote write 代理，依据指标标签添加 Cortex 租户 ID 头。</p></li>
+<li class="reveal" style="--i:5"><a class="name" href="https://github.com/cortesi/devd" target="_blank" rel="noopener">devd</a><p class="desc">面向开发者的本地 web 服务器。</p></li>
+<li class="reveal" style="--i:6"><a class="name" href="https://github.com/Bilibili/discovery" target="_blank" rel="noopener">discovery</a><p class="desc">用于弹性中间层负载均衡与故障转移的注册中心。</p></li>
+<li class="reveal" style="--i:7"><a class="name" href="https://github.com/krotik/dudeldu" target="_blank" rel="noopener">dudeldu</a><p class="desc">简易 SHOUTcast 服务器。</p></li>
+<li class="reveal" style="--i:8"><a class="name" href="https://github.com/megaease/easegress" target="_blank" rel="noopener">Easegress</a><p class="desc">云原生的高可用/高性能流量编排系统，具备可观测性与可扩展性。</p></li>
+<li class="reveal" style="--i:9"><a class="name" href="https://bifroest.engity.org/" target="_blank" rel="noopener">Engity's Bifröst</a><p class="desc">高度可定制的 SSH 服务器，支持多种方式授权用户如何执行其会话（本地或容器中）。</p></li>
+<li class="reveal" style="--i:10"><a class="name" href="https://github.com/etcd-io/etcd" target="_blank" rel="noopener">etcd</a><p class="desc">面向共享配置与服务发现的高可用键值存储。</p></li>
+<li class="reveal" style="--i:11"><a class="name" href="https://github.com/ironsmile/euterpe" target="_blank" rel="noopener">Euterpe</a><p class="desc">自托管音乐流媒体服务器，内置 Web 界面与 REST API。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/getfider/fider" target="_blank" rel="noopener">Fider</a><p class="desc">Fider 是一个开源平台，用于收集与整理客户反馈。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/checkr/flagr" target="_blank" rel="noopener">Flagr</a><p class="desc">Flagr 是开源的功能开关与 A/B 测试服务。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/markphelps/flipt" target="_blank" rel="noopener">flipt</a><p class="desc">用 Go 与 Vue.js 编写的自包含功能开关方案。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/karnstack/flue" target="_blank" rel="noopener">flue</a><p class="desc">自托管守护进程，把终端会话投送到浏览器标签页。标签页关闭后会话仍在运行。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/thomaspoignant/go-feature-flag" target="_blank" rel="noopener">go-feature-flag</a><p class="desc">简单、完整、轻量的自托管功能开关方案，100% 开源。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/fabiocicerchia/go-proxy-cache" target="_blank" rel="noopener">go-proxy-cache</a><p class="desc">用 Go 编写的带缓存的简易反向代理，使用 Redis。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/bmf-san/gondola" target="_blank" rel="noopener">gondola</a><p class="desc">基于 YAML 的 Golang 反向代理。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/patrickhener/goshs" target="_blank" rel="noopener">goshs</a><p class="desc">SimpleHTTPServer 的替代品，支持文件上传/下载、WebDAV、SFTP、SMB、TLS、认证与分享链接。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/sun-praise/hugo-admin" target="_blank" rel="noopener">Hugo Admin</a><p class="desc">Hugo 静态站点的自托管 Web 管理界面，包含 Markdown 编辑器、开发服务器控制、全文检索、主题管理与基于 gRPC 的插件。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/starwalkn/kono" target="_blank" rel="noopener">Kono</a><p class="desc">Go 的轻量可扩展 API 网关 —— 并行扇出、灵活聚合、零配置魔法。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/rekby/lets-proxy2" target="_blank" rel="noopener">lets-proxy2</a><p class="desc">用于处理 https 的反向代理，可从 Let's Encrypt 即时签发证书。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/pgsty/minio" target="_blank" rel="noopener">minio</a><p class="desc">minio（对象存储服务）的社区维护分支。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/sinhashubham95/moxy" target="_blank" rel="noopener">Moxy</a><p class="desc">Moxy 是一个简易的 mock 与代理应用服务器，你可以创建 mock 端点，在端点没有 mock 时自动转为代理转发。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/blind-oracle/nginx-prometheus" target="_blank" rel="noopener">nginx-prometheus</a><p class="desc">Nginx 日志解析器与 Prometheus 导出器。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://nsq.io/" target="_blank" rel="noopener">nsq</a><p class="desc">实时分布式消息平台。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/openrundev/openrun" target="_blank" rel="noopener">OpenRun</a><p class="desc">Google Cloud Run 与 AWS App Runner 的开源替代方案。轻松在团队内部署内部工具。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/pocketbase/pocketbase" target="_blank" rel="noopener">pocketbase</a><p class="desc">PocketBase 是一个单文件的实时后端，内嵌数据库（SQLite）并带实时订阅、内置认证管理等能力。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/camgraff/protoxy" target="_blank" rel="noopener">protoxy</a><p class="desc">把 JSON 请求体转换为 Protocol Buffers 的代理服务器。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/blind-oracle/psql-streamer" target="_blank" rel="noopener">psql-streamer</a><p class="desc">把数据库事件从 PostgreSQL 流式传输到 Kafka。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/valtors/relay" target="_blank" rel="noopener">relay</a><p class="desc">为 AI 智能体提供 40+ 工具的 MCP 服务器。涵盖文件操作、网页搜索、截图、多智能体协作。单一 Go 二进制。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/blind-oracle/riemann-relay" target="_blank" rel="noopener">riemann-relay</a><p class="desc">用于负载均衡 Riemann 事件并/或将其转换为 Carbon 的中继。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/spiral/roadrunner" target="_blank" rel="noopener">RoadRunner</a><p class="desc">高性能 PHP 应用服务器、负载均衡器与进程管理器。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/drakkan/sftpgo" target="_blank" rel="noopener">SFTPGo</a><p class="desc">功能完备、高度可配置的 SFTP 服务器，可选支持 FTP/S 与 WebDAV。既可提供本地文件系统，也可对接 S3 与 Google Cloud Storage 等云存储后端。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/shaunlee/simpleconf" target="_blank" rel="noopener">simpleconf</a><p class="desc">配置服务器，保存一份 JSON 文档，通过 HTTP 与 TCP 按键路径读写，可选 Raft 集群。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/tricksterproxy/trickster" target="_blank" rel="noopener">Trickster</a><p class="desc">HTTP 反向代理缓存与时序加速器。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/baalimago/wd-41" target="_blank" rel="noopener">wd-41</a><p class="desc">Web 开发服务器，文件变更时自动热重载。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/KincaidYang/whois" target="_blank" rel="noopener">whois</a><p class="desc">自托管的 WHOIS/RDAP 查询服务与 MCP 服务器，覆盖域名、IPv4/IPv6 地址、CIDR 与 ASN。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/charmbracelet/wish" target="_blank" rel="noopener">Wish</a><p class="desc">像那样简单地制作 SSH 应用！</p></li>
+</ul>
+<div class="pager"><a href="serialization.html"><small>← 上一分类</small>序列化</a><a class="next" href="stream-processing.html"><small>下一分类 →</small>流处理</a></div>
+</main>
+
+<footer><div class="wrap foot-inner">
+<span>© 2026 Awesome Go 中文版</span>
+<a href="https://github.com/Geek0ne/Awesome-Go-CN" target="_blank" rel="noopener">仓库</a>
+<a href="https://github.com/avelino/awesome-go" target="_blank" rel="noopener">上游 awesome-go</a>
+<a href="https://github.com/Geek0ne/Awesome-Go-CN/blob/main/LICENSE" target="_blank" rel="noopener">MIT 许可</a>
+<span class="sp"></span>
+<span>内容译自 avelino/awesome-go，版权归原作者所有</span>
+</div></footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+ stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+</button>
+
+<script>
+(function(){
+  var nav=document.getElementById('nav');
+  var toTop=document.getElementById('toTop');
+  var onScroll=function(){
+    nav.classList.toggle('scrolled',window.scrollY>8);
+    toTop.classList.toggle('show',window.scrollY>700);
+  };
+  onScroll();addEventListener('scroll',onScroll,{passive:true});
+  toTop.addEventListener('click',function(){scrollTo({top:0,behavior:'smooth'});});
+
+  var btn=document.getElementById('themeBtn');
+  btn.addEventListener('click',function(){
+    var cur=document.documentElement.dataset.theme==='light'?'dark':'light';
+    document.documentElement.dataset.theme=cur;
+    try{localStorage.setItem('agc-theme',cur);}catch(e){}
+  });
+
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+  },{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+
+  /* 数字滚动：HTML 里已有真实值，JS 可用时才归零重播 */
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var nio=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(!e.isIntersecting)return;
+      var el=e.target,target=parseInt(el.dataset.count,10)||0,t0=null;
+      var step=function(ts){
+        if(!t0)t0=ts;
+        var p=Math.min((ts-t0)/1100,1),k=1-Math.pow(1-p,3);
+        el.textContent=Math.round(target*k).toLocaleString('en-US');
+        if(p<1)requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);nio.unobserve(el);
+    });
+  },{threshold:.6});
+  var nums=document.querySelectorAll('[data-count]');
+  if(reduce){nums.forEach(function(n){n.textContent=parseInt(n.dataset.count,10).toLocaleString('en-US');});}
+  else{nums.forEach(function(n){n.textContent='0';nio.observe(n);});}
+
+  /* 卡片鼠标跟随光晕 */
+  document.addEventListener('mousemove',function(e){
+    var card=e.target.closest('.card');
+    if(!card)return;
+    var r=card.getBoundingClientRect();
+    card.style.setProperty('--mx',(e.clientX-r.left)+'px');
+    card.style.setProperty('--my',(e.clientY-r.top)+'px');
+  },{passive:true});
+})();
+</script>
+</body>
+</html>

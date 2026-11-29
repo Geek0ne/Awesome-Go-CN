@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>分布式系统 - 70 个 Go 库与工具 | Awesome Go 中文版</title>
+<meta name="description" content="分布式系统分类收录 70 个条目，包括 arpc、bedrock、capillaries 等。内容来自 awesome-go 上游，已全部汉化并持续同步。">
+<meta name="keywords" content="分布式系统,Go,分布式系统库,Golang,中文,awesome-go">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="Geek0ne">
+<meta name="theme-color" content="#04090c">
+<link rel="canonical" href="https://geek0ne.github.io/Awesome-Go-CN/c/distributed-systems.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Awesome Go 中文版">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="分布式系统 - 70 个 Go 库与工具 | Awesome Go 中文版">
+<meta property="og:description" content="分布式系统分类收录 70 个条目，包括 arpc、bedrock、capillaries 等。内容来自 awesome-go 上游，已全部汉化并持续同步。">
+<meta property="og:url" content="https://geek0ne.github.io/Awesome-Go-CN/c/distributed-systems.html">
+<meta property="og:image" content="https://opengraph.githubassets.com/1/Geek0ne/Awesome-Go-CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="分布式系统 - 70 个 Go 库与工具 | Awesome Go 中文版">
+<meta name="twitter:description" content="分布式系统分类收录 70 个条目，包括 arpc、bedrock、capillaries 等。内容来自 awesome-go 上游，已全部汉化并持续同步。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2300d2f2'/%3E%3Ctext x='32' y='45' font-size='36' font-family='monospace' font-weight='bold' text-anchor='middle' fill='%23041a20'%3EG%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="../assets/style.css" as="style">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+(function(){var d=document.documentElement;d.classList.remove('no-js');
+try{d.dataset.theme=localStorage.getItem('agc-theme')||'dark';}catch(e){}})();
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "CollectionPage",
+   "name": "分布式系统 - Awesome Go 中文版",
+   "description": "分布式系统分类收录 70 个条目，包括 arpc、bedrock、capillaries 等。内容来自 awesome-go 上游，已全部汉化并持续同步。",
+   "url": "https://geek0ne.github.io/Awesome-Go-CN/c/distributed-systems.html",
+   "inLanguage": "zh-CN",
+   "isPartOf": {
+    "@type": "WebSite",
+    "name": "Awesome Go 中文版",
+    "url": "https://geek0ne.github.io/Awesome-Go-CN"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "首页",
+     "item": "https://geek0ne.github.io/Awesome-Go-CN/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Awesome Go 中文版"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "分布式系统",
+     "item": "https://geek0ne.github.io/Awesome-Go-CN/c/distributed-systems.html"
+    }
+   ]
+  },
+  {
+   "@type": "ItemList",
+   "name": "分布式系统 项目列表",
+   "numberOfItems": 70,
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "arpc",
+     "url": "https://github.com/lesismal/arpc"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "bedrock",
+     "url": "https://github.com/z5labs/bedrock"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "capillaries",
+     "url": "https://github.com/capillariesio/capillaries"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "circuit",
+     "url": "https://github.com/schigh/circuit"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "cmd-stream-go",
+     "url": "https://github.com/cmd-stream/cmd-stream-go"
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "name": "committer",
+     "url": "https://github.com/vadiminshakov/committer"
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "name": "consistent",
+     "url": "https://github.com/buraksezer/consistent"
+    },
+    {
+     "@type": "ListItem",
+     "position": 8,
+     "name": "consistenthash",
+     "url": "https://github.com/mbrostami/consistenthash"
+    },
+    {
+     "@type": "ListItem",
+     "position": 9,
+     "name": "dht",
+     "url": "https://github.com/anacrolix/dht"
+    },
+    {
+     "@type": "ListItem",
+     "position": 10,
+     "name": "digota",
+     "url": "https://github.com/digota/digota"
+    },
+    {
+     "@type": "ListItem",
+     "position": 11,
+     "name": "dot",
+     "url": "https://github.com/dotchain/dot/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 12,
+     "name": "doublejump",
+     "url": "https://github.com/edwingeng/doublejump"
+    },
+    {
+     "@type": "ListItem",
+     "position": 13,
+     "name": "dragonboat",
+     "url": "https://github.com/lni/dragonboat"
+    },
+    {
+     "@type": "ListItem",
+     "position": 14,
+     "name": "Dragonfly",
+     "url": "https://github.com/dragonflyoss/Dragonfly2"
+    },
+    {
+     "@type": "ListItem",
+     "position": 15,
+     "name": "drmaa",
+     "url": "https://github.com/dgruber/drmaa"
+    },
+    {
+     "@type": "ListItem",
+     "position": 16,
+     "name": "dynamolock",
+     "url": "https://cirello.io/dynamolock"
+    },
+    {
+     "@type": "ListItem",
+     "position": 17,
+     "name": "dynatomic",
+     "url": "https://github.com/tylfin/dynatomic"
+    },
+    {
+     "@type": "ListItem",
+     "position": 18,
+     "name": "emitter-io",
+     "url": "https://github.com/emitter-io/emitter"
+    },
+    {
+     "@type": "ListItem",
+     "position": 19,
+     "name": "evans",
+     "url": "https://github.com/ktr0731/evans"
+    },
+    {
+     "@type": "ListItem",
+     "position": 20,
+     "name": "failured",
+     "url": "https://github.com/andy2046/failured"
+    },
+    {
+     "@type": "ListItem",
+     "position": 21,
+     "name": "flowgraph",
+     "url": "https://github.com/vectaport/flowgraph"
+    },
+    {
+     "@type": "ListItem",
+     "position": 22,
+     "name": "ghoti",
+     "url": "https://github.com/dankomiocevic/ghoti"
+    },
+    {
+     "@type": "ListItem",
+     "position": 23,
+     "name": "gleam",
+     "url": "https://github.com/chrislusf/gleam"
+    },
+    {
+     "@type": "ListItem",
+     "position": 24,
+     "name": "glow",
+     "url": "https://github.com/chrislusf/glow"
+    },
+    {
+     "@type": "ListItem",
+     "position": 25,
+     "name": "gmsec",
+     "url": "https://github.com/gmsec/micro"
+    },
+    {
+     "@type": "ListItem",
+     "position": 26,
+     "name": "go-doudou",
+     "url": "https://github.com/unionj-cloud/go-doudou"
+    },
+    {
+     "@type": "ListItem",
+     "position": 27,
+     "name": "go-eagle",
+     "url": "https://github.com/go-eagle/eagle"
+    },
+    {
+     "@type": "ListItem",
+     "position": 28,
+     "name": "go-jump",
+     "url": "https://github.com/dgryski/go-jump"
+    },
+    {
+     "@type": "ListItem",
+     "position": 29,
+     "name": "go-kit",
+     "url": "https://github.com/go-kit/kit"
+    },
+    {
+     "@type": "ListItem",
+     "position": 30,
+     "name": "go-micro",
+     "url": "https://github.com/micro/go-micro"
+    },
+    {
+     "@type": "ListItem",
+     "position": 31,
+     "name": "go-mysql-lock",
+     "url": "https://github.com/sanketplus/go-mysql-lock"
+    },
+    {
+     "@type": "ListItem",
+     "position": 32,
+     "name": "go-pdu",
+     "url": "https://github.com/pdupub/go-pdu"
+    },
+    {
+     "@type": "ListItem",
+     "position": 33,
+     "name": "go-sundheit",
+     "url": "https://github.com/AppsFlyer/go-sundheit"
+    },
+    {
+     "@type": "ListItem",
+     "position": 34,
+     "name": "go-zero",
+     "url": "https://github.com/tal-tech/go-zero"
+    },
+    {
+     "@type": "ListItem",
+     "position": 35,
+     "name": "gorpc",
+     "url": "https://github.com/valyala/gorpc"
+    },
+    {
+     "@type": "ListItem",
+     "position": 36,
+     "name": "grpc-go",
+     "url": "https://github.com/grpc/grpc-go"
+    },
+    {
+     "@type": "ListItem",
+     "position": 37,
+     "name": "health",
+     "url": "https://github.com/schigh/health"
+    },
+    {
+     "@type": "ListItem",
+     "position": 38,
+     "name": "hprose",
+     "url": "https://github.com/hprose/hprose-golang"
+    },
+    {
+     "@type": "ListItem",
+     "position": 39,
+     "name": "jsonrpc",
+     "url": "https://github.com/osamingo/jsonrpc"
+    },
+    {
+     "@type": "ListItem",
+     "position": 40,
+     "name": "jsonrpc",
+     "url": "https://github.com/ybbus/jsonrpc"
+    },
+    {
+     "@type": "ListItem",
+     "position": 41,
+     "name": "K8gb",
+     "url": "https://github.com/k8gb-io/k8gb"
+    },
+    {
+     "@type": "ListItem",
+     "position": 42,
+     "name": "Kitex",
+     "url": "https://github.com/cloudwego/kitex"
+    },
+    {
+     "@type": "ListItem",
+     "position": 43,
+     "name": "Kratos",
+     "url": "https://github.com/go-kratos/kratos"
+    },
+    {
+     "@type": "ListItem",
+     "position": 44,
+     "name": "liftbridge",
+     "url": "https://github.com/liftbridge-io/liftbridge"
+    },
+    {
+     "@type": "ListItem",
+     "position": 45,
+     "name": "lock",
+     "url": "https://github.com/ubgo/lock"
+    },
+    {
+     "@type": "ListItem",
+     "position": 46,
+     "name": "lura",
+     "url": "https://github.com/luraproject/lura"
+    },
+    {
+     "@type": "ListItem",
+     "position": 47,
+     "name": "mochi mqtt",
+     "url": "https://github.com/mochi-co/mqtt"
+    },
+    {
+     "@type": "ListItem",
+     "position": 48,
+     "name": "NATS",
+     "url": "https://github.com/nats-io/nats-server"
+    },
+    {
+     "@type": "ListItem",
+     "position": 49,
+     "name": "opentelemetry-go-auto-instrumentation",
+     "url": "https://github.com/alibaba/opentelemetry-go-auto-instrumentation"
+    },
+    {
+     "@type": "ListItem",
+     "position": 50,
+     "name": "oras",
+     "url": "https://github.com/oras-project/oras"
+    },
+    {
+     "@type": "ListItem",
+     "position": 51,
+     "name": "outbox",
+     "url": "https://github.com/oagudo/outbox"
+    },
+    {
+     "@type": "ListItem",
+     "position": 52,
+     "name": "outboxer",
+     "url": "https://github.com/italolelis/outboxer"
+    },
+    {
+     "@type": "ListItem",
+     "position": 53,
+     "name": "pglock",
+     "url": "https://cirello.io/pglock"
+    },
+    {
+     "@type": "ListItem",
+     "position": 54,
+     "name": "pjrpc",
+     "url": "https://gitlab.com/pjrpc/pjrpc"
+    },
+    {
+     "@type": "ListItem",
+     "position": 55,
+     "name": "raft",
+     "url": "https://github.com/hashicorp/raft"
+    },
+    {
+     "@type": "ListItem",
+     "position": 56,
+     "name": "raft",
+     "url": "https://github.com/etcd-io/raft"
+    },
+    {
+     "@type": "ListItem",
+     "position": 57,
+     "name": "rain",
+     "url": "https://github.com/cenkalti/rain"
+    },
+    {
+     "@type": "ListItem",
+     "position": 58,
+     "name": "redis-lock",
+     "url": "https://github.com/bsm/redislock"
+    },
+    {
+     "@type": "ListItem",
+     "position": 59,
+     "name": "resgate",
+     "url": "https://resgate.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 60,
+     "name": "rpcplatform",
+     "url": "https://github.com/nexcode/rpcplatform"
+    },
+    {
+     "@type": "ListItem",
+     "position": 61,
+     "name": "rpcx",
+     "url": "https://github.com/smallnest/rpcx"
+    },
+    {
+     "@type": "ListItem",
+     "position": 62,
+     "name": "Semaphore",
+     "url": "https://github.com/jexia/semaphore"
+    },
+    {
+     "@type": "ListItem",
+     "position": 63,
+     "name": "servicepack",
+     "url": "https://github.com/psyb0t/servicepack"
+    },
+    {
+     "@type": "ListItem",
+     "position": 64,
+     "name": "sleuth",
+     "url": "https://github.com/ursiform/sleuth"
+    },
+    {
+     "@type": "ListItem",
+     "position": 65,
+     "name": "sponge",
+     "url": "https://github.com/zhufuyi/sponge"
+    },
+    {
+     "@type": "ListItem",
+     "position": 66,
+     "name": "Tarmac",
+     "url": "https://github.com/tarmac-project/tarmac"
+    },
+    {
+     "@type": "ListItem",
+     "position": 67,
+     "name": "Temporal",
+     "url": "https://github.com/temporalio/sdk-go"
+    },
+    {
+     "@type": "ListItem",
+     "position": 68,
+     "name": "torrent",
+     "url": "https://github.com/anacrolix/torrent"
+    },
+    {
+     "@type": "ListItem",
+     "position": 69,
+     "name": "trpc-go",
+     "url": "https://github.com/trpc-group/trpc-go"
+    },
+    {
+     "@type": "ListItem",
+     "position": 70,
+     "name": "ygo",
+     "url": "https://github.com/Deln0r/ygo"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<div class="aurora" aria-hidden="true"></div>
+<div class="noise" aria-hidden="true"></div>
+
+<header class="nav" id="nav"><div class="wrap nav-inner">
+<a class="logo" href="../index.html">
+<span class="logo-mark">G</span><span class="logo-text">Awesome Go&nbsp;<b>中文版</b></span>
+</a>
+<nav class="links">
+<a href="../index.html" class="active">分类</a>
+<a href="../search.html">搜索</a>
+<a href="https://github.com/Geek0ne/Awesome-Go-CN" target="_blank" rel="noopener">GitHub</a>
+</nav>
+<button class="theme" id="themeBtn" aria-label="切换深浅色主题"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+</div></header>
+
+<main class="wrap">
+<div class="crumb"><a href="../index.html">首页</a><span class="sep">/</span>
+<span>Awesome Go 中文版</span><span class="sep">/</span>
+<span class="cur">分布式系统</span></div>
+<div class="page-head">
+<h1 class="title reveal"><span class="title-icon" style="--c:#67e8f9" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2.2"/><circle cx="5" cy="18" r="2.2"/><circle cx="19" cy="18" r="2.2"/><path d="M12 7.2v4.3M12 11.5 6.6 16.3M12 11.5l5.4 4.8"/></svg></span>分布式系统<span class="bar"></span></h1>
+<p class="subtitle reveal">分布式系统分类收录 70 个条目，包括 arpc、bedrock、capillaries 等。内容来自 awesome-go 上游，已全部汉化并持续同步。</p>
+</div>
+<div class="toolbar">共 70 个条目 · 更新于 2026-11-29</div>
+<ul class="items">
+<li class="reveal" style="--i:0"><a class="name" href="https://github.com/lesismal/arpc" target="_blank" rel="noopener">arpc</a><p class="desc">更有效的网络通信，支持双向调用、通知与广播。</p></li>
+<li class="reveal" style="--i:1"><a class="name" href="https://github.com/z5labs/bedrock" target="_blank" rel="noopener">bedrock</a><p class="desc">在 Go 中为快速开发服务及更多专用框架提供极简、模块化、可组合的基础设施。</p></li>
+<li class="reveal" style="--i:2"><a class="name" href="https://github.com/capillariesio/capillaries" target="_blank" rel="noopener">capillaries</a><p class="desc">分布式批量数据处理框架。</p></li>
+<li class="reveal" style="--i:3"><a class="name" href="https://github.com/schigh/circuit" target="_blank" rel="noopener">circuit</a><p class="desc">带渐进恢复（通过概率性节流）的熔断器。</p></li>
+<li class="reveal" style="--i:4"><a class="name" href="https://github.com/cmd-stream/cmd-stream-go" target="_blank" rel="noopener">cmd-stream-go</a><p class="desc">面向 Go 的高性能分布式命令模式库。</p></li>
+<li class="reveal" style="--i:5"><a class="name" href="https://github.com/vadiminshakov/committer" target="_blank" rel="noopener">committer</a><p class="desc">分布式事务管理系统（2PC/3PC 实现）。</p></li>
+<li class="reveal" style="--i:6"><a class="name" href="https://github.com/buraksezer/consistent" target="_blank" rel="noopener">consistent</a><p class="desc">带负载上限的一致性哈希。</p></li>
+<li class="reveal" style="--i:7"><a class="name" href="https://github.com/mbrostami/consistenthash" target="_blank" rel="noopener">consistenthash</a><p class="desc">副本数可配置的一致性哈希。</p></li>
+<li class="reveal" style="--i:8"><a class="name" href="https://github.com/anacrolix/dht" target="_blank" rel="noopener">dht</a><p class="desc">BitTorrent Kademlia DHT 实现。</p></li>
+<li class="reveal" style="--i:9"><a class="name" href="https://github.com/digota/digota" target="_blank" rel="noopener">digota</a><p class="desc">gRPC 电商微服务示例。</p></li>
+<li class="reveal" style="--i:10"><a class="name" href="https://github.com/dotchain/dot/" target="_blank" rel="noopener">dot</a><p class="desc">使用操作转换（OT）实现的分布式同步。</p></li>
+<li class="reveal" style="--i:11"><a class="name" href="https://github.com/edwingeng/doublejump" target="_blank" rel="noopener">doublejump</a><p class="desc">Google Jump 一致性哈希的改良实现。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/lni/dragonboat" target="_blank" rel="noopener">dragonboat</a><p class="desc">Go 中功能完整、高性能的多组 Raft 实现库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/dragonflyoss/Dragonfly2" target="_blank" rel="noopener">Dragonfly</a><p class="desc">基于 P2P 技术提供高效、稳定、安全的文件分发与镜像加速，成为云原生架构下的最佳实践与标准方案。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/dgruber/drmaa" target="_blank" rel="noopener">drmaa</a><p class="desc">基于 DRMAA 标准的集群调度器作业提交库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://cirello.io/dynamolock" target="_blank" rel="noopener">dynamolock</a><p class="desc">基于 DynamoDB 的分布式锁实现。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/tylfin/dynatomic" target="_blank" rel="noopener">dynatomic</a><p class="desc">用于将 DynamoDB 作为原子计数器的库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/emitter-io/emitter" target="_blank" rel="noopener">emitter-io</a><p class="desc">基于 MQTT、WebSocket 与爱构建的高性能、分布式、安全、低延迟发布订阅平台。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/ktr0731/evans" target="_blank" rel="noopener">evans</a><p class="desc">Evans：表达力更强的通用 gRPC 客户端。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/andy2046/failured" target="_blank" rel="noopener">failured</a><p class="desc">面向分布式系统的自适应时延故障检测器。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/vectaport/flowgraph" target="_blank" rel="noopener">flowgraph</a><p class="desc">基于流的编程包。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/dankomiocevic/ghoti" target="_blank" rel="noopener">ghoti</a><p class="desc">跨分布式实例共享状态的集中式服务器：限流器、租约、原子计数器与广播信号。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/chrislusf/gleam" target="_blank" rel="noopener">gleam</a><p class="desc">用纯 Go 与 LuaJIT 编写的快速可扩展分布式 map/reduce 系统，结合 Go 的高并发与 LuaJIT 的高性能，可独立运行也可分布式运行。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/chrislusf/glow" target="_blank" rel="noopener">glow</a><p class="desc">易用的可扩展分布式大数据处理方案，涵盖 Map-Reduce 与 DAG 执行，全部用纯 Go 实现。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/gmsec/micro" target="_blank" rel="noopener">gmsec</a><p class="desc">Go 分布式系统开发框架。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/unionj-cloud/go-doudou" target="_blank" rel="noopener">go-doudou</a><p class="desc">基于 gossip 协议与 OpenAPI 3.0 规范的去中心化微服务框架。内置 go-doudou CLI，专注低代码与快速开发，能显著提升你的生产力。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/go-eagle/eagle" target="_blank" rel="noopener">go-eagle</a><p class="desc">用于构建 API 或微服务的 Go 框架，配备便捷的脚手架工具。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/dgryski/go-jump" target="_blank" rel="noopener">go-jump</a><p class="desc">Google「Jump」一致性哈希函数的移植实现。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/go-kit/kit" target="_blank" rel="noopener">go-kit</a><p class="desc">微服务工具包，支持服务发现、负载均衡、可插拔传输、请求追踪等。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/micro/go-micro" target="_blank" rel="noopener">go-micro</a><p class="desc">分布式系统开发框架。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/sanketplus/go-mysql-lock" target="_blank" rel="noopener">go-mysql-lock</a><p class="desc">基于 MySQL 的分布式锁。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/pdupub/go-pdu" target="_blank" rel="noopener">go-pdu</a><p class="desc">去中心化的身份型社交网络。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/AppsFlyer/go-sundheit" target="_blank" rel="noopener">go-sundheit</a><p class="desc">为 Go 服务定义异步健康检查提供支持的库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/tal-tech/go-zero" target="_blank" rel="noopener">go-zero</a><p class="desc">Web 与 RPC 框架。它以弹性设计为保障高并发站点稳定性而生。内置 goctl，大幅提升开发效率。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/valyala/gorpc" target="_blank" rel="noopener">gorpc</a><p class="desc">简单、快速、可扩展的高负载 RPC 库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/grpc/grpc-go" target="_blank" rel="noopener">grpc-go</a><p class="desc">gRPC 的 Go 语言实现。基于 HTTP/2 的 RPC。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/schigh/health" target="_blank" rel="noopener">health</a><p class="desc">面向 Go 服务的健康检查器，支持 Kubernetes 探针。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/hprose/hprose-golang" target="_blank" rel="noopener">hprose</a><p class="desc">非常适合新手的 RPC 库，现已支持 25+ 种语言。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/osamingo/jsonrpc" target="_blank" rel="noopener">jsonrpc</a><p class="desc">jsonrpc 包帮助实现 JSON-RPC 2.0。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/ybbus/jsonrpc" target="_blank" rel="noopener">jsonrpc</a><p class="desc">JSON-RPC 2.0 HTTP 客户端实现。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/k8gb-io/k8gb" target="_blank" rel="noopener">K8gb</a><p class="desc">云原生的 Kubernetes 全局负载均衡器。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/cloudwego/kitex" target="_blank" rel="noopener">Kitex</a><p class="desc">高性能、高扩展性的 Golang RPC 框架，帮助开发者构建微服务。若在开发微服务时最看重性能与扩展性，Kitex 会是一个好选择。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/go-kratos/kratos" target="_blank" rel="noopener">Kratos</a><p class="desc">Go 中模块化设计、易于使用的微服务框架。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/liftbridge-io/liftbridge" target="_blank" rel="noopener">liftbridge</a><p class="desc">面向 NATS 的轻量级容错消息流。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/ubgo/lock" target="_blank" rel="noopener">lock</a><p class="desc">分布式锁家族：统一 Go 接口，五种后端（filelock、flock、Redis、Postgres、etcd），支持 fencing token、信号量模式与可观测性钩子，覆盖所有后端。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/luraproject/lura" target="_blank" rel="noopener">lura</a><p class="desc">带中间件的超高性能 API 网关框架。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/mochi-co/mqtt" target="_blank" rel="noopener">mochi mqtt</a><p class="desc">完全符合规范、可嵌入的高性能 MQTT v5/v3 broker，面向 IoT、智能家居与发布订阅场景。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/nats-io/nats-server" target="_blank" rel="noopener">NATS</a><p class="desc">NATS 是面向数字系统、服务与设备的简单、安全、高性能通信系统。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/alibaba/opentelemetry-go-auto-instrumentation" target="_blank" rel="noopener">opentelemetry-go-auto-instrumentation</a><p class="desc">面向 Golang 的 OpenTelemetry 编译期埋点。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/oras-project/oras" target="_blank" rel="noopener">oras</a><p class="desc">用于处理容器注册表中 OCI 制品的 CLI 与库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/oagudo/outbox" target="_blank" rel="noopener">outbox</a><p class="desc">Go 中事务性发件箱（outbox）模式的轻量库，不绑定任何特定关系型数据库或消息中间件。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/italolelis/outboxer" target="_blank" rel="noopener">outboxer</a><p class="desc">Outboxer 是实现 outbox 模式的 Go 库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://cirello.io/pglock" target="_blank" rel="noopener">pglock</a><p class="desc">基于 PostgreSQL 的分布式锁实现。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://gitlab.com/pjrpc/pjrpc" target="_blank" rel="noopener">pjrpc</a><p class="desc">采用 Protobuf 规范的 Golang JSON-RPC 服务端-客户端。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/hashicorp/raft" target="_blank" rel="noopener">raft</a><p class="desc">由 HashiCorp 提供的 Raft 共识协议 Go 实现。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/etcd-io/raft" target="_blank" rel="noopener">raft</a><p class="desc">由 CoreOS 提供的 Raft 共识协议 Go 实现。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/cenkalti/rain" target="_blank" rel="noopener">rain</a><p class="desc">BitTorrent 客户端与库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/bsm/redislock" target="_blank" rel="noopener">redis-lock</a><p class="desc">使用 Redis 的简化分布式锁实现。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://resgate.io/" target="_blank" rel="noopener">resgate</a><p class="desc">实时 API 网关，用于构建 REST、实时与 RPC API，所有客户端均可无缝同步。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/nexcode/rpcplatform" target="_blank" rel="noopener">rpcplatform</a><p class="desc">微服务框架，具备服务发现、负载均衡等相关能力。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/smallnest/rpcx" target="_blank" rel="noopener">rpcx</a><p class="desc">类似阿里 Dubbo 的分布式可插拔 RPC 服务框架。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/jexia/semaphore" target="_blank" rel="noopener">Semaphore</a><p class="desc">直观的（微）服务编排器。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/psyb0t/servicepack" target="_blank" rel="noopener">servicepack</a><p class="desc">在单个二进制中并发运行多个服务的框架，可本地运行，也可跨机器分布式运行。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/ursiform/sleuth" target="_blank" rel="noopener">sleuth</a><p class="desc">用于 HTTP 服务之间无主 P2P 自动发现与 RPC 的库（基于 <a href="https://github.com/zeromq/libzmq" target="_blank" rel="noopener">ZeroMQ</a>）。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/zhufuyi/sponge" target="_blank" rel="noopener">sponge</a><p class="desc">集成了代码自动生成、gin 与 grpc 框架及基础开发框架的分布式开发框架。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/tarmac-project/tarmac" target="_blank" rel="noopener">Tarmac</a><p class="desc">使用 WebAssembly 编写函数、微服务或单体应用的框架。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/temporalio/sdk-go" target="_blank" rel="noopener">Temporal</a><p class="desc">持久化执行系统，让代码具备容错能力并保持简单。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/anacrolix/torrent" target="_blank" rel="noopener">torrent</a><p class="desc">BitTorrent 客户端包。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/trpc-group/trpc-go" target="_blank" rel="noopener">trpc-go</a><p class="desc">tRPC 的 Go 语言实现，这是一个可插拔的高性能 RPC 框架。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/Deln0r/ygo" target="_blank" rel="noopener">ygo</a><p class="desc">Yjs CRDT 的纯 Go 实现，与 JavaScript yjs 客户端的线上协议兼容。</p></li>
+</ul>
+<div class="pager"><a href="date-and-time.html"><small>← 上一分类</small>日期与时间</a><a class="next" href="dynamic-dns.html"><small>下一分类 →</small>动态 DNS</a></div>
+</main>
+
+<footer><div class="wrap foot-inner">
+<span>© 2026 Awesome Go 中文版</span>
+<a href="https://github.com/Geek0ne/Awesome-Go-CN" target="_blank" rel="noopener">仓库</a>
+<a href="https://github.com/avelino/awesome-go" target="_blank" rel="noopener">上游 awesome-go</a>
+<a href="https://github.com/Geek0ne/Awesome-Go-CN/blob/main/LICENSE" target="_blank" rel="noopener">MIT 许可</a>
+<span class="sp"></span>
+<span>内容译自 avelino/awesome-go，版权归原作者所有</span>
+</div></footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+ stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+</button>
+
+<script>
+(function(){
+  var nav=document.getElementById('nav');
+  var toTop=document.getElementById('toTop');
+  var onScroll=function(){
+    nav.classList.toggle('scrolled',window.scrollY>8);
+    toTop.classList.toggle('show',window.scrollY>700);
+  };
+  onScroll();addEventListener('scroll',onScroll,{passive:true});
+  toTop.addEventListener('click',function(){scrollTo({top:0,behavior:'smooth'});});
+
+  var btn=document.getElementById('themeBtn');
+  btn.addEventListener('click',function(){
+    var cur=document.documentElement.dataset.theme==='light'?'dark':'light';
+    document.documentElement.dataset.theme=cur;
+    try{localStorage.setItem('agc-theme',cur);}catch(e){}
+  });
+
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+  },{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+
+  /* 数字滚动：HTML 里已有真实值，JS 可用时才归零重播 */
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var nio=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(!e.isIntersecting)return;
+      var el=e.target,target=parseInt(el.dataset.count,10)||0,t0=null;
+      var step=function(ts){
+        if(!t0)t0=ts;
+        var p=Math.min((ts-t0)/1100,1),k=1-Math.pow(1-p,3);
+        el.textContent=Math.round(target*k).toLocaleString('en-US');
+        if(p<1)requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);nio.unobserve(el);
+    });
+  },{threshold:.6});
+  var nums=document.querySelectorAll('[data-count]');
+  if(reduce){nums.forEach(function(n){n.textContent=parseInt(n.dataset.count,10).toLocaleString('en-US');});}
+  else{nums.forEach(function(n){n.textContent='0';nio.observe(n);});}
+
+  /* 卡片鼠标跟随光晕 */
+  document.addEventListener('mousemove',function(e){
+    var card=e.target.closest('.card');
+    if(!card)return;
+    var r=card.getBoundingClientRect();
+    card.style.setProperty('--mx',(e.clientX-r.left)+'px');
+    card.style.setProperty('--my',(e.clientY-r.top)+'px');
+  },{passive:true});
+})();
+</script>
+</body>
+</html>

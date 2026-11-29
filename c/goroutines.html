@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Goroutine 并发 - 55 个 Go 库与工具 | Awesome Go 中文版</title>
+<meta name="description" content="Goroutine 并发分类收录 55 个条目，包括 agilePool、anchor、ants 等。内容来自 awesome-go 上游，已全部汉化并持续同步。">
+<meta name="keywords" content="Goroutine 并发,Go,Goroutine 并发库,Golang,中文,awesome-go">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="Geek0ne">
+<meta name="theme-color" content="#04090c">
+<link rel="canonical" href="https://geek0ne.github.io/Awesome-Go-CN/c/goroutines.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Awesome Go 中文版">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="Goroutine 并发 - 55 个 Go 库与工具 | Awesome Go 中文版">
+<meta property="og:description" content="Goroutine 并发分类收录 55 个条目，包括 agilePool、anchor、ants 等。内容来自 awesome-go 上游，已全部汉化并持续同步。">
+<meta property="og:url" content="https://geek0ne.github.io/Awesome-Go-CN/c/goroutines.html">
+<meta property="og:image" content="https://opengraph.githubassets.com/1/Geek0ne/Awesome-Go-CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Goroutine 并发 - 55 个 Go 库与工具 | Awesome Go 中文版">
+<meta name="twitter:description" content="Goroutine 并发分类收录 55 个条目，包括 agilePool、anchor、ants 等。内容来自 awesome-go 上游，已全部汉化并持续同步。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2300d2f2'/%3E%3Ctext x='32' y='45' font-size='36' font-family='monospace' font-weight='bold' text-anchor='middle' fill='%23041a20'%3EG%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="../assets/style.css" as="style">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+(function(){var d=document.documentElement;d.classList.remove('no-js');
+try{d.dataset.theme=localStorage.getItem('agc-theme')||'dark';}catch(e){}})();
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "CollectionPage",
+   "name": "Goroutine 并发 - Awesome Go 中文版",
+   "description": "Goroutine 并发分类收录 55 个条目，包括 agilePool、anchor、ants 等。内容来自 awesome-go 上游，已全部汉化并持续同步。",
+   "url": "https://geek0ne.github.io/Awesome-Go-CN/c/goroutines.html",
+   "inLanguage": "zh-CN",
+   "isPartOf": {
+    "@type": "WebSite",
+    "name": "Awesome Go 中文版",
+    "url": "https://geek0ne.github.io/Awesome-Go-CN"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "首页",
+     "item": "https://geek0ne.github.io/Awesome-Go-CN/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Awesome Go 中文版"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Goroutine 并发",
+     "item": "https://geek0ne.github.io/Awesome-Go-CN/c/goroutines.html"
+    }
+   ]
+  },
+  {
+   "@type": "ItemList",
+   "name": "Goroutine 并发 项目列表",
+   "numberOfItems": 55,
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "agilePool",
+     "url": "https://github.com/Yiming1997/agilePool"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "anchor",
+     "url": "https://github.com/kyuff/anchor"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "ants",
+     "url": "https://github.com/panjf2000/ants"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "artifex",
+     "url": "https://github.com/borderstech/artifex"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "async",
+     "url": "https://github.com/yaitoo/async"
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "name": "async",
+     "url": "https://github.com/reugn/async"
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "name": "async",
+     "url": "https://github.com/studiosol/async"
+    },
+    {
+     "@type": "ListItem",
+     "position": 8,
+     "name": "async-job",
+     "url": "https://github.com/lab210-dev/async-job"
+    },
+    {
+     "@type": "ListItem",
+     "position": 9,
+     "name": "autopool",
+     "url": "https://github.com/AshvinBambhaniya/autopool"
+    },
+    {
+     "@type": "ListItem",
+     "position": 10,
+     "name": "breaker",
+     "url": "https://github.com/kamilsk/breaker"
+    },
+    {
+     "@type": "ListItem",
+     "position": 11,
+     "name": "channelify",
+     "url": "https://github.com/ddelizia/channelify"
+    },
+    {
+     "@type": "ListItem",
+     "position": 12,
+     "name": "conc",
+     "url": "https://github.com/sourcegraph/conc"
+    },
+    {
+     "@type": "ListItem",
+     "position": 13,
+     "name": "concurrency-limiter",
+     "url": "https://github.com/vivek-ng/concurrency-limiter"
+    },
+    {
+     "@type": "ListItem",
+     "position": 14,
+     "name": "conexec",
+     "url": "https://github.com/ITcathyh/conexec"
+    },
+    {
+     "@type": "ListItem",
+     "position": 15,
+     "name": "cyclicbarrier",
+     "url": "https://github.com/marusama/cyclicbarrier"
+    },
+    {
+     "@type": "ListItem",
+     "position": 16,
+     "name": "execpool",
+     "url": "https://github.com/hexdigest/execpool"
+    },
+    {
+     "@type": "ListItem",
+     "position": 17,
+     "name": "flowmatic",
+     "url": "https://github.com/carlmjohnson/flowmatic"
+    },
+    {
+     "@type": "ListItem",
+     "position": 18,
+     "name": "go-accumulator",
+     "url": "https://github.com/nar10z/go-accumulator"
+    },
+    {
+     "@type": "ListItem",
+     "position": 19,
+     "name": "go-actor",
+     "url": "https://github.com/vladopajic/go-actor"
+    },
+    {
+     "@type": "ListItem",
+     "position": 20,
+     "name": "go-floc",
+     "url": "https://github.com/workanator/go-floc"
+    },
+    {
+     "@type": "ListItem",
+     "position": 21,
+     "name": "go-flow",
+     "url": "https://github.com/kamildrazkiewicz/go-flow"
+    },
+    {
+     "@type": "ListItem",
+     "position": 22,
+     "name": "go-future",
+     "url": "https://github.com/jizhuozhi/go-future"
+    },
+    {
+     "@type": "ListItem",
+     "position": 23,
+     "name": "go-tools/multithreading",
+     "url": "https://github.com/nikhilsaraf/go-tools"
+    },
+    {
+     "@type": "ListItem",
+     "position": 24,
+     "name": "go-trylock",
+     "url": "https://github.com/subchen/go-trylock"
+    },
+    {
+     "@type": "ListItem",
+     "position": 25,
+     "name": "go-waitgroup",
+     "url": "https://github.com/pieterclaerhout/go-waitgroup"
+    },
+    {
+     "@type": "ListItem",
+     "position": 26,
+     "name": "go-workerpool",
+     "url": "https://github.com/zenthangplus/go-workerpool"
+    },
+    {
+     "@type": "ListItem",
+     "position": 27,
+     "name": "goccm",
+     "url": "https://github.com/zenthangplus/goccm"
+    },
+    {
+     "@type": "ListItem",
+     "position": 28,
+     "name": "gohive",
+     "url": "https://github.com/loveleshsharma/gohive"
+    },
+    {
+     "@type": "ListItem",
+     "position": 29,
+     "name": "gollback",
+     "url": "https://github.com/vardius/gollback"
+    },
+    {
+     "@type": "ListItem",
+     "position": 30,
+     "name": "goscade",
+     "url": "https://github.com/ognick/goscade"
+    },
+    {
+     "@type": "ListItem",
+     "position": 31,
+     "name": "gowl",
+     "url": "https://github.com/hamed-yousefi/gowl"
+    },
+    {
+     "@type": "ListItem",
+     "position": 32,
+     "name": "goworker",
+     "url": "https://github.com/benmanns/goworker"
+    },
+    {
+     "@type": "ListItem",
+     "position": 33,
+     "name": "gowp",
+     "url": "https://github.com/xxjwxc/gowp"
+    },
+    {
+     "@type": "ListItem",
+     "position": 34,
+     "name": "gpool",
+     "url": "https://github.com/Sherifabdlnaby/gpool"
+    },
+    {
+     "@type": "ListItem",
+     "position": 35,
+     "name": "grpool",
+     "url": "https://github.com/ivpusic/grpool"
+    },
+    {
+     "@type": "ListItem",
+     "position": 36,
+     "name": "hands",
+     "url": "https://github.com/duanckham/hands"
+    },
+    {
+     "@type": "ListItem",
+     "position": 37,
+     "name": "Hunch",
+     "url": "https://github.com/AaronJan/Hunch"
+    },
+    {
+     "@type": "ListItem",
+     "position": 38,
+     "name": "kyoo",
+     "url": "https://github.com/dirkaholic/kyoo"
+    },
+    {
+     "@type": "ListItem",
+     "position": 39,
+     "name": "neilotoole/errgroup",
+     "url": "https://github.com/neilotoole/errgroup"
+    },
+    {
+     "@type": "ListItem",
+     "position": 40,
+     "name": "nursery",
+     "url": "https://github.com/arunsworld/nursery"
+    },
+    {
+     "@type": "ListItem",
+     "position": 41,
+     "name": "oversight",
+     "url": "https://pkg.go.dev/cirello.io/oversight"
+    },
+    {
+     "@type": "ListItem",
+     "position": 42,
+     "name": "parallel-fn",
+     "url": "https://github.com/rafaeljesus/parallel-fn"
+    },
+    {
+     "@type": "ListItem",
+     "position": 43,
+     "name": "pond",
+     "url": "https://github.com/alitto/pond"
+    },
+    {
+     "@type": "ListItem",
+     "position": 44,
+     "name": "pool",
+     "url": "https://github.com/go-playground/pool"
+    },
+    {
+     "@type": "ListItem",
+     "position": 45,
+     "name": "powerlock",
+     "url": "https://github.com/donomii/powerlock"
+    },
+    {
+     "@type": "ListItem",
+     "position": 46,
+     "name": "rill",
+     "url": "https://github.com/destel/rill"
+    },
+    {
+     "@type": "ListItem",
+     "position": 47,
+     "name": "routine",
+     "url": "https://github.com/timandy/routine"
+    },
+    {
+     "@type": "ListItem",
+     "position": 48,
+     "name": "routine",
+     "url": "https://github.com/x-mod/routine"
+    },
+    {
+     "@type": "ListItem",
+     "position": 49,
+     "name": "semaphore",
+     "url": "https://github.com/kamilsk/semaphore"
+    },
+    {
+     "@type": "ListItem",
+     "position": 50,
+     "name": "semaphore",
+     "url": "https://github.com/marusama/semaphore"
+    },
+    {
+     "@type": "ListItem",
+     "position": 51,
+     "name": "stl",
+     "url": "https://github.com/ssgreg/stl"
+    },
+    {
+     "@type": "ListItem",
+     "position": 52,
+     "name": "threadpool",
+     "url": "https://github.com/shettyh/threadpool"
+    },
+    {
+     "@type": "ListItem",
+     "position": 53,
+     "name": "tunny",
+     "url": "https://github.com/Jeffail/tunny"
+    },
+    {
+     "@type": "ListItem",
+     "position": 54,
+     "name": "worker-pool",
+     "url": "https://github.com/vardius/worker-pool"
+    },
+    {
+     "@type": "ListItem",
+     "position": 55,
+     "name": "workerpool",
+     "url": "https://github.com/gammazero/workerpool"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<div class="aurora" aria-hidden="true"></div>
+<div class="noise" aria-hidden="true"></div>
+
+<header class="nav" id="nav"><div class="wrap nav-inner">
+<a class="logo" href="../index.html">
+<span class="logo-mark">G</span><span class="logo-text">Awesome Go&nbsp;<b>中文版</b></span>
+</a>
+<nav class="links">
+<a href="../index.html" class="active">分类</a>
+<a href="../search.html">搜索</a>
+<a href="https://github.com/Geek0ne/Awesome-Go-CN" target="_blank" rel="noopener">GitHub</a>
+</nav>
+<button class="theme" id="themeBtn" aria-label="切换深浅色主题"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+</div></header>
+
+<main class="wrap">
+<div class="crumb"><a href="../index.html">首页</a><span class="sep">/</span>
+<span>Awesome Go 中文版</span><span class="sep">/</span>
+<span class="cur">Goroutine 并发</span></div>
+<div class="page-head">
+<h1 class="title reveal"><span class="title-icon" style="--c:#94a3b8" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h12M4 16h12"/><path d="m13 5 3 3-3 3M13 13l3 3-3 3"/></svg></span>Goroutine 并发<span class="bar"></span></h1>
+<p class="subtitle reveal">Goroutine 并发分类收录 55 个条目，包括 agilePool、anchor、ants 等。内容来自 awesome-go 上游，已全部汉化并持续同步。</p>
+</div>
+<div class="toolbar">共 55 个条目 · 更新于 2026-11-29</div>
+<ul class="items">
+<li class="reveal" style="--i:0"><a class="name" href="https://github.com/Yiming1997/agilePool" target="_blank" rel="noopener">agilePool</a><p class="desc">Goroutine 池，支持自适应工作协程伸缩、并发上限与溢出任务缓冲。</p></li>
+<li class="reveal" style="--i:1"><a class="name" href="https://github.com/kyuff/anchor" target="_blank" rel="noopener">anchor</a><p class="desc">用于在微服务架构中管理组件生命周期的库。</p></li>
+<li class="reveal" style="--i:2"><a class="name" href="https://github.com/panjf2000/ants" target="_blank" rel="noopener">ants</a><p class="desc">Go 中高性能、低成本的 goroutine 池。</p></li>
+<li class="reveal" style="--i:3"><a class="name" href="https://github.com/borderstech/artifex" target="_blank" rel="noopener">artifex</a><p class="desc">为 Golang 提供的简易内存任务队列，采用基于 worker 的分发方式。</p></li>
+<li class="reveal" style="--i:4"><a class="name" href="https://github.com/yaitoo/async" target="_blank" rel="noopener">async</a><p class="desc">为 Go 提供的异步任务包，采用 async/await 风格。</p></li>
+<li class="reveal" style="--i:5"><a class="name" href="https://github.com/reugn/async" target="_blank" rel="noopener">async</a><p class="desc">Go 的替代同步库（Future、Promise、Locks）。</p></li>
+<li class="reveal" style="--i:6"><a class="name" href="https://github.com/studiosol/async" target="_blank" rel="noopener">async</a><p class="desc">安全地异步执行函数，并在 panic 时将其恢复。</p></li>
+<li class="reveal" style="--i:7"><a class="name" href="https://github.com/lab210-dev/async-job" target="_blank" rel="noopener">async-job</a><p class="desc">AsyncJob 是一个轻量、清晰且快速的异步队列任务管理器。</p></li>
+<li class="reveal" style="--i:8"><a class="name" href="https://github.com/AshvinBambhaniya/autopool" target="_blank" rel="noopener">autopool</a><p class="desc">零配置、自动扩缩的 Go worker 池，支持优先级感知调度。</p></li>
+<li class="reveal" style="--i:9"><a class="name" href="https://github.com/kamilsk/breaker" target="_blank" rel="noopener">breaker</a><p class="desc">使执行流可中断的灵活机制。</p></li>
+<li class="reveal" style="--i:10"><a class="name" href="https://github.com/ddelizia/channelify" target="_blank" rel="noopener">channelify</a><p class="desc">把你的函数改写为返回 channel，以便轻松而强大地并行处理。</p></li>
+<li class="reveal" style="--i:11"><a class="name" href="https://github.com/sourcegraph/conc" target="_blank" rel="noopener">conc</a><p class="desc"><code>conc</code> 是你在 Go 中做结构化并发的工具箱，让常见任务更简单、更安全。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/vivek-ng/concurrency-limiter" target="_blank" rel="noopener">concurrency-limiter</a><p class="desc">并发限流器，支持超时、动态优先级与 goroutine 的上下文取消。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/ITcathyh/conexec" target="_blank" rel="noopener">conexec</a><p class="desc">并发工具包，帮助你高效且安全地并发执行函数。支持指定整体超时以避免阻塞，并使用 goroutine 池提升效率。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/marusama/cyclicbarrier" target="_blank" rel="noopener">cyclicbarrier</a><p class="desc">Golang 的 CyclicBarrier（循环栅栏）。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/hexdigest/execpool" target="_blank" rel="noopener">execpool</a><p class="desc">围绕 exec.Cmd 构建的进程池，会预先启动指定数量的进程，并在需要时为其接入 stdin 与 stdout。非常类似于 FastCGI 或 Apache Prefork MPM，但适用于任意命令。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/carlmjohnson/flowmatic" target="_blank" rel="noopener">flowmatic</a><p class="desc">让结构化并发变得简单。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/nar10z/go-accumulator" target="_blank" rel="noopener">go-accumulator</a><p class="desc">事件累积及其后续处理的解决方案。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/vladopajic/go-actor" target="_blank" rel="noopener">go-actor</a><p class="desc">用 Actor 模型编写并发程序的微型库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/workanator/go-floc" target="_blank" rel="noopener">go-floc</a><p class="desc">轻松编排 goroutine。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/kamildrazkiewicz/go-flow" target="_blank" rel="noopener">go-flow</a><p class="desc">控制 goroutine 的执行顺序。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/jizhuozhi/go-future" target="_blank" rel="noopener">go-future</a><p class="desc">Future/Promise 库，带泛型组合子与 DAG 执行引擎。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/nikhilsaraf/go-tools" target="_blank" rel="noopener">go-tools/multithreading</a><p class="desc">用这个轻量库以简洁的 API 管理 goroutine 池。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/subchen/go-trylock" target="_blank" rel="noopener">go-trylock</a><p class="desc">为 Golang 读写锁提供 TryLock 支持。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/pieterclaerhout/go-waitgroup" target="_blank" rel="noopener">go-waitgroup</a><p class="desc">类 <code>sync.WaitGroup</code>，附带错误处理与并发控制。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/zenthangplus/go-workerpool" target="_blank" rel="noopener">go-workerpool</a><p class="desc">受 Java 线程池启发，Go WorkerPool 旨在控制重量级 goroutine。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/zenthangplus/goccm" target="_blank" rel="noopener">goccm</a><p class="desc">Go 并发管理器包，限制允许并发运行的 goroutine 数量。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/loveleshsharma/gohive" target="_blank" rel="noopener">gohive</a><p class="desc">为 Go 打造的高性能、易用 goroutine 池。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/vardius/gollback" target="_blank" rel="noopener">gollback</a><p class="desc">简单的异步函数工具，用于管理闭包与回调的执行。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/ognick/goscade" target="_blank" rel="noopener">goscade</a><p class="desc">极简的 Go 组件生命周期编排器，具备依赖图、启动时序、就绪协调与优雅停机。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/hamed-yousefi/gowl" target="_blank" rel="noopener">gowl</a><p class="desc">Gowl 既是进程管理工具，也是进程监控工具。无限 worker 池让你既能控制进程池与进程，又能监控其状态。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/benmanns/goworker" target="_blank" rel="noopener">goworker</a><p class="desc">goworker 是一个基于 Go 的后台 worker。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/xxjwxc/gowp" target="_blank" rel="noopener">gowp</a><p class="desc">gowp 是带并发限制的 goroutine 池。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/Sherifabdlnaby/gpool" target="_blank" rel="noopener">gpool</a><p class="desc">管理一组可动态调整大小的、感知上下文的 goroutine，以约束并发度。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/ivpusic/grpool" target="_blank" rel="noopener">grpool</a><p class="desc">轻量级 goroutine 池。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/duanckham/hands" target="_blank" rel="noopener">hands</a><p class="desc">用于控制多个 goroutine 执行与返回策略的进程控制器。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/AaronJan/Hunch" target="_blank" rel="noopener">Hunch</a><p class="desc">Hunch 提供 <code>All</code>、<code>First</code>、<code>Retry</code>、<code>Waterfall</code> 等函数，让异步流程控制更直观。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/dirkaholic/kyoo" target="_blank" rel="noopener">kyoo</a><p class="desc">提供无限任务队列与并发 worker 池。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/neilotoole/errgroup" target="_blank" rel="noopener">neilotoole/errgroup</a><p class="desc"><code>sync/errgroup</code> 的直接替代品，限制在 N 个 worker goroutine 的池内。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/arunsworld/nursery" target="_blank" rel="noopener">nursery</a><p class="desc">Go 中的结构化并发。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://pkg.go.dev/cirello.io/oversight" target="_blank" rel="noopener">oversight</a><p class="desc">Oversight 是 Erlang 监管树的完整实现。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/rafaeljesus/parallel-fn" target="_blank" rel="noopener">parallel-fn</a><p class="desc">并行运行函数。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/alitto/pond" target="_blank" rel="noopener">pond</a><p class="desc">用 Go 编写的极简高性能 goroutine worker 池。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/go-playground/pool" target="_blank" rel="noopener">pool</a><p class="desc">有限消费者 goroutine 或无限 goroutine 池，让 goroutine 处理与取消更轻松。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/donomii/powerlock" target="_blank" rel="noopener">powerlock</a><p class="desc">具名 FIFO 互斥锁，支持上下文取消、有界等待队列、看门狗诊断、pprof 性能剖析与 Prometheus 指标。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/destel/rill" target="_blank" rel="noopener">rill</a><p class="desc">为 Go 提供简洁、可组合、基于 channel 的并发工具包。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/timandy/routine" target="_blank" rel="noopener">routine</a><p class="desc"><code>routine</code> 是 Go 库的 <code>ThreadLocal</code>。它封装并提供若干易用、无竞争、高性能的 <code>goroutine</code> 上下文访问接口，帮助你更优雅地获取协程上下文信息。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/x-mod/routine" target="_blank" rel="noopener">routine</a><p class="desc">带上下文的 goroutine 控制，支持 Main、Go、Pool 以及若干实用的执行器。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/kamilsk/semaphore" target="_blank" rel="noopener">semaphore</a><p class="desc">基于 channel 与 context 的信号量模式实现，带锁/解锁操作的超时控制。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/marusama/semaphore" target="_blank" rel="noopener">semaphore</a><p class="desc">基于 CAS 的快速可调整大小信号量实现（比基于 channel 的实现更快）。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/ssgreg/stl" target="_blank" rel="noopener">stl</a><p class="desc">基于软件事务内存（STM）并发控制机制的软件事务锁。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/shettyh/threadpool" target="_blank" rel="noopener">threadpool</a><p class="desc">Golang 线程池实现。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/Jeffail/tunny" target="_blank" rel="noopener">tunny</a><p class="desc">面向 golang 的 goroutine 池。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/vardius/worker-pool" target="_blank" rel="noopener">worker-pool</a><p class="desc">goworker 是一个简单的 Go 异步 worker 池。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/gammazero/workerpool" target="_blank" rel="noopener">workerpool</a><p class="desc">限制任务执行并发度（而非排队任务数量）的 goroutine 池。</p></li>
+</ul>
+<div class="pager"><a href="go-compilers.html"><small>← 上一分类</small>Go 编译器</a><a class="next" href="gui.html"><small>下一分类 →</small>GUI</a></div>
+</main>
+
+<footer><div class="wrap foot-inner">
+<span>© 2026 Awesome Go 中文版</span>
+<a href="https://github.com/Geek0ne/Awesome-Go-CN" target="_blank" rel="noopener">仓库</a>
+<a href="https://github.com/avelino/awesome-go" target="_blank" rel="noopener">上游 awesome-go</a>
+<a href="https://github.com/Geek0ne/Awesome-Go-CN/blob/main/LICENSE" target="_blank" rel="noopener">MIT 许可</a>
+<span class="sp"></span>
+<span>内容译自 avelino/awesome-go，版权归原作者所有</span>
+</div></footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+ stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+</button>
+
+<script>
+(function(){
+  var nav=document.getElementById('nav');
+  var toTop=document.getElementById('toTop');
+  var onScroll=function(){
+    nav.classList.toggle('scrolled',window.scrollY>8);
+    toTop.classList.toggle('show',window.scrollY>700);
+  };
+  onScroll();addEventListener('scroll',onScroll,{passive:true});
+  toTop.addEventListener('click',function(){scrollTo({top:0,behavior:'smooth'});});
+
+  var btn=document.getElementById('themeBtn');
+  btn.addEventListener('click',function(){
+    var cur=document.documentElement.dataset.theme==='light'?'dark':'light';
+    document.documentElement.dataset.theme=cur;
+    try{localStorage.setItem('agc-theme',cur);}catch(e){}
+  });
+
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+  },{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+
+  /* 数字滚动：HTML 里已有真实值，JS 可用时才归零重播 */
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var nio=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(!e.isIntersecting)return;
+      var el=e.target,target=parseInt(el.dataset.count,10)||0,t0=null;
+      var step=function(ts){
+        if(!t0)t0=ts;
+        var p=Math.min((ts-t0)/1100,1),k=1-Math.pow(1-p,3);
+        el.textContent=Math.round(target*k).toLocaleString('en-US');
+        if(p<1)requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);nio.unobserve(el);
+    });
+  },{threshold:.6});
+  var nums=document.querySelectorAll('[data-count]');
+  if(reduce){nums.forEach(function(n){n.textContent=parseInt(n.dataset.count,10).toLocaleString('en-US');});}
+  else{nums.forEach(function(n){n.textContent='0';nio.observe(n);});}
+
+  /* 卡片鼠标跟随光晕 */
+  document.addEventListener('mousemove',function(e){
+    var card=e.target.closest('.card');
+    if(!card)return;
+    var r=card.getBoundingClientRect();
+    card.style.setProperty('--mx',(e.clientX-r.left)+'px');
+    card.style.setProperty('--my',(e.clientY-r.top)+'px');
+  },{passive:true});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>代码分析 - 38 个 Go 库与工具 | Awesome Go 中文版</title>
+<meta name="description" content="代码分析分类收录 38 个条目，包括 apicompat、ast-metrics、asty 等。内容来自 awesome-go 上游，已全部汉化并持续同步。">
+<meta name="keywords" content="代码分析,Go,代码分析库,Golang,中文,awesome-go">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="Geek0ne">
+<meta name="theme-color" content="#04090c">
+<link rel="canonical" href="https://geek0ne.github.io/Awesome-Go-CN/c/code-analysis.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Awesome Go 中文版">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="代码分析 - 38 个 Go 库与工具 | Awesome Go 中文版">
+<meta property="og:description" content="代码分析分类收录 38 个条目，包括 apicompat、ast-metrics、asty 等。内容来自 awesome-go 上游，已全部汉化并持续同步。">
+<meta property="og:url" content="https://geek0ne.github.io/Awesome-Go-CN/c/code-analysis.html">
+<meta property="og:image" content="https://opengraph.githubassets.com/1/Geek0ne/Awesome-Go-CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="代码分析 - 38 个 Go 库与工具 | Awesome Go 中文版">
+<meta name="twitter:description" content="代码分析分类收录 38 个条目，包括 apicompat、ast-metrics、asty 等。内容来自 awesome-go 上游，已全部汉化并持续同步。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2300d2f2'/%3E%3Ctext x='32' y='45' font-size='36' font-family='monospace' font-weight='bold' text-anchor='middle' fill='%23041a20'%3EG%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="../assets/style.css" as="style">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+(function(){var d=document.documentElement;d.classList.remove('no-js');
+try{d.dataset.theme=localStorage.getItem('agc-theme')||'dark';}catch(e){}})();
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "CollectionPage",
+   "name": "代码分析 - Awesome Go 中文版",
+   "description": "代码分析分类收录 38 个条目，包括 apicompat、ast-metrics、asty 等。内容来自 awesome-go 上游，已全部汉化并持续同步。",
+   "url": "https://geek0ne.github.io/Awesome-Go-CN/c/code-analysis.html",
+   "inLanguage": "zh-CN",
+   "isPartOf": {
+    "@type": "WebSite",
+    "name": "Awesome Go 中文版",
+    "url": "https://geek0ne.github.io/Awesome-Go-CN"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "首页",
+     "item": "https://geek0ne.github.io/Awesome-Go-CN/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Awesome Go 中文版"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "代码分析",
+     "item": "https://geek0ne.github.io/Awesome-Go-CN/c/code-analysis.html"
+    }
+   ]
+  },
+  {
+   "@type": "ItemList",
+   "name": "代码分析 项目列表",
+   "numberOfItems": 38,
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "apicompat",
+     "url": "https://github.com/bradleyfalzon/apicompat"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ast-metrics",
+     "url": "https://github.com/ast-metrics/ast-metrics"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "asty",
+     "url": "https://github.com/asty-org/asty"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "blanket",
+     "url": "https://gitlab.com/verygoodsoftwarenotvirus/blanket"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "ChainJacking",
+     "url": "https://github.com/Checkmarx/chainjacking"
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "name": "Chronos",
+     "url": "https://github.com/amit-davidson/Chronos"
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "name": "deadmono",
+     "url": "https://github.com/arxeiss/deadmono"
+    },
+    {
+     "@type": "ListItem",
+     "position": 8,
+     "name": "dupl",
+     "url": "https://github.com/mibk/dupl"
+    },
+    {
+     "@type": "ListItem",
+     "position": 9,
+     "name": "errcheck",
+     "url": "https://github.com/kisielk/errcheck"
+    },
+    {
+     "@type": "ListItem",
+     "position": 10,
+     "name": "fatcontext",
+     "url": "https://github.com/Crocmagnon/fatcontext"
+    },
+    {
+     "@type": "ListItem",
+     "position": 11,
+     "name": "go-checkstyle",
+     "url": "https://github.com/qiniu/checkstyle"
+    },
+    {
+     "@type": "ListItem",
+     "position": 12,
+     "name": "go-cleanarch",
+     "url": "https://github.com/roblaszczak/go-cleanarch"
+    },
+    {
+     "@type": "ListItem",
+     "position": 13,
+     "name": "go-critic",
+     "url": "https://github.com/go-critic/go-critic"
+    },
+    {
+     "@type": "ListItem",
+     "position": 14,
+     "name": "go-mod-outdated",
+     "url": "https://github.com/psampaz/go-mod-outdated"
+    },
+    {
+     "@type": "ListItem",
+     "position": 15,
+     "name": "goast-viewer",
+     "url": "https://github.com/yuroyoro/goast-viewer"
+    },
+    {
+     "@type": "ListItem",
+     "position": 16,
+     "name": "gocondense",
+     "url": "https://github.com/abemedia/gocondense"
+    },
+    {
+     "@type": "ListItem",
+     "position": 17,
+     "name": "goimports",
+     "url": "https://pkg.go.dev/golang.org/x/tools/cmd/goimports"
+    },
+    {
+     "@type": "ListItem",
+     "position": 18,
+     "name": "golang-ifood-sdk",
+     "url": "https://github.com/arxdsilva/golang-ifood-sdk"
+    },
+    {
+     "@type": "ListItem",
+     "position": 19,
+     "name": "golangci-lint",
+     "url": "https://github.com/golangci/golangci-lint"
+    },
+    {
+     "@type": "ListItem",
+     "position": 20,
+     "name": "golines",
+     "url": "https://github.com/segmentio/golines"
+    },
+    {
+     "@type": "ListItem",
+     "position": 21,
+     "name": "gomarklint",
+     "url": "https://github.com/shinagawa-web/gomarklint"
+    },
+    {
+     "@type": "ListItem",
+     "position": 22,
+     "name": "GoPlantUML",
+     "url": "https://github.com/jfeliu007/goplantuml"
+    },
+    {
+     "@type": "ListItem",
+     "position": 23,
+     "name": "goreturns",
+     "url": "https://github.com/sqs/goreturns"
+    },
+    {
+     "@type": "ListItem",
+     "position": 24,
+     "name": "gostatus",
+     "url": "https://github.com/shurcooL/gostatus"
+    },
+    {
+     "@type": "ListItem",
+     "position": 25,
+     "name": "lint",
+     "url": "https://github.com/surullabs/lint"
+    },
+    {
+     "@type": "ListItem",
+     "position": 26,
+     "name": "php-parser",
+     "url": "https://github.com/z7zmey/php-parser"
+    },
+    {
+     "@type": "ListItem",
+     "position": 27,
+     "name": "revive",
+     "url": "https://github.com/mgechev/revive"
+    },
+    {
+     "@type": "ListItem",
+     "position": 28,
+     "name": "staticcheck",
+     "url": "https://github.com/dominikh/go-tools/tree/master/cmd/staticcheck"
+    },
+    {
+     "@type": "ListItem",
+     "position": 29,
+     "name": "structalign",
+     "url": "https://github.com/peczenyj/structalign"
+    },
+    {
+     "@type": "ListItem",
+     "position": 30,
+     "name": "stto",
+     "url": "https://github.com/mainak55512/stto"
+    },
+    {
+     "@type": "ListItem",
+     "position": 31,
+     "name": "testifylint",
+     "url": "https://github.com/Antonboom/testifylint"
+    },
+    {
+     "@type": "ListItem",
+     "position": 32,
+     "name": "tickgit",
+     "url": "https://github.com/augmentable-dev/tickgit"
+    },
+    {
+     "@type": "ListItem",
+     "position": 33,
+     "name": "todocheck",
+     "url": "https://github.com/preslavmihaylov/todocheck"
+    },
+    {
+     "@type": "ListItem",
+     "position": 34,
+     "name": "unconvert",
+     "url": "https://github.com/mdempsky/unconvert"
+    },
+    {
+     "@type": "ListItem",
+     "position": 35,
+     "name": "usestdlibvars",
+     "url": "https://github.com/sashamelentyev/usestdlibvars"
+    },
+    {
+     "@type": "ListItem",
+     "position": 36,
+     "name": "vacuum",
+     "url": "https://github.com/daveshanley/vacuum"
+    },
+    {
+     "@type": "ListItem",
+     "position": 37,
+     "name": "validate",
+     "url": "https://github.com/mccoyst/validate"
+    },
+    {
+     "@type": "ListItem",
+     "position": 38,
+     "name": "wrapcheck",
+     "url": "https://github.com/tomarrell/wrapcheck"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<div class="aurora" aria-hidden="true"></div>
+<div class="noise" aria-hidden="true"></div>
+
+<header class="nav" id="nav"><div class="wrap nav-inner">
+<a class="logo" href="../index.html">
+<span class="logo-mark">G</span><span class="logo-text">Awesome Go&nbsp;<b>中文版</b></span>
+</a>
+<nav class="links">
+<a href="../index.html" class="active">分类</a>
+<a href="../search.html">搜索</a>
+<a href="https://github.com/Geek0ne/Awesome-Go-CN" target="_blank" rel="noopener">GitHub</a>
+</nav>
+<button class="theme" id="themeBtn" aria-label="切换深浅色主题"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+</div></header>
+
+<main class="wrap">
+<div class="crumb"><a href="../index.html">首页</a><span class="sep">/</span>
+<span>Awesome Go 中文版</span><span class="sep">/</span>
+<span class="cur">代码分析</span></div>
+<div class="page-head">
+<h1 class="title reveal"><span class="title-icon" style="--c:#86efac" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V6.5A2.5 2.5 0 0 1 6.5 4H8M16 4h1.5A2.5 2.5 0 0 1 20 6.5V8M20 16v1.5a2.5 2.5 0 0 1-2.5 2.5H16M8 20H6.5A2.5 2.5 0 0 1 4 17.5V16"/><path d="M8.5 12h7"/></svg></span>代码分析<span class="bar"></span></h1>
+<p class="subtitle reveal">代码分析分类收录 38 个条目，包括 apicompat、ast-metrics、asty 等。内容来自 awesome-go 上游，已全部汉化并持续同步。</p>
+</div>
+<div class="toolbar">共 38 个条目 · 更新于 2026-11-29</div>
+<ul class="items">
+<li class="reveal" style="--i:0"><a class="name" href="https://github.com/bradleyfalzon/apicompat" target="_blank" rel="noopener">apicompat</a><p class="desc">检查 Go 项目近期的改动，找出向后不兼容的变更。</p></li>
+<li class="reveal" style="--i:1"><a class="name" href="https://github.com/ast-metrics/ast-metrics" target="_blank" rel="noopener">ast-metrics</a><p class="desc">面向 Go 及其他语言的静态代码分析器：复杂度、耦合、内聚与可维护性度量，输出 HTML、JSON、Markdown 与 SARIF 报告。</p></li>
+<li class="reveal" style="--i:2"><a class="name" href="https://github.com/asty-org/asty" target="_blank" rel="noopener">asty</a><p class="desc">把 golang AST 转为 JSON，以及把 JSON 转为 AST。</p></li>
+<li class="reveal" style="--i:3"><a class="name" href="https://gitlab.com/verygoodsoftwarenotvirus/blanket" target="_blank" rel="noopener">blanket</a><p class="desc">blanket 是一个工具，帮助你找出 Go 包中没有直接单元测试的函数。</p></li>
+<li class="reveal" style="--i:4"><a class="name" href="https://github.com/Checkmarx/chainjacking" target="_blank" rel="noopener">ChainJacking</a><p class="desc">查出你的 Go 直接 GitHub 依赖中哪些易受 ChainJacking 攻击。</p></li>
+<li class="reveal" style="--i:5"><a class="name" href="https://github.com/amit-davidson/Chronos" target="_blank" rel="noopener">Chronos</a><p class="desc">静态检测竞态条件。</p></li>
+<li class="reveal" style="--i:6"><a class="name" href="https://github.com/arxeiss/deadmono" target="_blank" rel="noopener">deadmono</a><p class="desc">对 deadcode 的封装，用于检测 Go 单体仓库中的死代码。</p></li>
+<li class="reveal" style="--i:7"><a class="name" href="https://github.com/mibk/dupl" target="_blank" rel="noopener">dupl</a><p class="desc">代码克隆检测工具。</p></li>
+<li class="reveal" style="--i:8"><a class="name" href="https://github.com/kisielk/errcheck" target="_blank" rel="noopener">errcheck</a><p class="desc">Errcheck 是一个检查 Go 程序中未检查错误的程序。</p></li>
+<li class="reveal" style="--i:9"><a class="name" href="https://github.com/Crocmagnon/fatcontext" target="_blank" rel="noopener">fatcontext</a><p class="desc">Fatcontext 可检测循环或函数字面量中嵌套的 context。</p></li>
+<li class="reveal" style="--i:10"><a class="name" href="https://github.com/qiniu/checkstyle" target="_blank" rel="noopener">go-checkstyle</a><p class="desc">checkstyle 是类 Java checkstyle 的风格检查工具。该工具灵感源自 java checkstyle 与 golint，其检查项参考了 Go Code Review Comments 中的若干要点。</p></li>
+<li class="reveal" style="--i:11"><a class="name" href="https://github.com/roblaszczak/go-cleanarch" target="_blank" rel="noopener">go-cleanarch</a><p class="desc">go-cleanarch 用于校验整洁架构规则，例如依赖规则，以及你 Go 项目中各包之间的交互。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/go-critic/go-critic" target="_blank" rel="noopener">go-critic</a><p class="desc">源码 linter，提供其他 linter 尚未实现的检查项。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/psampaz/go-mod-outdated" target="_blank" rel="noopener">go-mod-outdated</a><p class="desc">轻松找出 Go 项目的过期依赖。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/yuroyoro/goast-viewer" target="_blank" rel="noopener">goast-viewer</a><p class="desc">基于 Web 的 Golang AST 可视化工具。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/abemedia/gocondense" target="_blank" rel="noopener">gocondense</a><p class="desc">与 gofmt 兼容的格式化工具，能放得下时把多行结构压缩为单行。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://pkg.go.dev/golang.org/x/tools/cmd/goimports" target="_blank" rel="noopener">goimports</a><p class="desc">自动修复（增删）Go import 的工具。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/arxdsilva/golang-ifood-sdk" target="_blank" rel="noopener">golang-ifood-sdk</a><p class="desc">iFood 的 API SDK。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/golangci/golangci-lint" target="_blank" rel="noopener">golangci-lint</a><p class="desc">快速的 Go linter 运行器。并行运行 linter、使用缓存、支持 <code>yaml</code> 配置、与主流 IDE 集成，并内置数十个 linter。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/segmentio/golines" target="_blank" rel="noopener">golines</a><p class="desc">自动缩短 Go 代码中过长行的格式化工具。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/shinagawa-web/gomarklint" target="_blank" rel="noopener">gomarklint</a><p class="desc">Markdown linter，内置 HTTP 链接校验，单一二进制，无需 Node.js。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/jfeliu007/goplantuml" target="_blank" rel="noopener">GoPlantUML</a><p class="desc">生成文本类 UML 类图的库与命令行工具，图中包含结构与接口信息及其相互关系。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/sqs/goreturns" target="_blank" rel="noopener">goreturns</a><p class="desc">为零值返回值补充 return 语句，使其与函数返回类型匹配。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/shurcooL/gostatus" target="_blank" rel="noopener">gostatus</a><p class="desc">命令行工具，显示包含 Go 包的仓库状态。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/surullabs/lint" target="_blank" rel="noopener">lint</a><p class="desc">把 linter 作为 go test 的一部分运行。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/z7zmey/php-parser" target="_blank" rel="noopener">php-parser</a><p class="desc">用 Go 编写的 PHP 解析器。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/mgechev/revive" target="_blank" rel="noopener">revive</a><p class="desc">约快 6 倍、更严格、可配置、可扩展且美观的 <code>golint</code> 直接替代品。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/dominikh/go-tools/tree/master/cmd/staticcheck" target="_blank" rel="noopener">staticcheck</a><p class="desc">staticcheck 是加强版的 <code>go vet</code>，会施加大量你可能习惯于在 C# 的 ReSharper 等工具中见到的静态分析检查。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/peczenyj/structalign" target="_blank" rel="noopener">structalign</a><p class="desc">展示结构体字段如何重排可节省更多内存，以 diff 形式输出而非直接改写文件。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/mainak55512/stto" target="_blank" rel="noopener">stto</a><p class="desc">用纯 Go 编写的轻量超快代码行统计器。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/Antonboom/testifylint" target="_blank" rel="noopener">testifylint</a><p class="desc">检查 <a href="https://github.com/stretchr/testify" target="_blank" rel="noopener">github.com/stretchr/testify</a> 使用情况的 linter。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/augmentable-dev/tickgit" target="_blank" rel="noopener">tickgit</a><p class="desc">命令行工具与 go 包，用于收集任意语言代码注释中的 TODO，并通过 <code>git blame</code> 定位作者。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/preslavmihaylov/todocheck" target="_blank" rel="noopener">todocheck</a><p class="desc">静态代码分析器，把代码中的 TODO 注释与问题跟踪器中的 issue 关联起来。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/mdempsky/unconvert" target="_blank" rel="noopener">unconvert</a><p class="desc">从 Go 源码中移除不必要的类型转换。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/sashamelentyev/usestdlibvars" target="_blank" rel="noopener">usestdlibvars</a><p class="desc">检测是否可使用 Go 标准库中已有变量/常量的 linter。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/daveshanley/vacuum" target="_blank" rel="noopener">vacuum</a><p class="desc">超快速的轻量 OpenAPI linter 与质量检查工具。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/mccoyst/validate" target="_blank" rel="noopener">validate</a><p class="desc">自动校验带标签的结构体字段。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/tomarrell/wrapcheck" target="_blank" rel="noopener">wrapcheck</a><p class="desc">检查来自外部包的错误是否被包装的 linter。</p></li>
+</ul>
+<div class="pager"><a href="zero-trust.html"><small>← 上一分类</small>零信任</a><a class="next" href="editor-plugins.html"><small>下一分类 →</small>编辑器插件</a></div>
+</main>
+
+<footer><div class="wrap foot-inner">
+<span>© 2026 Awesome Go 中文版</span>
+<a href="https://github.com/Geek0ne/Awesome-Go-CN" target="_blank" rel="noopener">仓库</a>
+<a href="https://github.com/avelino/awesome-go" target="_blank" rel="noopener">上游 awesome-go</a>
+<a href="https://github.com/Geek0ne/Awesome-Go-CN/blob/main/LICENSE" target="_blank" rel="noopener">MIT 许可</a>
+<span class="sp"></span>
+<span>内容译自 avelino/awesome-go，版权归原作者所有</span>
+</div></footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+ stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+</button>
+
+<script>
+(function(){
+  var nav=document.getElementById('nav');
+  var toTop=document.getElementById('toTop');
+  var onScroll=function(){
+    nav.classList.toggle('scrolled',window.scrollY>8);
+    toTop.classList.toggle('show',window.scrollY>700);
+  };
+  onScroll();addEventListener('scroll',onScroll,{passive:true});
+  toTop.addEventListener('click',function(){scrollTo({top:0,behavior:'smooth'});});
+
+  var btn=document.getElementById('themeBtn');
+  btn.addEventListener('click',function(){
+    var cur=document.documentElement.dataset.theme==='light'?'dark':'light';
+    document.documentElement.dataset.theme=cur;
+    try{localStorage.setItem('agc-theme',cur);}catch(e){}
+  });
+
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+  },{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+
+  /* 数字滚动：HTML 里已有真实值，JS 可用时才归零重播 */
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var nio=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(!e.isIntersecting)return;
+      var el=e.target,target=parseInt(el.dataset.count,10)||0,t0=null;
+      var step=function(ts){
+        if(!t0)t0=ts;
+        var p=Math.min((ts-t0)/1100,1),k=1-Math.pow(1-p,3);
+        el.textContent=Math.round(target*k).toLocaleString('en-US');
+        if(p<1)requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);nio.unobserve(el);
+    });
+  },{threshold:.6});
+  var nums=document.querySelectorAll('[data-count]');
+  if(reduce){nums.forEach(function(n){n.textContent=parseInt(n.dataset.count,10).toLocaleString('en-US');});}
+  else{nums.forEach(function(n){n.textContent='0';nio.observe(n);});}
+
+  /* 卡片鼠标跟随光晕 */
+  document.addEventListener('mousemove',function(e){
+    var card=e.target.closest('.card');
+    if(!card)return;
+    var r=card.getBoundingClientRect();
+    card.style.setProperty('--mx',(e.clientX-r.left)+'px');
+    card.style.setProperty('--my',(e.clientY-r.top)+'px');
+  },{passive:true});
+})();
+</script>
+</body>
+</html>

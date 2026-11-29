@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>序列化 - 21 个 Go 库与工具 | Awesome Go 中文版</title>
+<meta name="description" content="序列化分类收录 21 个条目，包括 bambam、bel、binstruct 等。内容来自 awesome-go 上游，已全部汉化并持续同步。">
+<meta name="keywords" content="序列化,Go,序列化库,Golang,中文,awesome-go">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="Geek0ne">
+<meta name="theme-color" content="#04090c">
+<link rel="canonical" href="https://geek0ne.github.io/Awesome-Go-CN/c/serialization.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Awesome Go 中文版">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="序列化 - 21 个 Go 库与工具 | Awesome Go 中文版">
+<meta property="og:description" content="序列化分类收录 21 个条目，包括 bambam、bel、binstruct 等。内容来自 awesome-go 上游，已全部汉化并持续同步。">
+<meta property="og:url" content="https://geek0ne.github.io/Awesome-Go-CN/c/serialization.html">
+<meta property="og:image" content="https://opengraph.githubassets.com/1/Geek0ne/Awesome-Go-CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="序列化 - 21 个 Go 库与工具 | Awesome Go 中文版">
+<meta name="twitter:description" content="序列化分类收录 21 个条目，包括 bambam、bel、binstruct 等。内容来自 awesome-go 上游，已全部汉化并持续同步。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2300d2f2'/%3E%3Ctext x='32' y='45' font-size='36' font-family='monospace' font-weight='bold' text-anchor='middle' fill='%23041a20'%3EG%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="../assets/style.css" as="style">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+(function(){var d=document.documentElement;d.classList.remove('no-js');
+try{d.dataset.theme=localStorage.getItem('agc-theme')||'dark';}catch(e){}})();
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "CollectionPage",
+   "name": "序列化 - Awesome Go 中文版",
+   "description": "序列化分类收录 21 个条目，包括 bambam、bel、binstruct 等。内容来自 awesome-go 上游，已全部汉化并持续同步。",
+   "url": "https://geek0ne.github.io/Awesome-Go-CN/c/serialization.html",
+   "inLanguage": "zh-CN",
+   "isPartOf": {
+    "@type": "WebSite",
+    "name": "Awesome Go 中文版",
+    "url": "https://geek0ne.github.io/Awesome-Go-CN"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "首页",
+     "item": "https://geek0ne.github.io/Awesome-Go-CN/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Awesome Go 中文版"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "序列化",
+     "item": "https://geek0ne.github.io/Awesome-Go-CN/c/serialization.html"
+    }
+   ]
+  },
+  {
+   "@type": "ItemList",
+   "name": "序列化 项目列表",
+   "numberOfItems": 21,
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "bambam",
+     "url": "https://github.com/glycerine/bambam"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "bel",
+     "url": "https://github.com/32leaves/bel"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "binstruct",
+     "url": "https://github.com/ghostiam/binstruct"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "cbor",
+     "url": "https://github.com/fxamacker/cbor"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "colfer",
+     "url": "https://github.com/pascaldekloe/colfer"
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "name": "csvutil",
+     "url": "https://github.com/jszwec/csvutil"
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "name": "elastic",
+     "url": "https://github.com/epiclabs-io/elastic"
+    },
+    {
+     "@type": "ListItem",
+     "position": 8,
+     "name": "fixedwidth",
+     "url": "https://github.com/huydang284/fixedwidth"
+    },
+    {
+     "@type": "ListItem",
+     "position": 9,
+     "name": "fwencoder",
+     "url": "https://github.com/o1egl/fwencoder"
+    },
+    {
+     "@type": "ListItem",
+     "position": 10,
+     "name": "go-capnproto",
+     "url": "https://github.com/glycerine/go-capnproto"
+    },
+    {
+     "@type": "ListItem",
+     "position": 11,
+     "name": "go-codec",
+     "url": "https://github.com/ugorji/go"
+    },
+    {
+     "@type": "ListItem",
+     "position": 12,
+     "name": "go-csvlib",
+     "url": "https://github.com/tiendc/go-csvlib"
+    },
+    {
+     "@type": "ListItem",
+     "position": 13,
+     "name": "goprotobuf",
+     "url": "https://github.com/golang/protobuf"
+    },
+    {
+     "@type": "ListItem",
+     "position": 14,
+     "name": "gotiny",
+     "url": "https://github.com/raszia/gotiny"
+    },
+    {
+     "@type": "ListItem",
+     "position": 15,
+     "name": "jsoniter",
+     "url": "https://github.com/json-iterator/go"
+    },
+    {
+     "@type": "ListItem",
+     "position": 16,
+     "name": "mus-go",
+     "url": "https://github.com/mus-format/mus-go"
+    },
+    {
+     "@type": "ListItem",
+     "position": 17,
+     "name": "php_session_decoder",
+     "url": "https://github.com/yvasiyarov/php_session_decoder"
+    },
+    {
+     "@type": "ListItem",
+     "position": 18,
+     "name": "pletter",
+     "url": "https://github.com/vimeda/pletter"
+    },
+    {
+     "@type": "ListItem",
+     "position": 19,
+     "name": "proto",
+     "url": "https://github.com/emicklei/proto"
+    },
+    {
+     "@type": "ListItem",
+     "position": 20,
+     "name": "structomap",
+     "url": "https://github.com/tuvistavie/structomap"
+    },
+    {
+     "@type": "ListItem",
+     "position": 21,
+     "name": "unitpacking",
+     "url": "https://github.com/recolude/unitpacking"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<div class="aurora" aria-hidden="true"></div>
+<div class="noise" aria-hidden="true"></div>
+
+<header class="nav" id="nav"><div class="wrap nav-inner">
+<a class="logo" href="../index.html">
+<span class="logo-mark">G</span><span class="logo-text">Awesome Go&nbsp;<b>中文版</b></span>
+</a>
+<nav class="links">
+<a href="../index.html" class="active">分类</a>
+<a href="../search.html">搜索</a>
+<a href="https://github.com/Geek0ne/Awesome-Go-CN" target="_blank" rel="noopener">GitHub</a>
+</nav>
+<button class="theme" id="themeBtn" aria-label="切换深浅色主题"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+</div></header>
+
+<main class="wrap">
+<div class="crumb"><a href="../index.html">首页</a><span class="sep">/</span>
+<span>Awesome Go 中文版</span><span class="sep">/</span>
+<span class="cur">序列化</span></div>
+<div class="page-head">
+<h1 class="title reveal"><span class="title-icon" style="--c:#c4b5fd" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8.5h13l-3.2-3.2M20 15.5H7l3.2 3.2"/></svg></span>序列化<span class="bar"></span></h1>
+<p class="subtitle reveal">序列化分类收录 21 个条目，包括 bambam、bel、binstruct 等。内容来自 awesome-go 上游，已全部汉化并持续同步。</p>
+</div>
+<div class="toolbar">共 21 个条目 · 更新于 2026-11-29</div>
+<ul class="items">
+<li class="reveal" style="--i:0"><a class="name" href="https://github.com/glycerine/bambam" target="_blank" rel="noopener">bambam</a><p class="desc">从 Go 生成 Cap'n Proto schema 的生成器。</p></li>
+<li class="reveal" style="--i:1"><a class="name" href="https://github.com/32leaves/bel" target="_blank" rel="noopener">bel</a><p class="desc">从 Go 结构体/接口生成 TypeScript 接口。对 JSON RPC 很有用。</p></li>
+<li class="reveal" style="--i:2"><a class="name" href="https://github.com/ghostiam/binstruct" target="_blank" rel="noopener">binstruct</a><p class="desc">Golang 二进制解码器，用于把数据映射进结构体。</p></li>
+<li class="reveal" style="--i:3"><a class="name" href="https://github.com/fxamacker/cbor" target="_blank" rel="noopener">cbor</a><p class="desc">小巧、安全、易用的 CBOR 编解码库。</p></li>
+<li class="reveal" style="--i:4"><a class="name" href="https://github.com/pascaldekloe/colfer" target="_blank" rel="noopener">colfer</a><p class="desc">Colfer 二进制格式的代码生成。</p></li>
+<li class="reveal" style="--i:5"><a class="name" href="https://github.com/jszwec/csvutil" target="_blank" rel="noopener">csvutil</a><p class="desc">高性能、惯用的 CSV 记录编解码，可直接映射为原生 Go 结构体。</p></li>
+<li class="reveal" style="--i:6"><a class="name" href="https://github.com/epiclabs-io/elastic" target="_blank" rel="noopener">elastic</a><p class="desc">在运行时跨不同类型转换切片、映射或任意其他未知值，无论类型如何。</p></li>
+<li class="reveal" style="--i:7"><a class="name" href="https://github.com/huydang284/fixedwidth" target="_blank" rel="noopener">fixedwidth</a><p class="desc">定宽文本格式化（支持 UTF-8）。</p></li>
+<li class="reveal" style="--i:8"><a class="name" href="https://github.com/o1egl/fwencoder" target="_blank" rel="noopener">fwencoder</a><p class="desc">面向 Go 的定宽文件解析器（编解码库）。</p></li>
+<li class="reveal" style="--i:9"><a class="name" href="https://github.com/glycerine/go-capnproto" target="_blank" rel="noopener">go-capnproto</a><p class="desc">Go 的 Cap'n Proto 库与解析器。</p></li>
+<li class="reveal" style="--i:10"><a class="name" href="https://github.com/ugorji/go" target="_blank" rel="noopener">go-codec</a><p class="desc">高性能、功能丰富、惯用的 msgpack、cbor 与 json 编解码及 RPC 库，支持基于运行时或代码生成。</p></li>
+<li class="reveal" style="--i:11"><a class="name" href="https://github.com/tiendc/go-csvlib" target="_blank" rel="noopener">go-csvlib</a><p class="desc">功能强大而精简的 CSV 序列化/反序列化库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/golang/protobuf" target="_blank" rel="noopener">goprotobuf</a><p class="desc">以库与协议编译器插件形式提供的 Google Protocol Buffers Go 支持。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/raszia/gotiny" target="_blank" rel="noopener">gotiny</a><p class="desc">高效的 Go 序列化库，gotiny 的速度接近那些代码生成型序列化库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/json-iterator/go" target="_blank" rel="noopener">jsoniter</a><p class="desc">高性能、100% 兼容的 <code>encoding/json</code> 直接替代品。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/mus-format/mus-go" target="_blank" rel="noopener">mus-go</a><p class="desc">Go 的 MUS 格式序列化器。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/yvasiyarov/php_session_decoder" target="_blank" rel="noopener">php_session_decoder</a><p class="desc">用于处理 PHP 会话格式及 PHP Serialize/Unserialize 函数的 GoLang 库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/vimeda/pletter" target="_blank" rel="noopener">pletter</a><p class="desc">为面向消息代理的 proto 消息提供标准封装方式。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/emicklei/proto" target="_blank" rel="noopener">proto</a><p class="desc">Google ProtocolBuffers .proto 文件的解析器与写入器。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/tuvistavie/structomap" target="_blank" rel="noopener">structomap</a><p class="desc">便于从静态结构动态生成映射的库。</p></li>
+<li class="reveal" style="--i:12"><a class="name" href="https://github.com/recolude/unitpacking" target="_blank" rel="noopener">unitpacking</a><p class="desc">把单位向量打包进尽可能少字节的库。</p></li>
+</ul>
+<div class="pager"><a href="security.html"><small>← 上一分类</small>安全</a><a class="next" href="server-applications.html"><small>下一分类 →</small>服务器应用</a></div>
+</main>
+
+<footer><div class="wrap foot-inner">
+<span>© 2026 Awesome Go 中文版</span>
+<a href="https://github.com/Geek0ne/Awesome-Go-CN" target="_blank" rel="noopener">仓库</a>
+<a href="https://github.com/avelino/awesome-go" target="_blank" rel="noopener">上游 awesome-go</a>
+<a href="https://github.com/Geek0ne/Awesome-Go-CN/blob/main/LICENSE" target="_blank" rel="noopener">MIT 许可</a>
+<span class="sp"></span>
+<span>内容译自 avelino/awesome-go，版权归原作者所有</span>
+</div></footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+ stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+</button>
+
+<script>
+(function(){
+  var nav=document.getElementById('nav');
+  var toTop=document.getElementById('toTop');
+  var onScroll=function(){
+    nav.classList.toggle('scrolled',window.scrollY>8);
+    toTop.classList.toggle('show',window.scrollY>700);
+  };
+  onScroll();addEventListener('scroll',onScroll,{passive:true});
+  toTop.addEventListener('click',function(){scrollTo({top:0,behavior:'smooth'});});
+
+  var btn=document.getElementById('themeBtn');
+  btn.addEventListener('click',function(){
+    var cur=document.documentElement.dataset.theme==='light'?'dark':'light';
+    document.documentElement.dataset.theme=cur;
+    try{localStorage.setItem('agc-theme',cur);}catch(e){}
+  });
+
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+  },{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+
+  /* 数字滚动：HTML 里已有真实值，JS 可用时才归零重播 */
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var nio=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(!e.isIntersecting)return;
+      var el=e.target,target=parseInt(el.dataset.count,10)||0,t0=null;
+      var step=function(ts){
+        if(!t0)t0=ts;
+        var p=Math.min((ts-t0)/1100,1),k=1-Math.pow(1-p,3);
+        el.textContent=Math.round(target*k).toLocaleString('en-US');
+        if(p<1)requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);nio.unobserve(el);
+    });
+  },{threshold:.6});
+  var nums=document.querySelectorAll('[data-count]');
+  if(reduce){nums.forEach(function(n){n.textContent=parseInt(n.dataset.count,10).toLocaleString('en-US');});}
+  else{nums.forEach(function(n){n.textContent='0';nio.observe(n);});}
+
+  /* 卡片鼠标跟随光晕 */
+  document.addEventListener('mousemove',function(e){
+    var card=e.target.closest('.card');
+    if(!card)return;
+    var r=card.getBoundingClientRect();
+    card.style.setProperty('--mx',(e.clientX-r.left)+'px');
+    card.style.setProperty('--my',(e.clientY-r.top)+'px');
+  },{passive:true});
+})();
+</script>
+</body>
+</html>
