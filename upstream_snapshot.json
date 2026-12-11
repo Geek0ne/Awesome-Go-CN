@@ -1327,6 +1327,10 @@
   "name": "drone",
   "desc": "Drone is a Continuous Integration platform built on Docker, written in Go."
  },
+ "https://github.com/fini-net/gh-observer": {
+  "name": "gh-observer",
+  "desc": "Terminal watcher for GitHub PR checks and Actions runs that shows queue latency, runtimes, and ETAs from job history."
+ },
  "https://github.com/gha-common/go-beautiful-html-coverage": {
   "name": "go-beautiful-html-coverage",
   "desc": "A GitHub Action to track code coverage in your pull requests, with a beautiful HTML preview, for free."
@@ -2274,6 +2278,10 @@
  "https://github.com/HDT3213/rdb": {
   "name": "rdb",
   "desc": "Redis RDB file parser for secondary development and memory analysis."
+ },
+ "https://github.com/mgtv-tech/redis-GunYu": {
+  "name": "redis-GunYu",
+  "desc": "Redis data management tool for real-time synchronization, migration, backup, and RDB parsing/restore with cluster and bidirectional sync support."
  },
  "https://github.com/andizzle/rwdb": {
   "name": "rwdb",
@@ -3431,6 +3439,10 @@
   "name": "go-gtfs",
   "desc": "Load gtfs files in go."
  },
+ "https://github.com/Sriram-PR/go-ignore": {
+  "name": "go-ignore",
+  "desc": "Match paths against .gitignore rules and walk a tree the way git does, checked against git check-ignore."
+ },
  "https://github.com/SebastiaanKlippert/go-wkhtmltopdf": {
   "name": "go-wkhtmltopdf",
   "desc": "A package to convert an HTML template to a PDF file."
@@ -3787,6 +3799,10 @@
   "name": "g3n",
   "desc": "Go 3D Game Engine."
  },
+ "https://github.com/gravitton/geometry": {
+  "name": "geometry",
+  "desc": "Generic, cross-platform deterministic 2D geometry: shapes, paths, collisions and raycasts."
+ },
  "https://github.com/beefsack/go-astar": {
   "name": "go-astar",
   "desc": "Go implementation of the A\\* path finding algorithm."
@@ -3794,6 +3810,10 @@
  "https://github.com/veandco/go-sdl2": {
   "name": "go-sdl2",
   "desc": "Go bindings for the [Simple DirectMedia Layer](https://www.libsdl.org/)."
+ },
+ "https://github.com/Zyko0/go-sdl3": {
+  "name": "go-sdl3",
+  "desc": "Go bindings for [SDL3](https://www.libsdl.org/)."
  },
  "https://github.com/ungerik/go3d": {
   "name": "go3d",
@@ -3811,17 +3831,21 @@
   "name": "GOKe",
   "desc": "Data-Oriented (DOD), archetype-based ECS engine utilizing an L1 cache-aligned chunked SoA layout for predictable, stepless memory growth and zero-allocation execution paths."
  },
- "https://github.com/xtaci/gonet": {
-  "name": "gonet",
-  "desc": "Game server skeleton implemented with golang."
- },
  "https://github.com/xiaonanln/goworld": {
   "name": "goworld",
   "desc": "Scalable game server engine, featuring space-entity framework and hot-swapping."
  },
+ "https://github.com/gravitton/grid": {
+  "name": "gravitton/grid",
+  "desc": "Generic 2D grids: rectangular, isometric and hexagonal, with sight and pathfinding."
+ },
  "https://github.com/s0rg/grid": {
   "name": "grid",
   "desc": "Generic 2D grid with ray-casting, shadow-casting and path finding."
+ },
+ "https://github.com/gravitton/hexagon": {
+  "name": "hexagon",
+  "desc": "Hexagonal grid math: coordinates, ranges, lines and field of view."
  },
  "https://github.com/name5566/leaf": {
   "name": "Leaf",
@@ -4310,6 +4334,10 @@
  "https://github.com/dtylman/gowd": {
   "name": "gowd",
   "desc": "Rapid and simple desktop UI development with GO, HTML, CSS and NW.js. Cross platform."
+ },
+ "https://github.com/amken3d/immygo": {
+  "name": "ImmyGo",
+  "desc": "Declarative GUI framework built on Gio, for desktop apps and the web as WebAssembly."
  },
  "https://github.com/CzaxStudio/proton": {
   "name": "proton",
@@ -7591,7 +7619,7 @@
   "name": "veil",
   "desc": "Local HTTPS proxy that hides API credentials from AI coding agents. OS keychain integration, format-aware placeholders, SQLite audit log."
  },
- "https://github.com/kanywst/y509": {
+ "https://github.com/dyokto/y509": {
   "name": "y509",
   "desc": "TUI for X.509 certificate chains that reports whether a chain verifies and, separately, whether a server served it correctly."
  },
@@ -7679,6 +7707,10 @@
   "name": "unitpacking",
   "desc": "Library to pack unit vectors into as fewest bytes as possible."
  },
+ "https://github.com/capricont/aastro": {
+  "name": "aastro",
+  "desc": "Lightweight extendable API Gateway with parallel fan-out, flexible aggregation, and zero configuration magic."
+ },
  "https://github.com/xyproto/algernon": {
   "name": "algernon",
   "desc": "HTTP/2 web server with built-in support for Lua, Markdown, GCSS and Amber."
@@ -7762,10 +7794,6 @@
  "https://github.com/sun-praise/hugo-admin": {
   "name": "Hugo Admin",
   "desc": "Self-hosted web admin interface for Hugo static sites with a Markdown editor, dev-server control, full-text search, theme management and gRPC-based plugins."
- },
- "https://github.com/starwalkn/kono": {
-  "name": "Kono",
-  "desc": "lightweight extendable API Gateway in Go - parallel fan-out, flexible aggregation, and zero configuration magic."
  },
  "https://github.com/rekby/lets-proxy2": {
   "name": "lets-proxy2",
@@ -8682,6 +8710,10 @@
  "https://github.com/yourbasic/radix": {
   "name": "radix",
   "desc": "Fast string sorting algorithm."
+ },
+ "https://github.com/dcadolph/slop-chop": {
+  "name": "slop-chop",
+  "desc": "Deterministic linter that flags and strips AI writing tells such as em dashes, stock phrases, and filler words."
  },
  "https://github.com/Dynom/TySug": {
   "name": "TySug",
@@ -9647,6 +9679,10 @@
   "name": "minquery",
   "desc": "MongoDB / mgo.v2 query that supports efficient pagination (cursors to continue listing documents where we left off)."
  },
+ "https://github.com/olgasafonova/miro-cli": {
+  "name": "miro-cli",
+  "desc": "CLI for the Miro REST API with JSON output, dry-run mode, and a local SQLite mirror for offline board search."
+ },
  "https://github.com/StabbyCutyou/moldova": {
   "name": "moldova",
   "desc": "Utility for generating random data based on an input template."
@@ -10299,6 +10335,10 @@
   "name": "iWF",
   "desc": "iWF is an all-in-one platform for developing long-running business processes. It offers a convenient abstraction for utilizing databases, ElasticSearch, message queues, durable timers, and more, with a clean, simple, and user-friendly interface."
  },
+ "https://github.com/lemmego/lemmego": {
+  "name": "Lemmego",
+  "desc": "Full-stack web framework with router, ORM, migrations, auth, queues, mail and Inertia support."
+ },
  "https://github.com/jvcoutinho/lit": {
   "name": "Lit",
   "desc": "Highly performant declarative web framework for Golang, aiming for simplicity and quality of life."
@@ -10382,6 +10422,14 @@
  "https://github.com/github/go-fault": {
   "name": "go-fault",
   "desc": "Fault injection middleware for Go."
+ },
+ "https://github.com/AliRizaAynaci/gorl": {
+  "name": "gorl",
+  "desc": "Modular rate limiter with in-memory and atomic Redis Lua backends, four algorithms, and HTTP/Gin/Fiber/Echo middleware."
+ },
+ "https://github.com/makennsky/kazrl": {
+  "name": "kazrl",
+  "desc": "Zero-dependency rate limiter with token bucket, leaky bucket and sliding window algorithms, middleware for net/http, Chi, Gin, Echo and Fiber, and an optional Redis backend."
  },
  "https://github.com/ulule/limiter": {
   "name": "Limiter",
@@ -11455,6 +11503,10 @@
   "name": "sg",
   "desc": "Benchmarks a set of HTTP endpoints (like ab), with possibility to use the response code and data between each call for specific server stress based on its previous response."
  },
+ "https://github.com/pradyb/sgh-cli": {
+  "name": "sgh-cli",
+  "desc": "CLI for bulk GitHub operations (branches, tags, pull requests, workflow runs, branch protection) across an entire organization."
+ },
  "https://github.com/go-sigma/sigma": {
   "name": "sigma",
   "desc": "OCI-native container image registry, support OCI-native artifact, scan artifact, image build etc."
@@ -11770,6 +11822,10 @@
  "https://github.com/fogleman/nes": {
   "name": "nes",
   "desc": "Nintendo Entertainment System (NES) emulator written in Go."
+ },
+ "https://github.com/heymaikol/network-doctor": {
+  "name": "network-doctor",
+  "desc": "Cross-platform terminal application for diagnosing DNS, TCP, TLS, HTTP, proxy, and path-MTU failures."
  },
  "https://github.com/onllm-dev/onWatch": {
   "name": "onWatch",
@@ -12742,6 +12798,10 @@
  "https://www.freecodecamp.org/news/golang-tutorial-list-free-courses-learn-go-programming-language/": {
   "name": "Golang Tutorial Guide",
   "desc": "A List of Free Courses to Learn the Go Programming Language."
+ },
+ "https://academy.vivasoftltd.com/en/course-overview/golang-bootcamp": {
+  "name": "golang-bootcamp",
+  "desc": "Free, self-paced Go course in English with practice problems and a REST API project."
  },
  "https://github.com/SimonWaldherr/golang-examples": {
   "name": "golang-examples",
