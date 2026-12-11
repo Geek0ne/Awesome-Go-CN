@@ -10,6 +10,11 @@ README_CN.md
 __pycache__/
 *.pyc
 
+# 单次同步的报告与草稿（由脚本现场生成，不入库）
+sync_result.json
+report.txt
+new_entries_zh.json
+
 # 静态站点构建产物（发布到 gh-pages 分支，main 不跟踪）
 site/
 
