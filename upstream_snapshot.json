@@ -8007,6 +8007,10 @@
   "name": "assert",
   "desc": "Basic Assertion Library used along side native go testing, with building blocks for custom assertions."
  },
+ "https://github.com/nao1215/atago": {
+  "name": "atago",
+  "desc": "Test CLI behavior from YAML specs: exit codes, output, generated files, snapshots, and interactive terminals (PTY/TUI)."
+ },
  "https://github.com/Nikita-Filonov/axiom": {
   "name": "axiom",
   "desc": "Composable Go test framework with fixtures, hooks, retries, metadata, plugins, and parallel execution."
@@ -10866,6 +10870,10 @@
  "https://github.com/surullabs/lint": {
   "name": "lint",
   "desc": "Run linters as part of go test."
+ },
+ "https://github.com/alibaba/open-code-review": {
+  "name": "open-code-review",
+  "desc": "AI-powered code review CLI that reads Git diffs and generates structured review comments with line-level precision via LLM agents."
  },
  "https://github.com/z7zmey/php-parser": {
   "name": "php-parser",

@@ -3127,5 +3127,7 @@
  "https://github.com/makennsky/kazrl": "零依赖限流器，内置令牌桶、漏桶与滑动窗口算法，提供 net/http、Chi、Gin、Echo、Fiber 中间件，可选 Redis 后端。",
  "https://github.com/mgtv-tech/redis-GunYu": "Redis 数据管理工具，支持实时同步、迁移、备份与 RDB 解析恢复，兼容集群部署与双向同步。",
  "https://github.com/olgasafonova/miro-cli": "Miro REST API 的命令行客户端，支持 JSON 输出与预演模式，并通过本地 SQLite 镜像实现离线看板检索。",
- "https://github.com/pradyb/sgh-cli": "命令行工具，可在整个 GitHub 组织范围内批量操作分支、标签、拉取请求、工作流运行与分支保护。"
+ "https://github.com/pradyb/sgh-cli": "命令行工具，可在整个 GitHub 组织范围内批量操作分支、标签、拉取请求、工作流运行与分支保护。",
+ "https://github.com/nao1215/atago": "用 YAML 规格测试 CLI 行为：退出码、输出、生成的文件、快照以及交互式终端（PTY/TUI）。",
+ "https://github.com/alibaba/open-code-review": "基于 AI 的代码评审 CLI，读取 Git diff 并借助 LLM Agent 生成行级精确的结构化评审意见。"
 }

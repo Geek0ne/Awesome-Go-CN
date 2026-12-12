@@ -2828,6 +2828,7 @@ _用于测试代码库与生成测试数据的库。_
 - [arch-go](https://github.com/arch-go/arch-go) - 面向 Go 项目的架构测试工具。
 - [assay](https://github.com/tushariitr-19/assay) - 与框架无关的求值库，用于测试 Go 智能体与 MCP 服务器，具备确定性检查、CI 就绪的退出码，以及零代码的 YAML 测试。
 - [assert](https://github.com/go-playground/assert) - 与 Go 原生 testing 搭配使用的基础断言库，并提供构建自定义断言的积木块。
+- [atago](https://github.com/nao1215/atago) - 用 YAML 规格测试 CLI 行为：退出码、输出、生成的文件、快照以及交互式终端（PTY/TUI）。
 - [axiom](https://github.com/Nikita-Filonov/axiom) - 可组合的 Go 测试框架，具备 fixtures、钩子、重试、元数据、插件与并行执行。
 - [baloo](https://github.com/h2non/baloo) - 让表达力强、用途广泛的端到端 HTTP API 测试变得轻松。
 - [be](https://github.com/carlmjohnson/be) - 极简的泛型测试断言库。
@@ -3720,6 +3721,7 @@ _源代码分析工具，也称静态应用安全测试（SAST）工具。_
 - [goreturns](https://github.com/sqs/goreturns) - 为零值返回值补充 return 语句，使其与函数返回类型匹配。
 - [gostatus](https://github.com/shurcooL/gostatus) - 命令行工具，显示包含 Go 包的仓库状态。
 - [lint](https://github.com/surullabs/lint) - 把 linter 作为 go test 的一部分运行。
+- [open-code-review](https://github.com/alibaba/open-code-review) - 基于 AI 的代码评审 CLI，读取 Git diff 并借助 LLM Agent 生成行级精确的结构化评审意见。
 - [php-parser](https://github.com/z7zmey/php-parser) - 用 Go 编写的 PHP 解析器。
 - [revive](https://github.com/mgechev/revive) 约快 6 倍、更严格、可配置、可扩展且美观的 `golint` 直接替代品。
 - [staticcheck](https://github.com/dominikh/go-tools/tree/master/cmd/staticcheck) - staticcheck 是加强版的 `go vet`，会施加大量你可能习惯于在 C# 的 ReSharper 等工具中见到的静态分析检查。
