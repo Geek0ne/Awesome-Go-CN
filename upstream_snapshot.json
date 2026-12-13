@@ -587,10 +587,6 @@
   "name": "gilbert",
   "desc": "Build system and task runner for Go projects."
  },
- "https://github.com/kcmvp/gob": {
-  "name": "gob",
-  "desc": "[Gradle](https://docs.gradle.org/)/[Maven](https://maven.apache.org/) like build tool for Go projects."
- },
  "https://github.com/goyek/goyek": {
   "name": "goyek",
   "desc": "Create build pipelines in Go."
@@ -6603,6 +6599,10 @@
   "name": "macwifi",
   "desc": "Wi-Fi scanning and Keychain password retrieval for macOS 13+."
  },
+ "https://github.com/null-enjoyer/maws": {
+  "name": "maws",
+  "desc": "High-performance, low-memory WebSockets in pure Go, with native epoll support, net/http integration and permessage-deflate."
+ },
  "https://github.com/hashicorp/mdns": {
   "name": "mdns",
   "desc": "Simple mDNS (Multicast DNS) client/server library in Golang."
@@ -7842,6 +7842,10 @@
  "https://github.com/spiral/roadrunner": {
   "name": "RoadRunner",
   "desc": "High-performance PHP application server, load-balancer and process manager."
+ },
+ "https://github.com/afreidah/s3-orchestrator": {
+  "name": "s3-orchestrator",
+  "desc": "Storage orchestration layer that places, replicates and moves data across S3-compatible providers behind one S3 endpoint, with read failover, per-provider quotas, and optional compression and encryption."
  },
  "https://github.com/drakkan/sftpgo": {
   "name": "SFTPGo",
@@ -10719,6 +10723,10 @@
   "name": "go-taskflow",
   "desc": "A taskflow-like General-purpose Task-parallel Programming Framework with integrated visualizer and profiler."
  },
+ "https://github.com/Azure/go-workflow": {
+  "name": "go-workflow",
+  "desc": "Library to organize steps with dependencies into a DAG and run them concurrently, with per-step retry, timeout and callbacks."
+ },
  "https://github.com/RealZimboGuy/gopherflow": {
   "name": "GopherFlow",
   "desc": "Durable workflow engine with a built-in web console, backed by Postgres, MySQL or SQLite."
@@ -11210,10 +11218,6 @@
  "https://github.com/ozankasikci/dockerfile-generator": {
   "name": "Dockerfile-Generator",
   "desc": "A go library and an executable that produces valid Dockerfiles using various input channels."
- },
- "https://github.com/benzjeremy/docklite": {
-  "name": "docklite",
-  "desc": "Lightweight Portainer alternative for Docker container management with real-time SSE metrics."
  },
  "https://github.com/liudng/dogo": {
   "name": "dogo",
@@ -11895,10 +11899,6 @@
   "name": "sonic",
   "desc": "Sonic is a Go Blogging Platform. Simple and Powerful."
  },
- "https://github.com/benzjeremy/spotify-screensaver": {
-  "name": "spotify-screensaver",
-  "desc": "Desktop screensaver for Spotify with digital OLED clock, canvas audio visualizer, and MPRIS controls."
- },
  "https://github.com/pressly/sup": {
   "name": "Stack Up",
   "desc": "Stack Up, a super simple deployment tool - just Unix - think of it like 'make' for a network of servers."
@@ -11930,10 +11930,6 @@
  "https://tsuru.io/": {
   "name": "tsuru",
   "desc": "Extensible and open source Platform as a Service software."
- },
- "https://github.com/benzjeremy/untis-go": {
-  "name": "untis-go",
-  "desc": "Fast, native WebUntis desktop client for students and teachers. Sidebar navigation, timetables, homework, absences & messages. AES-256-GCM encrypted credentials, SQLite cache-first, random port security."
  },
  "https://github.com/lingrino/vaku": {
   "name": "vaku",

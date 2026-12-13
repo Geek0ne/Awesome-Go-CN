@@ -133,7 +133,6 @@
  "https://github.com/GuilhermeCaruso/anko": "支持多种编程语言的简易应用监听器。",
  "https://github.com/maxclaus/gaper": "当 Go 项目崩溃或被监听的文件发生变化时，自动构建并重启项目。",
  "https://go-gilbert.github.io": "面向 Go 项目的构建系统与任务运行器。",
- "https://github.com/kcmvp/gob": "类 [Gradle](https://docs.gradle.org/)/[Maven](https://maven.apache.org/) 的 Go 项目构建工具。",
  "https://github.com/goyek/goyek": "用 Go 创建构建流水线。",
  "https://github.com/magefile/mage": "Mage 是使用 Go 实现的类 make/rake 构建工具。",
  "https://github.com/tockins/realize": "用 Go 构建带文件监听与热重载的系统。可自定义路径，运行、构建并监听文件变化。",
@@ -2692,7 +2691,6 @@
  "https://github.com/x1unix/docker-go-mingw": "使用 MinGW 工具链为 Windows 构建 Go 二进制的 Docker 镜像。",
  "https://github.com/offen/docker-volume-backup": "把 Docker 卷备份到本地，或任意 S3、WebDAV、Azure Blob Storage、Dropbox 或兼容 SSH 的存储。",
  "https://github.com/ozankasikci/dockerfile-generator": "一个 Go 库与可执行程序，可通过多种输入通道生成合法的 Dockerfile。",
- "https://github.com/benzjeremy/docklite": "轻量 Portainer 替代方案，用于 Docker 容器管理，带实时 SSE 指标。",
  "https://github.com/liudng/dogo": "监控源文件变更并自动编译运行（重启）。",
  "https://github.com/appleboy/drone-jenkins": "通过 binary、docker 或 Drone CI 触发下游 Jenkins 作业。",
  "https://github.com/appleboy/drone-scp": "通过 binary、docker 或 Drone CI 经 SSH 复制文件与产物。",
@@ -2851,7 +2849,6 @@
  "https://github.com/msoap/shell2http": "通过 HTTP 服务器执行 shell 命令（用于原型验证或远程控制）。",
  "https://github.com/lucasgomide/snitch": "当有人通过 Tsuru 部署了应用时，轻松通知你的团队与众多工具。",
  "https://github.com/go-sonic/sonic": "Sonic 是一个 Go 博客平台。简单而强大。",
- "https://github.com/benzjeremy/spotify-screensaver": "面向 Spotify 的桌面屏保，带数字 OLED 时钟、canvas 音频可视化与 MPRIS 控制。",
  "https://github.com/pressly/sup": "Stack Up，一个超级简单的部署工具 —— 纯 Unix —— 把它想成服务器网络里的「make」。",
  "https://github.com/marwanhawari/stew": "面向已编译二进制的独立包管理器。",
  "https://syncthing.net/": "开放、去中心化的文件同步工具与协议。",
@@ -2862,7 +2859,6 @@
  "https://tsuru.io/": "可扩展的开源平台即服务（PaaS）软件。",
  "https://github.com/lingrino/vaku": "面向 Vault 中基于文件夹的函数（如复制、移动、搜索）的 CLI 与 API。",
  "https://github.com/VerizonDigital/vflow": "高性能、可扩展且可靠的 IPFIX、sFlow 与 Netflow 采集器。",
- "https://github.com/benzjeremy/untis-go": "面向师生的高速原生 WebUntis 桌面客户端。侧边栏导航、课程表、作业、缺勤与消息。凭据经 AES-256-GCM 加密，SQLite 缓存优先，随机端口保障安全。",
  "https://waveterm.dev": "Wave 是开源、AI 原生的终端，为无缝开发者工作流而打造，具备内联渲染、现代化 UI 与持久化会话。",
  "https://github.com/wellington/wellington": "Sass 项目管理工具，以 sprite 函数（类似 Compass）扩展该语言。",
  "https://github.com/get-woke/woke": "检测源码中的非包容性（non-inclusive）语言。",
@@ -3129,5 +3125,8 @@
  "https://github.com/olgasafonova/miro-cli": "Miro REST API 的命令行客户端，支持 JSON 输出与预演模式，并通过本地 SQLite 镜像实现离线看板检索。",
  "https://github.com/pradyb/sgh-cli": "命令行工具，可在整个 GitHub 组织范围内批量操作分支、标签、拉取请求、工作流运行与分支保护。",
  "https://github.com/nao1215/atago": "用 YAML 规格测试 CLI 行为：退出码、输出、生成的文件、快照以及交互式终端（PTY/TUI）。",
- "https://github.com/alibaba/open-code-review": "基于 AI 的代码评审 CLI，读取 Git diff 并借助 LLM Agent 生成行级精确的结构化评审意见。"
+ "https://github.com/alibaba/open-code-review": "基于 AI 的代码评审 CLI，读取 Git diff 并借助 LLM Agent 生成行级精确的结构化评审意见。",
+ "https://github.com/Azure/go-workflow": "将带依赖关系的步骤组织成 DAG 并并发执行的库，支持单步重试、超时与回调。",
+ "https://github.com/afreidah/s3-orchestrator": "存储编排层，在统一 S3 端点背后跨多个兼容 S3 的服务商放置、复制与迁移数据，支持读故障转移、按服务商配额，以及可选的压缩与加密。",
+ "https://github.com/null-enjoyer/maws": "纯 Go 实现的高性能、低内存 WebSocket，原生支持 epoll，可与 net/http 集成，并支持 permessage-deflate。"
 }

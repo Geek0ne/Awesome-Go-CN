@@ -404,7 +404,6 @@ _有助于构建自动化的库与工具。_
 - [anko](https://github.com/GuilhermeCaruso/anko) - 支持多种编程语言的简易应用监听器。
 - [gaper](https://github.com/maxclaus/gaper) - 当 Go 项目崩溃或被监听的文件发生变化时，自动构建并重启项目。
 - [gilbert](https://go-gilbert.github.io) - 面向 Go 项目的构建系统与任务运行器。
-- [gob](https://github.com/kcmvp/gob) - 类 [Gradle](https://docs.gradle.org/)/[Maven](https://maven.apache.org/) 的 Go 项目构建工具。
 - [goyek](https://github.com/goyek/goyek) - 用 Go 创建构建流水线。
 - [grog](https://github.com/chrismatix/grog) - 语言无关的 monorepo 构建工具，支持缓存与并行执行。
 - [mage](https://github.com/magefile/mage) - Mage 是使用 Go 实现的类 make/rake 构建工具。
@@ -2361,6 +2360,7 @@ _用于处理网络各层的库。_
 - [linkio](https://github.com/ian-kent/linkio) - 面向 Reader/Writer 接口的网络链路速度模拟。
 - [llb](https://github.com/kirillDanshin/llb) - 这是一个非常简单但迅捷的代理服务器后端。可用于零内存分配、快速响应地重定向到预定义域名。
 - [macwifi](https://github.com/jaisonerick/macwifi) - 面向 macOS 13+ 的 Wi-Fi 扫描与钥匙串密码获取。
+- [maws](https://github.com/null-enjoyer/maws) - 纯 Go 实现的高性能、低内存 WebSocket，原生支持 epoll，可与 net/http 集成，并支持 permessage-deflate。
 - [mdns](https://github.com/hashicorp/mdns) - Golang 中简单的 mDNS（组播 DNS）客户端/服务器库。
 - [mqttPaho](https://eclipse.org/paho/clients/golang/) - Paho Go 客户端提供 MQTT 客户端库，可通过 TCP、TLS 或 WebSocket 连接 MQTT broker。
 - [natiu-mqtt](https://github.com/soypat/natiu-mqtt) - 极简、零分配、低层次的 MQTT 实现，非常适合嵌入式系统。
@@ -2760,6 +2760,7 @@ _用于二进制序列化的库与工具。_
 - [relay](https://github.com/valtors/relay) - 为 AI 智能体提供 40+ 工具的 MCP 服务器。涵盖文件操作、网页搜索、截图、多智能体协作。单一 Go 二进制。
 - [riemann-relay](https://github.com/blind-oracle/riemann-relay) - 用于负载均衡 Riemann 事件并/或将其转换为 Carbon 的中继。
 - [RoadRunner](https://github.com/spiral/roadrunner) - 高性能 PHP 应用服务器、负载均衡器与进程管理器。
+- [s3-orchestrator](https://github.com/afreidah/s3-orchestrator) - 存储编排层，在统一 S3 端点背后跨多个兼容 S3 的服务商放置、复制与迁移数据，支持读故障转移、按服务商配额，以及可选的压缩与加密。
 - [SFTPGo](https://github.com/drakkan/sftpgo) - 功能完备、高度可配置的 SFTP 服务器，可选支持 FTP/S 与 WebDAV。既可提供本地文件系统，也可对接 S3 与 Google Cloud Storage 等云存储后端。
 - [simpleconf](https://github.com/shaunlee/simpleconf) - 配置服务器，保存一份 JSON 文档，通过 HTTP 与 TCP 按键路径读写，可选 Raft 集群。
 - [Trickster](https://github.com/tricksterproxy/trickster) - HTTP 反向代理缓存与时序加速器。
@@ -3663,6 +3664,7 @@ _用于创建工作流的库。_
 - [Flowbaker](https://github.com/flowbaker/flowbaker) - 自托管执行引擎，用于构建、连接并自动化无代码工作流。
 - [go-dag](https://github.com/rhosocial/go-dag) - 用 Go 开发的框架，管理由有向无环图描述的工作流执行。
 - [go-taskflow](https://github.com/noneback/go-taskflow) - 类 taskflow 的通用任务并行编程框架，集成可视化工具与性能剖析器。
+- [go-workflow](https://github.com/Azure/go-workflow) - 将带依赖关系的步骤组织成 DAG 并并发执行的库，支持单步重试、超时与回调。
 - [GopherFlow](https://github.com/RealZimboGuy/gopherflow) - 持久化工作流引擎，内置 Web 控制台，由 Postgres、MySQL 或 SQLite 支撑。
 - [workflow](https://github.com/luno/workflow) - 技术栈无关的事件驱动工作流框架。
 
@@ -3839,7 +3841,6 @@ _使用 Go 编写的软件。_
 - [docker-go-mingw](https://github.com/x1unix/docker-go-mingw) - 使用 MinGW 工具链为 Windows 构建 Go 二进制的 Docker 镜像。
 - [docker-volume-backup](https://github.com/offen/docker-volume-backup) - 把 Docker 卷备份到本地，或任意 S3、WebDAV、Azure Blob Storage、Dropbox 或兼容 SSH 的存储。
 - [Dockerfile-Generator](https://github.com/ozankasikci/dockerfile-generator) - 一个 Go 库与可执行程序，可通过多种输入通道生成合法的 Dockerfile。
-- [docklite](https://github.com/benzjeremy/docklite) - 轻量 Portainer 替代方案，用于 Docker 容器管理，带实时 SSE 指标。
 - [dogo](https://github.com/liudng/dogo) - 监控源文件变更并自动编译运行（重启）。
 - [drone-jenkins](https://github.com/appleboy/drone-jenkins) - 通过 binary、docker 或 Drone CI 触发下游 Jenkins 作业。
 - [drone-scp](https://github.com/appleboy/drone-scp) - 通过 binary、docker 或 Drone CI 经 SSH 复制文件与产物。
@@ -4016,7 +4017,6 @@ _使用 Go 编写的软件。_
 - [SiteBrush](https://github.com/matveynator/sitebrush) - 保留现有网站、告别 WordPress：无需重构设计即可把网站转换为可编辑的静态 HTML。
 - [Snitch](https://github.com/lucasgomide/snitch) - 当有人通过 Tsuru 部署了应用时，轻松通知你的团队与众多工具。
 - [sonic](https://github.com/go-sonic/sonic) - Sonic 是一个 Go 博客平台。简单而强大。
-- [spotify-screensaver](https://github.com/benzjeremy/spotify-screensaver) - 面向 Spotify 的桌面屏保，带数字 OLED 时钟、canvas 音频可视化与 MPRIS 控制。
 - [Stack Up](https://github.com/pressly/sup) - Stack Up，一个超级简单的部署工具 —— 纯 Unix —— 把它想成服务器网络里的「make」。
 - [stew](https://github.com/marwanhawari/stew) - 面向已编译二进制的独立包管理器。
 - [syncthing](https://syncthing.net/) - 开放、去中心化的文件同步工具与协议。
@@ -4025,7 +4025,6 @@ _使用 Go 编写的软件。_
 - [tldx](https://github.com/brandonyoungdev/tldx) - 基于 RDAP、DNS 与 WHOIS 回退的批量域名可用性检查器，支持关键词排列组合生成。
 - [toxiproxy](https://github.com/shopify/toxiproxy) - 用于模拟网络与系统条件以进行自动化测试的代理。
 - [tsuru](https://tsuru.io/) - 可扩展的开源平台即服务（PaaS）软件。
-- [untis-go](https://github.com/benzjeremy/untis-go) - 面向师生的高速原生 WebUntis 桌面客户端。侧边栏导航、课程表、作业、缺勤与消息。凭据经 AES-256-GCM 加密，SQLite 缓存优先，随机端口保障安全。
 - [vaku](https://github.com/lingrino/vaku) - 面向 Vault 中基于文件夹的函数（如复制、移动、搜索）的 CLI 与 API。
 - [vFlow](https://github.com/VerizonDigital/vflow) - 高性能、可扩展且可靠的 IPFIX、sFlow 与 Netflow 采集器。
 - [Wave Terminal](https://waveterm.dev) - Wave 是开源、AI 原生的终端，为无缝开发者工作流而打造，具备内联渲染、现代化 UI 与持久化会话。
