@@ -2337,6 +2337,7 @@ _用于处理网络各层的库。_
 - [go-multiproxy](https://github.com/presbrey/go-multiproxy) - 通过代理池发起 HTTP 请求的库，提供容错、负载均衡、自动重试、Cookie 管理等能力，可作为 http.Get/Post 的替代或 http.Client RoundTripper 直接替换。
 - [go-pcaplite](https://github.com/alexcfv/go-pcaplite) - 轻量级实时抓包库，支持提取 HTTPS SNI。
 - [go-powerdns](https://github.com/joeig/go-powerdns) - Golang 的 PowerDNS API 绑定。
+- [go-routeros](https://github.com/Cepat-Kilat-Teknologi/go-routeros) - MikroTik RouterOS REST API 与 API 协议的客户端。
 - [go-socket.io](https://github.com/sshaplygin/go-socket.io) - 支持命名空间、房间与确认机制的 Socket.IO 服务端与客户端，兼容 socket.io-client 1.x 与 2.x。
 - [go-sse](https://github.com/lampctl/go-sse) - HTML 服务器推送事件的 Go 客户端与服务器实现。
 - [go-stun](https://github.com/ccding/go-stun) - STUN 客户端（RFC 3489 与 RFC 5389）的 Go 实现。
@@ -2684,6 +2685,7 @@ _用于提升应用安全性的库。_
 - [secure](https://github.com/unrolled/secure) - 面向 Go 的 HTTP 中间件，助你快速落实若干安全最佳实践。
 - [secureio](https://github.com/xaionaro-go/secureio) - 针对 `io.ReadWriteCloser` 的密钥交换 + 认证 + 加密封装与多路复用器，基于 XChaCha20-poly1305、ECDH 与 ED25519。
 - [simple-scrypt](https://github.com/elithrar/simple-scrypt) - scrypt 包，API 简单直观，内置自动成本校准。
+- [skret](https://github.com/n24q02m/skret) - 封装云端 KMS 与参数存储的密钥管理 CLI，无需自建服务器。
 - [ssh-vault](https://github.com/ssh-vault/ssh-vault) - 使用 ssh 密钥进行加解密。
 - [sslmgr](https://github.com/adrianosela/sslmgr) - 对 acme/autocert 的高层封装，让 SSL 证书变得简单。
 - [teler-waf](https://github.com/kitabisa/teler-waf) - teler-waf 是 Go 的 HTTP 中间件，提供 teler IDS 功能以防范基于 web 的攻击、提升 Go Web 应用安全性。可配置性高，易于集成进既有 Go 应用。
@@ -3898,6 +3900,7 @@ _使用 Go 编写的软件。_
 - [Moby](https://github.com/moby/moby) - 面向容器生态的协作项目，用于组装基于容器的系统。
 - [Mora](https://github.com/emicklei/mora) - 用于访问 MongoDB 文档与元数据的 REST 服务器。
 - [mq-studio](https://github.com/amigoer/mq-studio) - 跨平台桌面客户端，用于管理与监控 RocketMQ、RabbitMQ、Kafka、Pulsar、Redis Stream、MQTT、NATS 与 ActiveMQ 集群。
+- [NextDeploy](https://github.com/aynaash/NextDeploy) - 自托管的部署工具，可将 Next.js 应用部署到 Linux 服务器、AWS Lambda 或 Cloudflare Workers。
 - [nightingale](https://github.com/ccfos/nightingale) - 自托管的监控与告警平台，覆盖指标、日志与数据库。
 - [ostent](https://github.com/ostrost/ostent) - 采集并展示系统指标，并可选转发至 Graphite 和/或 InfluxDB。
 - [Packer](https://github.com/mitchellh/packer) - Packer 是一个工具，可从单一源配置为多个平台创建一致的机器镜像。

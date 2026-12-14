@@ -6507,6 +6507,10 @@
   "name": "go-powerdns",
   "desc": "PowerDNS API bindings for Golang."
  },
+ "https://github.com/Cepat-Kilat-Teknologi/go-routeros": {
+  "name": "go-routeros",
+  "desc": "Client for the MikroTik RouterOS REST API and API protocol."
+ },
  "https://github.com/sshaplygin/go-socket.io": {
   "name": "go-socket.io",
   "desc": "Socket.IO server and client with namespaces, rooms and acknowledgements, for socket.io-client 1.x and 2.x."
@@ -7594,6 +7598,10 @@
  "https://github.com/elithrar/simple-scrypt": {
   "name": "simple-scrypt",
   "desc": "Scrypt package with a simple, obvious API and automatic cost calibration built-in."
+ },
+ "https://github.com/n24q02m/skret": {
+  "name": "skret",
+  "desc": "Secrets CLI wrapping cloud KMS and parameter stores without self-hosted servers."
  },
  "https://github.com/ssh-vault/ssh-vault": {
   "name": "ssh-vault",
@@ -11446,6 +11454,10 @@
  "https://github.com/amigoer/mq-studio": {
   "name": "mq-studio",
   "desc": "Cross-platform desktop client for managing and monitoring RocketMQ, RabbitMQ, Kafka, Pulsar, Redis Stream, MQTT, NATS, and ActiveMQ clusters."
+ },
+ "https://github.com/aynaash/NextDeploy": {
+  "name": "NextDeploy",
+  "desc": "Self-hosted deployment tool for Next.js apps on a Linux server, AWS Lambda or Cloudflare Workers."
  },
  "https://github.com/ccfos/nightingale": {
   "name": "nightingale",
