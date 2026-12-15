@@ -235,6 +235,7 @@ _用于构建 AI 应用的库。_
 - [crewai-go](https://github.com/rhgs/crewai-go) - CrewAI 的惯用 Go 移植版（多智能体编排）。零依赖，仅用标准库。
 - [Cynative](https://github.com/cynative/cynative) - 用于在 Go 中构建安全工程 AI 智能体的框架。默认只读、内置沙箱，并提供面向 AWS、GCP、Azure、K8s、GitHub 与 GitLab 深度调研的 45 个智能体蓝图。
 - [dakera-go](https://github.com/dakera-ai/dakera-go) - Dakera 自托管智能体记忆服务器的官方 Go 客户端 SDK，为记忆存取、会话管理、命名空间操作与衰减配置提供类型化接口。
+- [deja-vu](https://github.com/vshulcz/deja-vu) - 本地会话记忆引擎与 MCP 服务器，为各类编程智能体的对话记录建立索引，支持 BM25 词法检索。
 - [genieacs-mcp](https://github.com/GeiserX/genieacs-mcp) - MCP 服务器，让 AI 助手可通过 GenieACS 搜索与管理 TR-069 路由器、ONT 及其他 CPE 设备。
 - [Genkit](https://github.com/firebase/genkit) - Google 出品的框架，用于以地道的 Go 构建 AI 驱动与智能体应用。
 - [gleann](https://github.com/tevfik/gleann) - 本地向量检索引擎、代码库智能图谱与持久化记忆，支持 MCP。
@@ -621,6 +622,7 @@ _有助于持续集成的工具。_
 - [abstruse](https://github.com/bleenco/abstruse) - Abstruse 是一个分布式 CI 平台。
 - [Bencher](https://bencher.dev/) - 一套持续基准测试工具，用于在 CI 中捕捉性能回归。
 - [CDS](https://github.com/ovh/cds) - 企业级 CI/CD 与 DevOps 自动化开源平台。
+- [coverlint](https://github.com/evansims/coverlint) - 无需外部服务即可校验 Go、LCOV、Cobertura、Clover 与 JaCoCo 报告覆盖率阈值的 GitHub Action。
 - [dot](https://github.com/opnlabs/dot) - 极简、本地优先的持续集成系统，使用 Docker 分阶段并发运行任务。
 - [drone](https://github.com/drone/drone) - Drone 是基于 Docker、用 Go 编写的持续集成平台。
 - [gh-observer](https://github.com/fini-net/gh-observer) - 终端监视工具，跟踪 GitHub PR 检查与 Actions 运行，依据历史作业数据展示排队时延、运行时长与预计完成时间。

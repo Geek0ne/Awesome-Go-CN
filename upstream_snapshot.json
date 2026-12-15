@@ -71,6 +71,10 @@
   "name": "dakera-go",
   "desc": "Official Go client SDK for the Dakera self-hosted agent memory server, providing typed interfaces for memory store/recall, session management, namespace operations, and decay configuration."
  },
+ "https://github.com/vshulcz/deja-vu": {
+  "name": "deja-vu",
+  "desc": "Local session memory engine and MCP server indexing transcripts across coding agents with BM25 lexical search."
+ },
  "https://github.com/GeiserX/genieacs-mcp": {
   "name": "genieacs-mcp",
   "desc": "MCP server that lets AI assistants search and manage TR-069 routers, ONTs and other CPE devices through GenieACS."
@@ -1314,6 +1318,10 @@
  "https://github.com/ovh/cds": {
   "name": "CDS",
   "desc": "Enterprise-Grade CI/CD and DevOps Automation Open Source Platform."
+ },
+ "https://github.com/evansims/coverlint": {
+  "name": "coverlint",
+  "desc": "GitHub Action that enforces coverage thresholds for Go, LCOV, Cobertura, Clover, and JaCoCo reports without an external service."
  },
  "https://github.com/opnlabs/dot": {
   "name": "dot",
