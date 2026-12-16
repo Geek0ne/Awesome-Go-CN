@@ -3923,6 +3923,7 @@ _使用 Go 编写的软件。_
 - [sgh-cli](https://github.com/pradyb/sgh-cli) - 命令行工具，可在整个 GitHub 组织范围内批量操作分支、标签、拉取请求、工作流运行与分支保护。
 - [sigma](https://github.com/go-sigma/sigma) - OCI 原生容器镜像注册表，支持 OCI 原生产物、产物扫描、镜像构建等。
 - [skm](https://github.com/TimothyYe/skm) - SKM 是简单强大的 SSH 密钥管理器，帮你轻松管理多个 SSH 密钥！
+- [snmp-olt-zte](https://github.com/Cepat-Kilat-Teknologi/snmp-olt-zte) - 通过 SNMP 监控 ZTE C320 与 C300 GPON OLT 的 REST API。
 - [sortie](https://github.com/sortie-ai/sortie) - 把追踪器工单转为自主的编码智能体会话。
 - [Spinifex](https://github.com/mulgadc/spinifex) - 自托管、兼容 AWS 的云平台，为裸金属、边缘与本地基础设施提供 EC2、EBS、S3、VPC 与 IAM API。
 - [StatusOK](https://github.com/sanathp/statusok) - 监控你的网站与 REST API。当服务器宕机或响应时间超出预期时，通过 Slack、邮件通知你。

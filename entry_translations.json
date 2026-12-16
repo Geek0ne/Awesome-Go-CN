@@ -3133,5 +3133,6 @@
  "https://github.com/n24q02m/skret": "封装云端 KMS 与参数存储的密钥管理 CLI，无需自建服务器。",
  "https://github.com/aynaash/NextDeploy": "自托管的部署工具，可将 Next.js 应用部署到 Linux 服务器、AWS Lambda 或 Cloudflare Workers。",
  "https://github.com/evansims/coverlint": "无需外部服务即可校验 Go、LCOV、Cobertura、Clover 与 JaCoCo 报告覆盖率阈值的 GitHub Action。",
- "https://github.com/vshulcz/deja-vu": "本地会话记忆引擎与 MCP 服务器，为各类编程智能体的对话记录建立索引，支持 BM25 词法检索。"
+ "https://github.com/vshulcz/deja-vu": "本地会话记忆引擎与 MCP 服务器，为各类编程智能体的对话记录建立索引，支持 BM25 词法检索。",
+ "https://github.com/Cepat-Kilat-Teknologi/snmp-olt-zte": "通过 SNMP 监控 ZTE C320 与 C300 GPON OLT 的 REST API。"
 }

@@ -11547,6 +11547,10 @@
   "name": "skm",
   "desc": "SKM is a simple and powerful SSH Keys Manager, it helps you to manage your multiple SSH keys easily!"
  },
+ "https://github.com/Cepat-Kilat-Teknologi/snmp-olt-zte": {
+  "name": "snmp-olt-zte",
+  "desc": "REST API for monitoring ZTE C320 and C300 GPON OLTs over SNMP."
+ },
  "https://github.com/sortie-ai/sortie": {
   "name": "sortie",
   "desc": "Turn tracker tickets into autonomous coding agent sessions."
