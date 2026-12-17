@@ -2171,6 +2171,10 @@
   "name": "migrator",
   "desc": "MySQL database migrator designed to run migrations to your features and manage database schema update with intuitive go code."
  },
+ "https://github.com/ichtrojan/olympian": {
+  "name": "olympian",
+  "desc": "Database migration library with a fluent schema builder for PostgreSQL, MySQL and SQLite."
+ },
  "https://github.com/adlio/schema": {
   "name": "schema",
   "desc": "Library to embed schema migrations for database/sql-compatible databases inside your Go binaries."
@@ -2277,7 +2281,7 @@
  },
  "https://github.com/prest/prest": {
   "name": "pREST",
-  "desc": "Simplify and accelerate development, ⚡ instant, realtime, high-performance on any Postgres application, existing or new."
+  "desc": "Instant REST and MCP APIs for PostgreSQL and MySQL databases, with CRUD, custom SQL routes, auth and ACL."
  },
  "https://github.com/HDT3213/rdb": {
   "name": "rdb",

@@ -930,6 +930,7 @@ _支持记录过期、内存分布式数据存储，或文件型数据库内存�
 - [migrate](https://github.com/golang-migrate/migrate) - 数据库迁移。提供 CLI 与 Golang 库。
 - [migrator](https://github.com/lopezator/migrator) - 极简的 Go 数据库迁移库。
 - [migrator](https://github.com/larapulse/migrator) - MySQL 数据库迁移器，用直观的 Go 代码执行迁移并管理数据库结构更新。
+- [olympian](https://github.com/ichtrojan/olympian) - 数据库迁移库，为 PostgreSQL、MySQL 与 SQLite 提供流畅的 schema 构建器。
 - [schema](https://github.com/adlio/schema) - 可将 schema 迁移嵌入 Go 二进制文件中、供 database/sql 兼容数据库使用的库。
 - [skeema](https://github.com/skeema/skeema) - 面向 MySQL 的纯 SQL 结构管理系统，支持分片与外部在线结构变更工具。
 - [soda](https://github.com/gobuffalo/pop/tree/master/soda) - 为 MySQL、PostgreSQL 与 SQLite 提供数据库迁移、创建、ORM 等能力。
@@ -960,7 +961,7 @@ _支持记录过期、内存分布式数据存储，或文件型数据库内存�
 - [pgweb](https://github.com/sosedoff/pgweb) - 基于 Web 的 PostgreSQL 数据库浏览器。
 - [pgxcli](https://github.com/Balaji01-4D/pgxcli) - 用 Go 编写的 PostgreSQL CLI 客户端，灵感源自 pgcli。
 - [prep](https://github.com/hexdigest/prep) - 无需改动代码即可使用 SQL 预编译语句。
-- [pREST](https://github.com/prest/prest) - 简化并加速开发，⚡ 即时、实时、高性能，可应用于任何既有或新建的 Postgres 应用。
+- [pREST](https://github.com/prest/prest) - 为 PostgreSQL 与 MySQL 数据库即时提供 REST 与 MCP API，支持 CRUD、自定义 SQL 路由、认证与 ACL。
 - [rdb](https://github.com/HDT3213/rdb) - Redis RDB 文件解析器，用于二次开发与内存分析。
 - [redis-GunYu](https://github.com/mgtv-tech/redis-GunYu) - Redis 数据管理工具，支持实时同步、迁移、备份与 RDB 解析恢复，兼容集群部署与双向同步。
 - [rwdb](https://github.com/andizzle/rwdb) - rwdb 为多数据库服务器部署提供只读副本能力。

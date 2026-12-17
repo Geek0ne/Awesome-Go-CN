@@ -541,7 +541,7 @@
  "https://github.com/sosedoff/pgweb": "基于 Web 的 PostgreSQL 数据库浏览器。",
  "https://github.com/Balaji01-4D/pgxcli": "用 Go 编写的 PostgreSQL CLI 客户端，灵感源自 pgcli。",
  "https://github.com/hexdigest/prep": "无需改动代码即可使用 SQL 预编译语句。",
- "https://github.com/prest/prest": "简化并加速开发，⚡ 即时、实时、高性能，可应用于任何既有或新建的 Postgres 应用。",
+ "https://github.com/prest/prest": "为 PostgreSQL 与 MySQL 数据库即时提供 REST 与 MCP API，支持 CRUD、自定义 SQL 路由、认证与 ACL。",
  "https://github.com/HDT3213/rdb": "Redis RDB 文件解析器，用于二次开发与内存分析。",
  "https://github.com/andizzle/rwdb": "rwdb 为多数据库服务器部署提供只读副本能力。",
  "https://github.com/nao1215/sqly": "在交互式 shell 中对 CSV、TSV、LTSV、JSON、Parquet 与 Excel 文件执行 SQL，由内存 SQLite 支撑。",
@@ -3134,5 +3134,6 @@
  "https://github.com/aynaash/NextDeploy": "自托管的部署工具，可将 Next.js 应用部署到 Linux 服务器、AWS Lambda 或 Cloudflare Workers。",
  "https://github.com/evansims/coverlint": "无需外部服务即可校验 Go、LCOV、Cobertura、Clover 与 JaCoCo 报告覆盖率阈值的 GitHub Action。",
  "https://github.com/vshulcz/deja-vu": "本地会话记忆引擎与 MCP 服务器，为各类编程智能体的对话记录建立索引，支持 BM25 词法检索。",
- "https://github.com/Cepat-Kilat-Teknologi/snmp-olt-zte": "通过 SNMP 监控 ZTE C320 与 C300 GPON OLT 的 REST API。"
+ "https://github.com/Cepat-Kilat-Teknologi/snmp-olt-zte": "通过 SNMP 监控 ZTE C320 与 C300 GPON OLT 的 REST API。",
+ "https://github.com/ichtrojan/olympian": "数据库迁移库，为 PostgreSQL、MySQL 与 SQLite 提供流畅的 schema 构建器。"
 }
