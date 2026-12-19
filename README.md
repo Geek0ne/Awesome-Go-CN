@@ -623,7 +623,6 @@ _有助于持续集成的工具。_
 - [Bencher](https://bencher.dev/) - 一套持续基准测试工具，用于在 CI 中捕捉性能回归。
 - [CDS](https://github.com/ovh/cds) - 企业级 CI/CD 与 DevOps 自动化开源平台。
 - [coverlint](https://github.com/evansims/coverlint) - 无需外部服务即可校验 Go、LCOV、Cobertura、Clover 与 JaCoCo 报告覆盖率阈值的 GitHub Action。
-- [dot](https://github.com/opnlabs/dot) - 极简、本地优先的持续集成系统，使用 Docker 分阶段并发运行任务。
 - [drone](https://github.com/drone/drone) - Drone 是基于 Docker、用 Go 编写的持续集成平台。
 - [gh-observer](https://github.com/fini-net/gh-observer) - 终端监视工具，跟踪 GitHub PR 检查与 Actions 运行，依据历史作业数据展示排队时延、运行时长与预计完成时间。
 - [go-beautiful-html-coverage](https://github.com/gha-common/go-beautiful-html-coverage) - 在 Pull Request 中追踪代码覆盖率的 GitHub Action，附带精美的 HTML 预览，免费使用。
@@ -953,6 +952,7 @@ _支持记录过期、内存分布式数据存储，或文件型数据库内存�
 - [gorm-multitenancy](https://github.com/bartventer/gorm-multitenancy) - 为 GORM 管理的数据库提供多租户支持。
 - [GoSQLX](https://github.com/ajitpratap0/GoSQLX) - 高性能 SQL 解析器、格式化器、linter 与安全扫描器，支持多方言并附带 WASM  playground。
 - [hasql](https://golang.yandex/hasql) - 用于访问多主机 SQL 数据库安装的库。
+- [haystak-tds-spi](https://github.com/RSKGroup/haystak-tds-spi) - TDS（SQL Server 线协议）网关，为 MongoDB、Elasticsearch 等非 SQL 存储提供 SQL Server 接口，让未经修改的 SQL Server 客户端可直接查询。
 - [octillery](https://github.com/knocknote/octillery) - 数据库分片的 Go 包（支持任意 ORM 或原生 SQL）。
 - [onedump](https://github.com/liweiyi88/onedump) - 用一条命令与一份配置，从不同驱动备份到不同目的地。
 - [pg_timetable](https://github.com/cybertec-postgresql/pg_timetable) - 面向 PostgreSQL 的高级调度。
@@ -1459,7 +1459,6 @@ _优秀的游戏开发库。_
 - [fantasyname](https://github.com/s0rg/fantasyname) - 奇幻名字生成器。
 - [g3n](https://github.com/g3n/engine) - Go 3D 游戏引擎。
 - [geometry](https://github.com/gravitton/geometry) - 泛型、跨平台的确定性 2D 几何库，涵盖图形、路径、碰撞与射线检测。
-- [go-astar](https://github.com/beefsack/go-astar) - A\* 寻路算法的 Go 实现。
 - [go-sdl2](https://github.com/veandco/go-sdl2) - [Simple DirectMedia Layer](https://www.libsdl.org/) 的 Go 绑定。
 - [go-sdl3](https://github.com/Zyko0/go-sdl3) - [SDL3](https://www.libsdl.org/) 的 Go 绑定。
 - [go3d](https://github.com/ungerik/go3d) - 面向 Go、注重性能的 2D/3D 数学包。
@@ -1629,7 +1628,6 @@ _工具集_
 - [gio](https://gioui.org) - Gio 是一个用 Go 编写跨平台即时模式 GUI 的库。Gio 支持所有主流平台：Linux、macOS、Windows、Android、iOS、FreeBSD、OpenBSD 与 WebAssembly。
 - [go-gtk](https://mattn.github.io/go-gtk/) - GTK 的 Go 绑定。
 - [go-sciter](https://github.com/sciter-sdk/go-sciter) - Sciter 的 Go 绑定 —— 面向现代桌面 UI 开发的可嵌入 HTML/CSS/脚本引擎。跨平台。
-- [Goey](https://bitbucket.org/rj/goey/src/master/) - 面向 Windows/Linux/Mac 的跨平台 UI 工具包聚合层，涵盖 GTK、Cocoa 与 Windows API。
 - [gogpu/ui](https://github.com/gogpu/ui) - GPU 加速的 GUI 工具包，含 22 个控件、3 套设计体系（Material、Fluent、Cupertino）、响应式信号，零 CGO（[GoGPU](https://github.com/gogpu) 生态的一部分）。
 - [goradd/html5tag](https://github.com/goradd/html5tag) - 用于输出 HTML5 标签的库。
 - [gotk3](https://github.com/gotk3/gotk3) - GTK3 的 Go 绑定。
@@ -2026,6 +2024,7 @@ _实现消息系统的库。_
 - [RapidMQ](https://github.com/sybrexsys/RapidMQ) - RapidMQ 是用于管理本地消息队列的轻量可靠库。
 - [Ratus](https://github.com/hyperonym/ratus) - Ratus 是一个 RESTful 异步任务队列服务器。
 - [redisqueue](https://github.com/robinjoseph08/redisqueue) - redisqueue 提供了一个使用 Redis streams 的队列生产者与消费者。
+- [river](https://github.com/riverqueue/river) - 基于 Postgres 与 SQLite 的快速可靠后台任务队列，支持事务性入队、调度与 Web UI。
 - [rmqconn](https://github.com/sbabiv/rmqconn) - RabbitMQ 重连。对 amqp.Connection 与 amqp.Dial 的封装，允许在连接断开时重连，而非强制调用 Close() 方法关闭。
 - [sarama](https://github.com/Shopify/sarama) - 面向 Apache Kafka 的 Go 库。
 - [Uniqush-Push](https://github.com/uniqush/uniqush-push) - 基于 Redis 的统一推送服务，用于向移动设备发送服务端通知。
@@ -2316,6 +2315,7 @@ _用于处理网络各层的库。_
 - [dhcp6](https://github.com/mdlayher/dhcp6) - dhcp6 包实现 RFC 3315 描述的 DHCPv6 服务器。
 - [dns](https://github.com/miekg/dns) - 用于处理 DNS 的 Go 库。
 - [dnsmonster](https://github.com/mosajjal/dnsmonster) - 被动 DNS 抓取/监控框架。
+- [domain-scanner](https://github.com/xuemian168/domain-scanner) - 批量域名可用性检查器，通过 RDAP 查询注册局，并以 DNS 与 WHOIS 作为回退，支持命令行与本地 Web UI。
 - [drainwatch](https://github.com/jaynirmal15/drainwatch) - 度量 Kubernetes Pod 终止时，已建立的 TCP 与 UDP 连接实际发生了什么。
 - [easytcp](https://github.com/DarthPestilane/easytcp) - 用 Go (Golang) 编写的轻量级 TCP 框架，内置消息路由器。EasyTCP 帮助你轻松、快速、少痛苦地构建 TCP 服务器。
 - [ether](https://github.com/songgao/ether) - 跨平台的 Go 包，用于收发以太网帧。
@@ -2625,7 +2625,7 @@ _用于提升应用安全性的库。_
 - [acra](https://github.com/cossacklabs/acra) - 网络加密代理，保护基于数据库的应用免受数据泄露：强选择性加密、防范 SQL 注入、入侵检测系统。
 - [aes-ctr-drbg](https://github.com/sixafter/aes-ctr-drbg) - 基于 AES 计数器模式（AES-CTR-DRBG）的确定性随机比特生成器，符合 NIST SP 800-90A 规范。
 - [age](https://github.com/FiloSottile/age) - 简单、现代化且安全的加密工具（兼 Go 库），密钥短小明确、无配置选项，具备 UNIX 风格的可组合性。
-- [argon2-hashing](https://github.com/andskur/argon2-hashing) - Go argon2 包的轻量封装，高度对齐 Go 标准库中的 Bcrypt 与简单的 scrypt 包。
+- [argon2-hashing](https://github.com/andskur/argon2-hashing) - Argon2id 密码哈希库，支持 PHC 字符串、bcrypt 迁移、pepper 与 CLI。
 - [autocert](https://pkg.go.dev/golang.org/x/crypto/acme/autocert) - 自动配置 Let's Encrypt 证书并启动 TLS 服务器。
 - [BadActor](https://github.com/jaredfolkins/badactor) - 内存中、应用驱动的封禁器，设计思路取自 fail2ban。
 - [beelzebub](https://github.com/mariocandela/beelzebub) - 安全的低代码蜜罐框架，借助 AI 实现系统虚拟化。
@@ -2649,6 +2649,7 @@ _用于提升应用安全性的库。_
 - [firewalld-rest](https://github.com/prashantgupta24/firewalld-rest) - REST 应用，用于在 Linux 服务器上动态更新 firewalld 规则。
 - [fort](https://github.com/djadmin/fort) - 跨 16 项检查审计 macOS 安全设置，给出评分，并在安全可行时修复问题。单一二进制，可通过 Homebrew 安装。
 - [gmrtd](https://github.com/gmrtd/gmrtd) - 通过 NFC 读取与校验电子护照及身份证件（ICAO Doc 9303）的库，包含 PACE/BAC 访问控制以及被动、主动与芯片认证。
+- [gmsm](https://github.com/emmansun/gmsm) - 实现商密标准与后量子密码学的 Go 密码学库。
 - [go-generate-password](https://github.com/m1/go-generate-password) - 既可用于命令行也可作为库使用的密码生成器。
 - [go-htpasswd](https://github.com/tg123/go-htpasswd) - Go 版 Apache htpasswd 解析器。
 - [go-password-validator](https://github.com/lane-c-wagner/go-password-validator) - 基于原始密码学熵值的密码校验器。
@@ -3874,6 +3875,7 @@ _使用 Go 编写的软件。_
 - [GVM](https://github.com/moovweb/gvm) - GVM 提供管理 Go 版本的接口。
 - [Hey](https://github.com/rakyll/hey) - Hey 是一个小型程序，向 Web 应用施加一定负载。
 - [httpref](https://github.com/dnnrly/httpref) - httpref 是 HTTP 方法、状态码、头部以及 TCP 与 UDP 端口的便捷命令行参考。
+- [infracanvas](https://github.com/bytestrix/InfraCanvas) - 任意 Linux 服务器上容器、Pod、卷与部署的实时可视化地图。
 - [jcli](https://github.com/jenkins-zh/jenkins-cli) - Jenkins CLI 让你轻松管理你的 Jenkins。
 - [k0s](https://github.com/k0sproject/k0s) - 零摩擦的 Kubernetes 发行版。
 - [k3d](https://github.com/k3d-io/k3d) - 在 Docker 中运行 CNCF k3s 的小助手。

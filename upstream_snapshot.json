@@ -1323,10 +1323,6 @@
   "name": "coverlint",
   "desc": "GitHub Action that enforces coverage thresholds for Go, LCOV, Cobertura, Clover, and JaCoCo reports without an external service."
  },
- "https://github.com/opnlabs/dot": {
-  "name": "dot",
-  "desc": "A minimal, local first continuous integration system that uses Docker to run jobs concurrently in stages."
- },
  "https://github.com/drone/drone": {
   "name": "drone",
   "desc": "Drone is a Continuous Integration platform built on Docker, written in Go."
@@ -2246,6 +2242,10 @@
  "https://golang.yandex/hasql": {
   "name": "hasql",
   "desc": "Library for accessing multi-host SQL database installations."
+ },
+ "https://github.com/RSKGroup/haystak-tds-spi": {
+  "name": "haystak-tds-spi",
+  "desc": "TDS (SQL Server wire protocol) gateway that puts a SQL Server face on MongoDB, Elasticsearch, and other non-SQL stores, so unmodified SQL Server clients can query them directly."
  },
  "https://github.com/knocknote/octillery": {
   "name": "octillery",
@@ -3811,10 +3811,6 @@
   "name": "geometry",
   "desc": "Generic, cross-platform deterministic 2D geometry: shapes, paths, collisions and raycasts."
  },
- "https://github.com/beefsack/go-astar": {
-  "name": "go-astar",
-  "desc": "Go implementation of the A\\* path finding algorithm."
- },
  "https://github.com/veandco/go-sdl2": {
   "name": "go-sdl2",
   "desc": "Go bindings for the [Simple DirectMedia Layer](https://www.libsdl.org/)."
@@ -4322,10 +4318,6 @@
  "https://github.com/sciter-sdk/go-sciter": {
   "name": "go-sciter",
   "desc": "Go bindings for Sciter: the Embeddable HTML/CSS/script engine for modern desktop UI development. Cross platform."
- },
- "https://bitbucket.org/rj/goey/src/master/": {
-  "name": "Goey",
-  "desc": "Cross platform UI toolkit aggregator for Windows / Linux / Mac. GTK, Cocoa, Windows API"
  },
  "https://github.com/gogpu/ui": {
   "name": "gogpu/ui",
@@ -5639,6 +5631,10 @@
   "name": "redisqueue",
   "desc": "redisqueue provides a producer and consumer of a queue that uses Redis streams."
  },
+ "https://github.com/riverqueue/river": {
+  "name": "river",
+  "desc": "Fast and reliable background jobs on Postgres and SQLite, with transactional enqueueing, scheduling and a web UI."
+ },
  "https://github.com/sbabiv/rmqconn": {
   "name": "rmqconn",
   "desc": "RabbitMQ Reconnection. Wrapper over amqp.Connection and amqp.Dial. Allowing to do a reconnection when the connection is broken before forcing the call to the Close () method to be closed."
@@ -6422,6 +6418,10 @@
  "https://github.com/mosajjal/dnsmonster": {
   "name": "dnsmonster",
   "desc": "Passive DNS Capture/Monitoring Framework."
+ },
+ "https://github.com/xuemian168/domain-scanner": {
+  "name": "domain-scanner",
+  "desc": "Bulk domain availability checker that queries registries over RDAP, with DNS and WHOIS fallbacks, from the command line or a local web UI."
  },
  "https://github.com/jaynirmal15/drainwatch": {
   "name": "drainwatch",
@@ -7361,7 +7361,7 @@
  },
  "https://github.com/andskur/argon2-hashing": {
   "name": "argon2-hashing",
-  "desc": "light wrapper around Go's argon2 package that closely mirrors with Go's standard library Bcrypt and simple-scrypt package."
+  "desc": "Argon2id password hashing with PHC strings, bcrypt migration, pepper support and a CLI."
  },
  "https://pkg.go.dev/golang.org/x/crypto/acme/autocert": {
   "name": "autocert",
@@ -7454,6 +7454,10 @@
  "https://github.com/gmrtd/gmrtd": {
   "name": "gmrtd",
   "desc": "Library for reading and verifying ePassports and ID cards (ICAO Doc 9303) over NFC, including PACE/BAC access control and passive, active and chip authentication."
+ },
+ "https://github.com/emmansun/gmsm": {
+  "name": "gmsm",
+  "desc": "Go cryptography library implementing ShangMi standards and post-quantum cryptography."
  },
  "https://github.com/m1/go-generate-password": {
   "name": "go-generate-password",
@@ -11350,6 +11354,10 @@
  "https://github.com/dnnrly/httpref": {
   "name": "httpref",
   "desc": "httpref is a handy CLI reference for HTTP methods, status codes, headers, and TCP and UDP ports."
+ },
+ "https://github.com/bytestrix/InfraCanvas": {
+  "name": "infracanvas",
+  "desc": "Live visual map of containers, pods, volumes, and deployments on any Linux server."
  },
  "https://github.com/jenkins-zh/jenkins-cli": {
   "name": "jcli",
