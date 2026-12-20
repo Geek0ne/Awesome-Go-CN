@@ -2245,7 +2245,7 @@
  },
  "https://github.com/RSKGroup/haystak-tds-spi": {
   "name": "haystak-tds-spi",
-  "desc": "TDS (SQL Server wire protocol) gateway that puts a SQL Server face on MongoDB, Elasticsearch, and other non-SQL stores, so unmodified SQL Server clients can query them directly."
+  "desc": "TDS gateway that lets SQL Server clients query MongoDB, Elasticsearch and other non-SQL stores."
  },
  "https://github.com/knocknote/octillery": {
   "name": "octillery",
@@ -6542,6 +6542,10 @@
  "https://github.com/saromanov/godownload": {
   "name": "godownload",
   "desc": "Resumable, multi-segment download manager with checksum verification, mirrors and HuggingFace model support."
+ },
+ "https://github.com/OpenPrinting/goipp": {
+  "name": "goipp",
+  "desc": "Pure Go implementation of the Internet Printing Protocol (IPP, RFC 8010)."
  },
  "https://github.com/google/gopacket": {
   "name": "gopacket",
@@ -11262,6 +11266,10 @@
  "https://github.com/appleboy/easyssh-proxy": {
   "name": "easyssh-proxy",
   "desc": "Golang package for easy remote execution through SSH and SCP downloading via `ProxyCommand`."
+ },
+ "https://github.com/GBerghoff/envdiff": {
+  "name": "envdiff",
+  "desc": "Snapshot, validate, and diff development environments across machines, CI, and containers."
  },
  "https://github.com/mkchoi212/fac": {
   "name": "fac",

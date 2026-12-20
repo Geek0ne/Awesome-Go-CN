@@ -952,7 +952,7 @@ _支持记录过期、内存分布式数据存储，或文件型数据库内存�
 - [gorm-multitenancy](https://github.com/bartventer/gorm-multitenancy) - 为 GORM 管理的数据库提供多租户支持。
 - [GoSQLX](https://github.com/ajitpratap0/GoSQLX) - 高性能 SQL 解析器、格式化器、linter 与安全扫描器，支持多方言并附带 WASM  playground。
 - [hasql](https://golang.yandex/hasql) - 用于访问多主机 SQL 数据库安装的库。
-- [haystak-tds-spi](https://github.com/RSKGroup/haystak-tds-spi) - TDS（SQL Server 线协议）网关，为 MongoDB、Elasticsearch 等非 SQL 存储提供 SQL Server 接口，让未经修改的 SQL Server 客户端可直接查询。
+- [haystak-tds-spi](https://github.com/RSKGroup/haystak-tds-spi) - TDS 网关，让 SQL Server 客户端可查询 MongoDB、Elasticsearch 等非 SQL 存储。
 - [octillery](https://github.com/knocknote/octillery) - 数据库分片的 Go 包（支持任意 ORM 或原生 SQL）。
 - [onedump](https://github.com/liweiyi88/onedump) - 用一条命令与一份配置，从不同驱动备份到不同目的地。
 - [pg_timetable](https://github.com/cybertec-postgresql/pg_timetable) - 面向 PostgreSQL 的高级调度。
@@ -2346,6 +2346,7 @@ _用于处理网络各层的库。_
 - [go-stun](https://github.com/ccding/go-stun) - STUN 客户端（RFC 3489 与 RFC 5389）的 Go 实现。
 - [gobgp](https://github.com/osrg/gobgp) - 用 Go 编程语言实现的 BGP。
 - [godownload](https://github.com/saromanov/godownload) - 支持断点续传与多段并发下载的管理器，具备校验和验证、镜像与 HuggingFace 模型支持。
+- [goipp](https://github.com/OpenPrinting/goipp) - Internet Printing Protocol（IPP，RFC 8010）的纯 Go 实现。
 - [gopacket](https://github.com/google/gopacket) - 基于 libpcap 绑定、用于数据包处理的 Go 库。
 - [gopcap](https://github.com/akrennmair/gopcap) - libpcap 的 Go 封装。
 - [GoProxy](https://github.com/elazarl/goproxy) - 用 Go 创建定制化 HTTP/HTTPS 代理服务器的库。
@@ -3852,6 +3853,7 @@ _使用 Go 编写的软件。_
 - [drone-scp](https://github.com/appleboy/drone-scp) - 通过 binary、docker 或 Drone CI 经 SSH 复制文件与产物。
 - [Dropship](https://github.com/chrismckenzie/dropship) - 通过 cdn 部署代码的工具。
 - [easyssh-proxy](https://github.com/appleboy/easyssh-proxy) - Golang 包，通过 `ProxyCommand` 便捷地实现 SSH 远程执行与 SCP 下载。
+- [envdiff](https://github.com/GBerghoff/envdiff) - 快照、校验并对比跨机器、CI 与容器的开发环境。
 - [fac](https://github.com/mkchoi212/fac) - 用于修复 git 合并冲突的命令行界面。
 - [Flannel](https://github.com/flannel-io/flannel) - Flannel 是面向容器、为 Kubernetes 设计的网络fabric。
 - [Fleet device management](https://github.com/fleetdm/fleet) - 面向服务器与工作站的轻量可编程遥测方案。
