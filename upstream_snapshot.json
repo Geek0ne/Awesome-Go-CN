@@ -655,6 +655,10 @@
   "name": "ctc",
   "desc": "The non-invasive cross-platform terminal color library does not need to modify the Print method."
  },
+ "https://github.com/lucky7xz/drako": {
+  "name": "drako",
+  "desc": "Build keyboard-driven console UIs from TOML profiles: a grid of shell commands, TUIs and scripts, run with the arrow keys and Enter."
+ },
  "https://github.com/tech-thinker/eyez": {
   "name": "eyez",
   "desc": "eyez is a handy CLI tool that lets you view images directly in your terminal, with support for most terminal emulators."

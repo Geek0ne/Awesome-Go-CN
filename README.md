@@ -432,6 +432,7 @@ _用于构建控制台应用与终端界面的库。_
 - [bubbletea](https://github.com/charmbracelet/bubbletea) - 基于 Elm 架构的 Go 终端应用框架。
 - [crab-config-files-templating](https://github.com/alfiankan/crab-config-files-templating) - 动态配置文件模板工具，适用于 kubernetes manifest 或通用配置文件。
 - [ctc](https://github.com/wzshiming/ctc) - 非侵入式的跨平台终端颜色库，无需修改 Print 方法。
+- [drako](https://github.com/lucky7xz/drako) - 根据 TOML 配置文件构建键盘驱动的控制台 UI：将 shell 命令、TUI 与脚本排成网格，用方向键和回车键运行。
 - [eyez](https://github.com/tech-thinker/eyez) - eyez 是一款实用的命令行工具，可直接在终端查看图片，兼容大多数终端模拟器。
 - [fx](https://github.com/antonmedv/fx) - 终端 JSON 查看器与处理器。
 - [glamour](https://github.com/charmbracelet/glamour) - 基于样式表的终端 Markdown 渲染库。

@@ -3139,5 +3139,6 @@
  "https://github.com/emmansun/gmsm": "实现商密标准与后量子密码学的 Go 密码学库。",
  "https://github.com/xuemian168/domain-scanner": "批量域名可用性检查器，通过 RDAP 查询注册局，并以 DNS 与 WHOIS 作为回退，支持命令行与本地 Web UI。",
  "https://github.com/OpenPrinting/goipp": "Internet Printing Protocol（IPP，RFC 8010）的纯 Go 实现。",
- "https://github.com/GBerghoff/envdiff": "快照、校验并对比跨机器、CI 与容器的开发环境。"
+ "https://github.com/GBerghoff/envdiff": "快照、校验并对比跨机器、CI 与容器的开发环境。",
+ "https://github.com/lucky7xz/drako": "根据 TOML 配置文件构建键盘驱动的控制台 UI：将 shell 命令、TUI 与脚本排成网格，用方向键和回车键运行。"
 }
