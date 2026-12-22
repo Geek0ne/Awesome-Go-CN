@@ -658,7 +658,7 @@ _用于预处理 CSS 文件的库。_
 _用于执行 ELT / ETL 的框架_
 
 - [Benthos](https://github.com/benthosdev/benthos) - 在多种协议之间架设的消息流式桥接。
-- [CloudQuery](http://github.com/cloudquery/cloudquery) - 高性能 ELT 数据集成框架，架构可插拔。
+- [CloudQuery](https://github.com/cloudquery/cloudquery) - 高性能 ELT 数据集成框架，架构可插拔。
 - [confluence2md](https://github.com/gkoos/confluence2md) - Confluence 到 Markdown 的爬取与转换工具。
 - [omniparser](https://github.com/jf-tech/omniparser) - 多用途 ETL 库，以流式方式解析文本输入（CSV/txt/JSON/XML/EDI/X12/EDIFACT 等），并用数据驱动的 schema 将数据转换为 JSON 输出。
 
@@ -796,7 +796,7 @@ _用于执行 ELT / ETL 的框架_
 ### 树
 
 - [graphlib](https://github.com/aio-arch/graphlib) - 拓扑排序库，支持对 DAG 图排序与剪枝。
-- [hashsplit](http://github.com/bobg/hashsplit) - 将字节流切分为数据块，并按内容（而非位置）确定的边界把数据块组织成树。
+- [hashsplit](https://github.com/bobg/hashsplit) - 将字节流切分为数据块，并按内容（而非位置）确定的边界把数据块组织成树。
 - [merkle](https://github.com/bobg/merkle) - 空间高效的 Merkle 根哈希与包含证明计算。
 - [skiplist](https://github.com/MauriceGit/skiplist) - 非常快的 Go 跳表实现。
 - [skiplist](https://github.com/gansidui/skiplist) - Go 版跳表实现。
@@ -1080,7 +1080,7 @@ _用于构建和使用 SQL 的库。_
 - [redeo](https://github.com/bsm/redeo) - 兼容 Redis 协议的 TCP 服务器/服务。
 - [redigo](https://github.com/gomodule/redigo) - Redigo 是 Redis 数据库的 Go 客户端。
 - [redis](https://github.com/redis/go-redis) - Golang 的 Redis 客户端。
-- [rueidis](http://github.com/rueian/rueidis) - 快速 Redis RESP3 客户端，支持自动流水线与服务端辅助的客户端侧缓存。
+- [rueidis](https://github.com/rueian/rueidis) - 快速 Redis RESP3 客户端，支持自动流水线与服务端辅助的客户端侧缓存。
 - [xredis](https://github.com/shomali11/xredis) - 类型安全、可自定义、干净且易用的 Redis 客户端。
 
 <a id="search-and-analytic-databases"></a>
@@ -2071,7 +2071,7 @@ _用于依赖注入的库。_
 
 - [alice](https://github.com/magic003/alice) - 面向 Golang 的可加式依赖注入容器。
 - [autowire](https://github.com/tiendc/autowire) - 使用泛型与反射实现的依赖注入。
-- [boot-go](http://github.com/boot-go/boot) - 面向 Go 开发者的基于组件的依赖注入开发方式（使用反射）。
+- [boot-go](https://github.com/boot-go/boot) - 面向 Go 开发者的基于组件的依赖注入开发方式（使用反射）。
 - [componego](https://github.com/componego/componego) - 基于组件的依赖注入框架，允许动态替换依赖而无需在测试中重复代码。
 - [cosban/di](https://gitlab.com/cosban/di) - 基于代码生成的依赖注入接线工具。
 - [dig](https://github.com/uber-go/dig) - 面向 Go 的基于反射的依赖注入工具集。
@@ -2864,7 +2864,7 @@ _用于测试代码库与生成测试数据的库。_
 - [go-httpbin](https://github.com/mccutchen/go-httpbin) - HTTP 测试与调试工具，提供多种端点用于客户端测试。
 - [go-mutesting](https://github.com/jonbaldie/go-mutesting) - Go 的变异测试，具备 CI 质量门禁、覆盖率感知的 MSI、基线追踪与 git-diff 过滤。
 - [go-mysql-test-container](https://github.com/arikama/go-mysql-test-container) - Golang MySQL testcontainer，助你进行 MySQL 集成测试。
-- [go-snaps](http://github.com/gkampitakis/go-snaps) - Golang 中类 Jest 的快照测试。
+- [go-snaps](https://github.com/gkampitakis/go-snaps) - Golang 中类 Jest 的快照测试。
 - [go-test-coverage](https://github.com/vladopajic/go-test-coverage) - 报告低于设定阈值的文件覆盖率的工具。
 - [go-testdeep](https://github.com/maxatome/go-testdeep) - 极其灵活的 golang 深度比较，扩展了 go testing 包。
 - [go-testing](https://github.com/tkrop/go-testing) - Go 测试扩展，支持简洁地搭建强隔离的单元、组件与集成测试，并提供进阶 mock 支持（扩展自 gomock 与 gock）。
@@ -3521,6 +3521,7 @@ _全栈 Web 框架。_
 - [Ginrpc](https://github.com/xxjwxc/ginrpc) - Gin 参数自动绑定工具、gin rpc 工具。
 - [go-api-boot](https://github.com/SaiNageswarS/go-api-boot) - gRPC 优先的微服务框架。特性包括面向 Mongo 的 ODM 支持、云资源支持（AWS/Azure/Google），以及为 gRPC 定制的流畅依赖注入。此外直接支持 grpc-web，无需代理即可让浏览器访问所有 gRPC API。
 - [Goa](https://github.com/goadesign/goa) - Goa 为在 Go 中开发远程 API 与微服务提供了整体化的方案。
+- [GoFastr](https://github.com/DonaldMurillo/gofastr) - 全栈 Web 框架，提供服务端渲染 UI、SQLite/Postgres、认证与 MCP 工具，以单一二进制文件形式交付。
 - [GoFr](https://github.com/gofr-dev/gofr) - Gofr 是有明确主张的微服务开发框架。
 - [GoFrame](https://github.com/gogf/gf) - GoFrame 是 Golang 的模块化、强大、高性能、企业级应用开发框架。
 - [Gone](https://github.com/gone-io/gone) - 受 Spring 启发的轻量依赖注入与 Web 框架。
@@ -3953,6 +3954,7 @@ _使用 Go 编写的软件。_
 <a id="other-software"></a>
 ### 其他软件
 
+- [adOmnia](https://github.com/Andrea-Cavallo/adOmnia) - 本地优先的桌面应用，内置 API 客户端、Mock 服务器、负载测试、数据库与 Kafka 客户端，以及带调试功能的 Go IDE。
 - [Backrest](https://github.com/garethgeorge/backrest) - 面向 restic 备份的 Web 版界面与编排工具。
 - [Better Go Playground](https://goplay.tools) - Go 游乐场，带语法高亮、代码补全等特性。
 - [blocky](https://github.com/0xERR0R/blocky) - 快速轻量的 DNS 代理兼广告拦截器，面向局域网，具备诸多特性。

@@ -1399,7 +1399,7 @@
   "name": "Benthos",
   "desc": "A message streaming bridge between a range of protocols."
  },
- "http://github.com/cloudquery/cloudquery": {
+ "https://github.com/cloudquery/cloudquery": {
   "name": "CloudQuery",
   "desc": "A high-performance ELT data integration framework with pluggable architecture."
  },
@@ -1727,7 +1727,7 @@
   "name": "graphlib",
   "desc": "Topological sort lib,Sorting and pruning of DAG graphs."
  },
- "http://github.com/bobg/hashsplit": {
+ "https://github.com/bobg/hashsplit": {
   "name": "hashsplit",
   "desc": "Split byte streams into chunks, and arrange chunks into trees, with boundaries determined by content, not position."
  },
@@ -2663,7 +2663,7 @@
   "name": "redis",
   "desc": "Redis client for Golang."
  },
- "http://github.com/rueian/rueidis": {
+ "https://github.com/rueian/rueidis": {
   "name": "rueidis",
   "desc": "Fast Redis RESP3 client with auto pipelining and server-assisted client side caching."
  },
@@ -5703,7 +5703,7 @@
   "name": "autowire",
   "desc": "Dependency injection using Generics and reflection."
  },
- "http://github.com/boot-go/boot": {
+ "https://github.com/boot-go/boot": {
   "name": "boot-go",
   "desc": "Component-based development with dependency injection using reflections for Go developers."
  },
@@ -8151,7 +8151,7 @@
   "name": "go-mysql-test-container",
   "desc": "Golang MySQL testcontainer to help with MySQL integration testing."
  },
- "http://github.com/gkampitakis/go-snaps": {
+ "https://github.com/gkampitakis/go-snaps": {
   "name": "go-snaps",
   "desc": "Jest-like snapshot testing in Golang."
  },
@@ -10331,6 +10331,10 @@
   "name": "Goa",
   "desc": "Goa provides a holistic approach for developing remote APIs and microservices in Go."
  },
+ "https://github.com/DonaldMurillo/gofastr": {
+  "name": "GoFastr",
+  "desc": "Full-stack web framework with server-rendered UI, SQLite/Postgres, auth and MCP tools, shipped as a single binary."
+ },
  "https://github.com/gofr-dev/gofr": {
   "name": "GoFr",
   "desc": "Gofr is an opinionated microservice development framework."
@@ -11642,6 +11646,10 @@
  "https://github.com/nilpoona/zerohand": {
   "name": "zerohand",
   "desc": "A simple and efficient load testing tool for Web APIs."
+ },
+ "https://github.com/Andrea-Cavallo/adOmnia": {
+  "name": "adOmnia",
+  "desc": "Local-first desktop application with an API client, mock server, load testing, database and Kafka clients, and a Go IDE with debugging."
  },
  "https://github.com/garethgeorge/backrest": {
   "name": "Backrest",
