@@ -2077,7 +2077,6 @@ _用于依赖注入的库。_
 - [dig](https://github.com/uber-go/dig) - 面向 Go 的基于反射的依赖注入工具集。
 - [dingo](https://github.com/i-love-flamingo/dingo) - 面向 Go 的依赖注入工具集，基于 Guice。
 - [do](https://github.com/samber/do) - 基于泛型的依赖注入框架。
-- [floatdrop/di](https://github.com/floatdrop/di) - 基于泛型方法构建的依赖注入容器，具备子作用域、生命周期钩子，并在构建任何对象之前进行图校验。
 - [fx](https://github.com/uber-go/fx) - 面向 Go 的基于依赖注入的应用框架（构建于 dig 之上）。
 - [go-beans](https://github.com/go-beans/go) - 受 Spring 启发的 Go 依赖注入与应用生命周期框架。
 - [Go-Spring](https://github.com/go-spring/spring-core) - 受 Spring Boot 启发的高性能 Go 框架，提供依赖注入、自动配置与生命周期管理，同时保持 Go 的简洁与高效。

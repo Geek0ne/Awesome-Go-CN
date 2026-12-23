@@ -5727,10 +5727,6 @@
   "name": "do",
   "desc": "A dependency injection framework based on Generics."
  },
- "https://github.com/floatdrop/di": {
-  "name": "floatdrop/di",
-  "desc": "Dependency injection container built on generic methods, with child scopes, lifecycle hooks and graph validation before anything is built."
- },
  "https://github.com/uber-go/fx": {
   "name": "fx",
   "desc": "A dependency injection based application framework for Go (built on top of dig)."
