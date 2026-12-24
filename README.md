@@ -306,6 +306,7 @@ _用于实现认证与授权的库。_
 - [authula](https://github.com/Authula/authula) - 认证库与独立认证服务器，可嵌入 Go 应用，也可作为服务运行。
 - [branca](https://github.com/essentialkaos/branca) - 面向 Golang 1.15+ 的 branca 令牌[规范实现](https://github.com/tuupola/branca-spec)。
 - [casbin](https://github.com/hsluoyz/casbin) - 授权库，支持 ACL、RBAC、ABAC 等访问控制模型。
+- [clear-wicket](https://github.com/itsbrody/clear-wicket) - 面向 Traefik 的轻量级无密码 TOTP 前向认证网关。
 - [cookiestxt](https://github.com/mengzhuo/cookiestxt) - 提供 cookies.txt 文件格式的解析器。
 - [go-githubauth](https://github.com/jferrl/go-githubauth) - GitHub 认证工具：生成并使用 GitHub 应用令牌与安装令牌。
 - [go-guardian](https://github.com/shaj13/go-guardian) - Go-Guardian 是一个 Go 库，以简单、干净、惯用的方式实现强大的现代 API 与 Web 认证，支持 LDAP、Basic、Bearer 令牌与证书认证。

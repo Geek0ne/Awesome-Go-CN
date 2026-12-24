@@ -291,6 +291,10 @@
   "name": "casbin",
   "desc": "Authorization library that supports access control models like ACL, RBAC, and ABAC."
  },
+ "https://github.com/itsbrody/clear-wicket": {
+  "name": "clear-wicket",
+  "desc": "Lightweight passwordless TOTP forward-auth gateway for Traefik."
+ },
  "https://github.com/mengzhuo/cookiestxt": {
   "name": "cookiestxt",
   "desc": "provides a parser of cookies.txt file format."

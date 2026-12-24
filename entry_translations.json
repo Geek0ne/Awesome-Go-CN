@@ -3141,5 +3141,6 @@
  "https://github.com/GBerghoff/envdiff": "快照、校验并对比跨机器、CI 与容器的开发环境。",
  "https://github.com/lucky7xz/drako": "根据 TOML 配置文件构建键盘驱动的控制台 UI：将 shell 命令、TUI 与脚本排成网格，用方向键和回车键运行。",
  "https://github.com/Andrea-Cavallo/adOmnia": "本地优先的桌面应用，内置 API 客户端、Mock 服务器、负载测试、数据库与 Kafka 客户端，以及带调试功能的 Go IDE。",
- "https://github.com/DonaldMurillo/gofastr": "全栈 Web 框架，提供服务端渲染 UI、SQLite/Postgres、认证与 MCP 工具，以单一二进制文件形式交付。"
+ "https://github.com/DonaldMurillo/gofastr": "全栈 Web 框架，提供服务端渲染 UI、SQLite/Postgres、认证与 MCP 工具，以单一二进制文件形式交付。",
+ "https://github.com/itsbrody/clear-wicket": "面向 Traefik 的轻量级无密码 TOTP 前向认证网关。"
 }
