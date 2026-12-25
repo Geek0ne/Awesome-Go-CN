@@ -75,6 +75,10 @@
   "name": "deja-vu",
   "desc": "Local session memory engine and MCP server indexing transcripts across coding agents with BM25 lexical search."
  },
+ "https://github.com/YasserCR/galdor": {
+  "name": "galdor",
+  "desc": "Framework for building, orchestrating and observing AI agents."
+ },
  "https://github.com/GeiserX/genieacs-mcp": {
   "name": "genieacs-mcp",
   "desc": "MCP server that lets AI assistants search and manage TR-069 routers, ONTs and other CPE devices through GenieACS."
@@ -142,6 +146,10 @@
  "https://github.com/mark3labs/mcp-go": {
   "name": "mcp-go",
   "desc": "Go implementation of the Model Context Protocol for building MCP servers and clients in Go."
+ },
+ "https://github.com/scoutme/milk": {
+  "name": "milk",
+  "desc": "Terminal AI coding assistant that routes prompts between a low-cost primary and a premium escalation agent, keeping sessions, memory and context across model switches."
  },
  "https://github.com/olgasafonova/miro-mcp-server": {
   "name": "miro-mcp-server",
@@ -7815,6 +7823,10 @@
   "name": "go-proxy-cache",
   "desc": "Simple Reverse Proxy with Caching, written in Go, using Redis."
  },
+ "https://github.com/tx7do/go-wind-admin": {
+  "name": "go-wind-admin",
+  "desc": "Admin scaffold with a Go backend and a choice of Vue or React frontends, featuring multi-tenant RBAC, code generation, AI and workflow modules."
+ },
  "https://github.com/bmf-san/gondola": {
   "name": "gondola",
   "desc": "A YAML based golang reverse proxy."
@@ -10878,6 +10890,10 @@
  "https://github.com/abemedia/gocondense": {
   "name": "gocondense",
   "desc": "A gofmt-compatible formatter that condenses multi-line constructs onto single lines where they fit."
+ },
+ "https://github.com/ozgurcd/gograph": {
+  "name": "gograph",
+  "desc": "Call graph, change impact, test selection and architecture boundary checks for Go repositories."
  },
  "https://pkg.go.dev/golang.org/x/tools/cmd/goimports": {
   "name": "goimports",

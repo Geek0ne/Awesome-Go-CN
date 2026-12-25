@@ -148,7 +148,7 @@ TR = {
     "Scrapers": "爬虫",
     "RSS": "RSS",
     "Utility/Miscellaneous": "实用工具/杂项",
-    "Middlewares": "中间件",
+    "Middleware": "中间件",
     "Routers": "路由器",
     "DevOps Tools": "DevOps 工具",
     "Other Software": "其他软件",
@@ -159,8 +159,8 @@ TR = {
     "Tutorials": "教程",
     "Guided Learning": "引导式学习",
     # L4
-    "Actual middlewares": "实际中间件",
-    "Libraries for creating HTTP middlewares": "用于编写 HTTP 中间件的库",
+    "Actual middleware": "实际中间件",
+    "Libraries for creating HTTP middleware": "用于编写 HTTP 中间件的库",
 }
 
 # 目录里非标题但也要汉化的短句

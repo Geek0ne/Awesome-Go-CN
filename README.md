@@ -165,9 +165,9 @@
   - [版本控制](#version-control)
   - [视频](#video)
   - [Web 框架](#web-frameworks)
-    - [中间件](#middlewares)
-      - [实际中间件](#actual-middlewares)
-      - [用于编写 HTTP 中间件的库](#libraries-for-creating-http-middlewares)
+    - [中间件](#middleware)
+      - [实际中间件](#actual-middleware)
+      - [用于编写 HTTP 中间件的库](#libraries-for-creating-http-middleware)
     - [路由器](#routers)
   - [WebAssembly](#webassembly)
   - [Webhook 服务](#webhooks-server)
@@ -236,6 +236,7 @@ _用于构建 AI 应用的库。_
 - [Cynative](https://github.com/cynative/cynative) - 用于在 Go 中构建安全工程 AI 智能体的框架。默认只读、内置沙箱，并提供面向 AWS、GCP、Azure、K8s、GitHub 与 GitLab 深度调研的 45 个智能体蓝图。
 - [dakera-go](https://github.com/dakera-ai/dakera-go) - Dakera 自托管智能体记忆服务器的官方 Go 客户端 SDK，为记忆存取、会话管理、命名空间操作与衰减配置提供类型化接口。
 - [deja-vu](https://github.com/vshulcz/deja-vu) - 本地会话记忆引擎与 MCP 服务器，为各类编程智能体的对话记录建立索引，支持 BM25 词法检索。
+- [galdor](https://github.com/YasserCR/galdor) - 用于构建、编排与观测 AI 智能体的框架。
 - [genieacs-mcp](https://github.com/GeiserX/genieacs-mcp) - MCP 服务器，让 AI 助手可通过 GenieACS 搜索与管理 TR-069 路由器、ONT 及其他 CPE 设备。
 - [Genkit](https://github.com/firebase/genkit) - Google 出品的框架，用于以地道的 Go 构建 AI 驱动与智能体应用。
 - [gleann](https://github.com/tevfik/gleann) - 本地向量检索引擎、代码库智能图谱与持久化记忆，支持 MCP。
@@ -253,6 +254,7 @@ _用于构建 AI 应用的库。_
 - [LocalAI](https://github.com/mudler/LocalAI) - 开源的 OpenAI 替代方案，可自托管 AI 模型。
 - [localaik](https://github.com/harshaneel/localaik) - 以 LocalStack 风格在本地模拟 OpenAI 与 Gemini API；单个 Docker 容器，基于 llama.cpp + Gemma 3 后端。
 - [mcp-go](https://github.com/mark3labs/mcp-go) - Model Context Protocol 的 Go 实现，用于在 Go 中构建 MCP 服务器与客户端。
+- [milk](https://github.com/scoutme/milk) - 终端 AI 编程助手，在低成本主智能体与高阶升级智能体之间路由提示词，并在模型切换时保留会话、记忆与上下文。
 - [miro-mcp-server](https://github.com/olgasafonova/miro-mcp-server) - MCP 服务器，让 AI 助手可读取与编辑 Miro 看板，包括便签、形状、连接线、框架与思维导图。
 - [Ollama](https://github.com/jmorganca/ollama) - 在本地运行大语言模型。
 - [OllamaFarm](https://github.com/presbrey/ollamafarm) - 管理、负载均衡与故障转移 Ollama 实例组。
@@ -2753,6 +2755,7 @@ _用于二进制序列化的库与工具。_
 - [flue](https://github.com/karnstack/flue) - 自托管守护进程，把终端会话投送到浏览器标签页。标签页关闭后会话仍在运行。
 - [go-feature-flag](https://github.com/thomaspoignant/go-feature-flag) - 简单、完整、轻量的自托管功能开关方案，100% 开源。
 - [go-proxy-cache](https://github.com/fabiocicerchia/go-proxy-cache) - 用 Go 编写的带缓存的简易反向代理，使用 Redis。
+- [go-wind-admin](https://github.com/tx7do/go-wind-admin) - 管理后台脚手架，后端采用 Go，前端可选 Vue 或 React，内置多租户 RBAC、代码生成、AI 与工作流模块。
 - [gondola](https://github.com/bmf-san/gondola) - 基于 YAML 的 Golang 反向代理。
 - [goshs](https://github.com/patrickhener/goshs) - SimpleHTTPServer 的替代品，支持文件上传/下载、WebDAV、SFTP、SMB、TLS、认证与分享链接。
 - [Hugo Admin](https://github.com/sun-praise/hugo-admin) - Hugo 静态站点的自托管 Web 管理界面，包含 Markdown 编辑器、开发服务器控制、全文检索、主题管理与基于 gRPC 的插件。
@@ -3552,10 +3555,10 @@ _全栈 Web 框架。_
 
 **[⬆ 回到顶部](#contents)**
 
-<a id="middlewares"></a>
+<a id="middleware"></a>
 ### 中间件
 
-<a id="actual-middlewares"></a>
+<a id="actual-middleware"></a>
 #### 实际中间件
 
 - [apitally](https://github.com/apitally/apitally-go) - API 监控与分析中间件，提供指标、日志与告警，支持 Chi、Echo、Fiber 与 Gin。
@@ -3574,7 +3577,7 @@ _全栈 Web 框架。_
 - [Tollbooth](https://github.com/didip/tollbooth) - 限流的 HTTP 请求处理器。
 - [XFF](https://github.com/sebest/xff) - 处理 `X-Forwarded-For` 头部及其同类头部。
 
-<a id="libraries-for-creating-http-middlewares"></a>
+<a id="libraries-for-creating-http-middleware"></a>
 #### 用于编写 HTTP 中间件的库
 
 - [alice](https://github.com/justinas/alice) - Go 的 painless 中间件链式组合。
@@ -3723,6 +3726,7 @@ _源代码分析工具，也称静态应用安全测试（SAST）工具。_
 - [go-mod-outdated](https://github.com/psampaz/go-mod-outdated) - 轻松找出 Go 项目的过期依赖。
 - [goast-viewer](https://github.com/yuroyoro/goast-viewer) - 基于 Web 的 Golang AST 可视化工具。
 - [gocondense](https://github.com/abemedia/gocondense) - 与 gofmt 兼容的格式化工具，能放得下时把多行结构压缩为单行。
+- [gograph](https://github.com/ozgurcd/gograph) - 面向 Go 仓库的调用图、变更影响、测试选择与架构边界检查工具。
 - [goimports](https://pkg.go.dev/golang.org/x/tools/cmd/goimports) - 自动修复（增删）Go import 的工具。
 - [golang-ifood-sdk](https://github.com/arxdsilva/golang-ifood-sdk) - iFood 的 API SDK。
 - [golangci-lint](https://github.com/golangci/golangci-lint) 快速的 Go linter 运行器。并行运行 linter、使用缓存、支持 `yaml` 配置、与主流 IDE 集成，并内置数十个 linter。

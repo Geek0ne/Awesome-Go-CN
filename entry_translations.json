@@ -3142,5 +3142,9 @@
  "https://github.com/lucky7xz/drako": "根据 TOML 配置文件构建键盘驱动的控制台 UI：将 shell 命令、TUI 与脚本排成网格，用方向键和回车键运行。",
  "https://github.com/Andrea-Cavallo/adOmnia": "本地优先的桌面应用，内置 API 客户端、Mock 服务器、负载测试、数据库与 Kafka 客户端，以及带调试功能的 Go IDE。",
  "https://github.com/DonaldMurillo/gofastr": "全栈 Web 框架，提供服务端渲染 UI、SQLite/Postgres、认证与 MCP 工具，以单一二进制文件形式交付。",
- "https://github.com/itsbrody/clear-wicket": "面向 Traefik 的轻量级无密码 TOTP 前向认证网关。"
+ "https://github.com/itsbrody/clear-wicket": "面向 Traefik 的轻量级无密码 TOTP 前向认证网关。",
+ "https://github.com/YasserCR/galdor": "用于构建、编排与观测 AI 智能体的框架。",
+ "https://github.com/ozgurcd/gograph": "面向 Go 仓库的调用图、变更影响、测试选择与架构边界检查工具。",
+ "https://github.com/scoutme/milk": "终端 AI 编程助手，在低成本主智能体与高阶升级智能体之间路由提示词，并在模型切换时保留会话、记忆与上下文。",
+ "https://github.com/tx7do/go-wind-admin": "管理后台脚手架，后端采用 Go，前端可选 Vue 或 React，内置多租户 RBAC、代码生成、AI 与工作流模块。"
 }
