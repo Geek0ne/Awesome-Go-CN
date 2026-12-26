@@ -455,6 +455,10 @@
   "name": "x509proxy",
   "desc": "Library to handle X509 proxy certificates."
  },
+ "https://github.com/kslamph/bip39-hdwallet": {
+  "name": "bip39-hdwallet",
+  "desc": "Go implementations of BIP39 mnemonic codes and BIP32/BIP44 hierarchical deterministic wallets."
+ },
  "https://github.com/cometbft/cometbft": {
   "name": "cometbft",
   "desc": "A distributed, Byzantine fault-tolerant, deterministic state machine replication engine. It is a fork of Tendermint Core and implements the Tendermint consensus algorithm."
@@ -7859,6 +7863,10 @@
   "name": "nsq",
   "desc": "A realtime distributed messaging platform."
  },
+ "https://github.com/ntt0601zcoder/open-streamer": {
+  "name": "open-streamer",
+  "desc": "Live media server with RTMP, RTSP, SRT, HLS and DASH, input failover, transcoding, DVR, a REST API and a web console."
+ },
  "https://github.com/openrundev/openrun": {
   "name": "OpenRun",
   "desc": "Open-source alternative to Google Cloud Run and AWS App Runner. Easily deploy internal tools across a team."
@@ -11551,6 +11559,10 @@
   "name": "Pomerium",
   "desc": "Pomerium is an identity-aware access proxy."
  },
+ "https://github.com/CodesWhat/portwing": {
+  "name": "portwing",
+  "desc": "Remote Docker agent that exposes an authenticated Docker API proxy or connects out over WebSocket."
+ },
  "https://github.com/alouche/rodent": {
   "name": "Rodent",
   "desc": "Rodent helps you manage Go versions, projects and track dependencies."
@@ -11594,6 +11606,10 @@
  "https://github.com/Cepat-Kilat-Teknologi/snmp-olt-zte": {
   "name": "snmp-olt-zte",
   "desc": "REST API for monitoring ZTE C320 and C300 GPON OLTs over SNMP."
+ },
+ "https://github.com/CodesWhat/sockguard": {
+  "name": "sockguard",
+  "desc": "Default-deny Docker socket proxy with YAML rules by method and path, request body inspection and JSON audit logs."
  },
  "https://github.com/sortie-ai/sortie": {
   "name": "sortie",

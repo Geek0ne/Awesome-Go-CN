@@ -355,6 +355,7 @@ _用于实现认证与授权的库。_
 
 _用于开发区块链的工具。_
 
+- [bip39-hdwallet](https://github.com/kslamph/bip39-hdwallet) - BIP39 助记词与 BIP32/BIP44 分层确定性钱包的 Go 实现。
 - [cometbft](https://github.com/cometbft/cometbft) - 分布式的拜占庭容错确定性状态机复制引擎。它是 Tendermint Core 的分支，并实现了 Tendermint 共识算法。
 - [cosmos-sdk](https://github.com/cosmos/cosmos-sdk) - 用于在 Cosmos 生态中构建公链的框架。
 - [erpc](https://github.com/erpc/erpc) - 面向 EVM 与 Solana 链的容错 RPC 代理，具备缓存、故障转移、对冲请求与限流。
@@ -2764,6 +2765,7 @@ _用于二进制序列化的库与工具。_
 - [Moxy](https://github.com/sinhashubham95/moxy) - Moxy 是一个简易的 mock 与代理应用服务器，你可以创建 mock 端点，在端点没有 mock 时自动转为代理转发。
 - [nginx-prometheus](https://github.com/blind-oracle/nginx-prometheus) - Nginx 日志解析器与 Prometheus 导出器。
 - [nsq](https://nsq.io/) - 实时分布式消息平台。
+- [open-streamer](https://github.com/ntt0601zcoder/open-streamer) - 直播媒体服务器，支持 RTMP、RTSP、SRT、HLS 与 DASH，具备输入故障切换、转码、DVR、REST API 与 Web 控制台。
 - [OpenRun](https://github.com/openrundev/openrun) - Google Cloud Run 与 AWS App Runner 的开源替代方案。轻松在团队内部署内部工具。
 - [pocketbase](https://github.com/pocketbase/pocketbase) - PocketBase 是一个单文件的实时后端，内嵌数据库（SQLite）并带实时订阅、内置认证管理等能力。
 - [protoxy](https://github.com/camgraff/protoxy) - 把 JSON 请求体转换为 Protocol Buffers 的代理服务器。
@@ -3924,6 +3926,7 @@ _使用 Go 编写的软件。_
 - [podinfo](https://github.com/stefanprodan/podinfo) - Podinfo 是用 Go 编写的小型 Web 应用，展示在 Kubernetes 中运行微服务的最佳实践。Flux 与 Flagger 等 CNCF 项目使用 Podinfo 进行端到端测试与工作坊演示。
 - [podman-tui](https://github.com/containers/podman-tui) - 用于管理 Podman 的终端 UI。
 - [Pomerium](https://github.com/pomerium/pomerium) - Pomerium 是身份感知访问代理。
+- [portwing](https://github.com/CodesWhat/portwing) - 远程 Docker 代理，提供带认证的 Docker API 代理，或通过 WebSocket 向外建立连接。
 - [Rodent](https://github.com/alouche/rodent) - Rodent 帮助你管理 Go 版本、项目并追踪依赖。
 - [s3-proxy](https://github.com/oxyno-zeta/s3-proxy) - S3 代理，支持 GET、PUT 与 DELETE 方法以及认证（OpenID Connect 与 Basic Auth）。
 - [s3gof3r](https://github.com/rlmcpherson/s3gof3r) - 小型工具/库，针对大对象进出 Amazon S3 的高速传输做了优化。
@@ -3935,6 +3938,7 @@ _使用 Go 编写的软件。_
 - [sigma](https://github.com/go-sigma/sigma) - OCI 原生容器镜像注册表，支持 OCI 原生产物、产物扫描、镜像构建等。
 - [skm](https://github.com/TimothyYe/skm) - SKM 是简单强大的 SSH 密钥管理器，帮你轻松管理多个 SSH 密钥！
 - [snmp-olt-zte](https://github.com/Cepat-Kilat-Teknologi/snmp-olt-zte) - 通过 SNMP 监控 ZTE C320 与 C300 GPON OLT 的 REST API。
+- [sockguard](https://github.com/CodesWhat/sockguard) - 默认拒绝的 Docker socket 代理，按请求方法与路径配置 YAML 规则，支持请求体检查与 JSON 审计日志。
 - [sortie](https://github.com/sortie-ai/sortie) - 把追踪器工单转为自主的编码智能体会话。
 - [Spinifex](https://github.com/mulgadc/spinifex) - 自托管、兼容 AWS 的云平台，为裸金属、边缘与本地基础设施提供 EC2、EBS、S3、VPC 与 IAM API。
 - [StatusOK](https://github.com/sanathp/statusok) - 监控你的网站与 REST API。当服务器宕机或响应时间超出预期时，通过 Slack、邮件通知你。
