@@ -887,7 +887,7 @@ _支持记录过期、内存分布式数据存储，或文件型数据库内存�
 - [libradb](https://github.com/amit-davidson/LibraDB) - LibraDB 是一个不足 1000 行代码的简易数据库，适合学习。
 - [LinDB](https://github.com/lindb/lindb) - LinDB 是可扩展、高性能、高可用的分布式时序数据库。
 - [lotusdb](https://github.com/flower-corp/lotusdb) - 兼容 LSM 与 B+ 树的快速键值数据库。
-- [lynxdb](https://github.com/lynxbase/lynxdb) - 轻量级列式日志分析数据库，配有受 SPL 启发的管道式查询语言。
+- [lynxdb](https://github.com/lynxbase/lynxdb) - 面向日志与非结构化数据的 S3 原生搜索与列式分析数据库，提供 PPL、SQL 与 LogSQL 查询前端。
 - [MemHop](https://github.com/qyiun666/MemHop) - 面向 AI 智能体的嵌入式认知记忆数据库。六层架构（L0-L5）、Dream 整合管线、三通道 RRF 检索（BM25 + f16 向量 + 实体）、单一 .meh 文件、纯 Go、零基础设施。
 - [Milvus](https://github.com/milvus-io/milvus) - Milvus 是用于嵌入管理、分析与搜索的向量数据库。
 - [minisql](https://github.com/RichardKnop/minisql) - 嵌入式单文件 SQL 数据库。
@@ -1179,6 +1179,7 @@ _有助于构建分布式系统的软件包。_
 - [gorpc](https://github.com/valyala/gorpc) - 简单、快速、可扩展的高负载 RPC 库。
 - [grpc-go](https://github.com/grpc/grpc-go) - gRPC 的 Go 语言实现。基于 HTTP/2 的 RPC。
 - [health](https://github.com/schigh/health) - 面向 Go 服务的健康检查器，支持 Kubernetes 探针。
+- [hedge](https://github.com/flowerinthenight/hedge) - 基于 Cloud Spanner 与 spindle 构建的集群成员管理库。
 - [hprose](https://github.com/hprose/hprose-golang) - 非常适合新手的 RPC 库，现已支持 25+ 种语言。
 - [jsonrpc](https://github.com/osamingo/jsonrpc) - jsonrpc 包帮助实现 JSON-RPC 2.0。
 - [jsonrpc](https://github.com/ybbus/jsonrpc) - JSON-RPC 2.0 HTTP 客户端实现。
@@ -1206,6 +1207,7 @@ _有助于构建分布式系统的软件包。_
 - [Semaphore](https://github.com/jexia/semaphore) - 直观的（微）服务编排器。
 - [servicepack](https://github.com/psyb0t/servicepack) - 在单个二进制中并发运行多个服务的框架，可本地运行，也可跨机器分布式运行。
 - [sleuth](https://github.com/ursiform/sleuth) - 用于 HTTP 服务之间无主 P2P 自动发现与 RPC 的库（基于 [ZeroMQ](https://github.com/zeromq/libzmq)）。
+- [spindle](https://github.com/flowerinthenight/spindle) - 基于 Google Cloud Spanner 与 TrueTime 构建的分布式锁库。
 - [sponge](https://github.com/zhufuyi/sponge) - 集成了代码自动生成、gin 与 grpc 框架及基础开发框架的分布式开发框架。
 - [Tarmac](https://github.com/tarmac-project/tarmac) - 使用 WebAssembly 编写函数、微服务或单体应用的框架。
 - [Temporal](https://github.com/temporalio/sdk-go) - 持久化执行系统，让代码具备容错能力并保持简单。
