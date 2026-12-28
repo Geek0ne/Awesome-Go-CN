@@ -3152,5 +3152,7 @@
  "https://github.com/kslamph/bip39-hdwallet": "BIP39 助记词与 BIP32/BIP44 分层确定性钱包的 Go 实现。",
  "https://github.com/ntt0601zcoder/open-streamer": "直播媒体服务器，支持 RTMP、RTSP、SRT、HLS 与 DASH，具备输入故障切换、转码、DVR、REST API 与 Web 控制台。",
  "https://github.com/flowerinthenight/hedge": "基于 Cloud Spanner 与 spindle 构建的集群成员管理库。",
- "https://github.com/flowerinthenight/spindle": "基于 Google Cloud Spanner 与 TrueTime 构建的分布式锁库。"
+ "https://github.com/flowerinthenight/spindle": "基于 Google Cloud Spanner 与 TrueTime 构建的分布式锁库。",
+ "https://github.com/bshome19/rateshield": "带内存与 Redis 存储的限流器，Redis 不可用时回退为单机限流，提供 net/http、Gin、Echo、Fiber 与 Chi 中间件。",
+ "https://github.com/motiv8-team/go-ua-parser": "HTTP User-Agent 解析器，可识别浏览器、操作系统、设备与机器人，支持 Client Hints。"
 }

@@ -8619,6 +8619,10 @@
   "name": "go-querystring",
   "desc": "Go library for encoding structs into URL query parameters."
  },
+ "https://github.com/motiv8-team/go-ua-parser": {
+  "name": "go-ua-parser",
+  "desc": "HTTP User-Agent parser that detects browsers, operating systems, devices, and bots, with Client Hints support."
+ },
  "https://github.com/emersion/go-vcard": {
   "name": "go-vcard",
   "desc": "Parse and format vCard."
@@ -10514,6 +10518,10 @@
  "https://github.com/bobg/mid": {
   "name": "mid",
   "desc": "Miscellaneous HTTP middleware features: idiomatic error return from handlers; receive/respond with JSON data; request tracing; and more."
+ },
+ "https://github.com/bshome19/rateshield": {
+  "name": "rateshield",
+  "desc": "Rate limiter with in-memory and Redis stores that falls back to per-server limits when Redis is unavailable, with middleware for net/http, Gin, Echo, Fiber and Chi."
  },
  "https://github.com/rookie-ninja/rk-gin": {
   "name": "rk-gin",

@@ -3018,6 +3018,7 @@ _用于解析与处理文本的库。_
 - [go-fasttld](https://github.com/elliotwutingfeng/go-fasttld) - 高性能高效的顶级域（eTLD）提取模块。
 - [go-nmea](https://github.com/adrianmo/go-nmea) - Go 语言的 NMEA 解析库。
 - [go-querystring](https://github.com/google/go-querystring) - 用于把结构体编码为 URL 查询参数的 Go 库。
+- [go-ua-parser](https://github.com/motiv8-team/go-ua-parser) - HTTP User-Agent 解析器，可识别浏览器、操作系统、设备与机器人，支持 Client Hints。
 - [go-vcard](https://github.com/emersion/go-vcard) - 解析与格式化 vCard。
 - [godump](https://github.com/yassinebenaid/godump) - 轻松美化打印任意 Go 变量，可作为 Go `fmt.Printf("%#v")` 的替代。
 - [godump (goforj)](https://github.com/goforj/godump) - 以 Laravel/Symfony 风格 dump 美化打印 Go 结构体，具备完整类型信息、彩色 CLI 输出、循环检测与私有字段访问。
@@ -3576,6 +3577,7 @@ _全栈 Web 框架。_
 - [Limiter](https://github.com/ulule/limiter) - Go 极简的限流中间件。
 - [ln-paywall](https://github.com/philippgille/ln-paywall) - Go 中间件，借助闪电网络（比特币）按请求计费实现 API 变现。
 - [mid](https://github.com/bobg/mid) - 杂项 HTTP 中间件特性：处理器惯用的错误返回；以 JSON 数据收发；请求追踪等。
+- [rateshield](https://github.com/bshome19/rateshield) - 带内存与 Redis 存储的限流器，Redis 不可用时回退为单机限流，提供 net/http、Gin、Echo、Fiber 与 Chi 中间件。
 - [rk-gin](https://github.com/rookie-ninja/rk-gin) - Gin 框架的中间件，配备日志、指标、认证、追踪等。
 - [rk-grpc](https://github.com/rookie-ninja/rk-grpc) - gRPC 的中间件，配备日志、指标、认证、追踪等。
 - [Tollbooth](https://github.com/didip/tollbooth) - 限流的 HTTP 请求处理器。
