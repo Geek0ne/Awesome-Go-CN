@@ -2708,7 +2708,6 @@
  "https://github.com/sirnewton01/godbg": "基于 Web 的 gdb 前端应用。",
  "https://gogs.io/": "用 Go 编程语言实现的自托管 Git 服务。",
  "https://github.com/jkaninda/goma-gateway": "轻量 API 网关与反向代理，具备声明式配置、健壮的中间件，并支持 REST、GraphQL、TCP、UDP 与 gRPC。",
- "https://github.com/inconshreveable/gonative": "创建 Go 构建的工具，可交叉编译到所有平台，同时仍使用启用 Cgo 的标准库版本。",
  "https://github.com/ahmetalpbalkan/govvv": "「go build」封装，轻松把版本信息注入 Go 二进制文件。",
  "https://github.com/yaronsumel/grapes": "轻量工具，用于便捷地通过 ssh 分发命令。",
  "https://github.com/moovweb/gvm": "GVM 提供管理 Go 版本的接口。",
@@ -3154,5 +3153,8 @@
  "https://github.com/flowerinthenight/hedge": "基于 Cloud Spanner 与 spindle 构建的集群成员管理库。",
  "https://github.com/flowerinthenight/spindle": "基于 Google Cloud Spanner 与 TrueTime 构建的分布式锁库。",
  "https://github.com/bshome19/rateshield": "带内存与 Redis 存储的限流器，Redis 不可用时回退为单机限流，提供 net/http、Gin、Echo、Fiber 与 Chi 中间件。",
- "https://github.com/motiv8-team/go-ua-parser": "HTTP User-Agent 解析器，可识别浏览器、操作系统、设备与机器人，支持 Client Hints。"
+ "https://github.com/motiv8-team/go-ua-parser": "HTTP User-Agent 解析器，可识别浏览器、操作系统、设备与机器人，支持 Client Hints。",
+ "https://github.com/gotenberg/gotenberg": "基于 Docker 的 API，用于将文档、HTML 和网页转换为 PDF，支持合并、签名与归档。",
+ "https://github.com/lenny-ts/caddy-analyzer": "专注于安全的 Caddy v2 日志分析器，涵盖 26 种攻击类别，采用双通道检测引擎，并支持基于 iptables 的实时封禁。",
+ "https://github.com/linhn0617/clio": "对 Claude Code 对话历史进行本地全文搜索，提供 CLI 与 MCP 服务器两种形态，底层基于 SQLite FTS5。"
 }

@@ -3849,6 +3849,7 @@ _使用 Go 编写的软件。_
 - [Balerter](https://github.com/balerter/balerter) - 自托管的基于脚本的告警管理器。
 - [Blast](https://github.com/dave/blast) - 用于 API 负载测试与批处理作业的简单工具。
 - [bombardier](https://github.com/codesenberg/bombardier) - 快速的跨平台 HTTP 基准测试工具。
+- [caddy-analyzer](https://github.com/lenny-ts/caddy-analyzer) - 专注于安全的 Caddy v2 日志分析器，涵盖 26 种攻击类别，采用双通道检测引擎，并支持基于 iptables 的实时封禁。
 - [cassowary](https://github.com/rogerwelin/cassowary) - 用 Go 编写的现代化跨平台 HTTP 负载测试工具。
 - [chaosmonkey](https://github.com/Netflix/chaosmonkey) - 弹性工具，帮助应用容忍随机的实例故障。
 - [colima](https://github.com/abiosoft/colima) - macOS（及 Linux）上的容器运行时，配置极少。
@@ -3883,7 +3884,6 @@ _使用 Go 编写的软件。_
 - [godbg](https://github.com/sirnewton01/godbg) - 基于 Web 的 gdb 前端应用。
 - [Gogs](https://gogs.io/) - 用 Go 编程语言实现的自托管 Git 服务。
 - [goma-gateway](https://github.com/jkaninda/goma-gateway) - 轻量 API 网关与反向代理，具备声明式配置、健壮的中间件，并支持 REST、GraphQL、TCP、UDP 与 gRPC。
-- [gonative](https://github.com/inconshreveable/gonative) - 创建 Go 构建的工具，可交叉编译到所有平台，同时仍使用启用 Cgo 的标准库版本。
 - [govvv](https://github.com/ahmetalpbalkan/govvv) - 「go build」封装，轻松把版本信息注入 Go 二进制文件。
 - [grapes](https://github.com/yaronsumel/grapes) - 轻量工具，用于便捷地通过 ssh 分发命令。
 - [GVM](https://github.com/moovweb/gvm) - GVM 提供管理 Go 版本的接口。
@@ -3978,6 +3978,7 @@ _使用 Go 编写的软件。_
 - [chicha-isotope-map](https://github.com/matveynator/chicha-isotope-map) - 自托管的公开辐射图，用于导入、分析与可视化测量轨迹。
 - [Circuit](https://github.com/gocircuit/circuit) - Circuit 是可编程的平台即服务（PaaS）和/或基础设施即服务（IaaS）平台，用于管理、发现、同步与编排构成云应用的服务与主机。
 - [claude-grep](https://github.com/evoleinik/claude-grep) - 用正则与语义（向量）搜索检索 Claude Code 会话历史。
+- [clio](https://github.com/linhn0617/clio) - 对 Claude Code 对话历史进行本地全文搜索，提供 CLI 与 MCP 服务器两种形态，底层基于 SQLite FTS5。
 - [Comcast](https://github.com/tylertreat/Comcast) - 模拟不良网络连接。
 - [confd](https://github.com/kelseyhightower/confd) - 借助模板以及 etcd 或 consul 的数据管理本地应用配置文件。
 - [crawley](https://github.com/s0rg/crawley) - 面向 cli 的网页抓取器/爬虫。
@@ -4003,6 +4004,7 @@ _使用 Go 编写的软件。_
 - [GoNB](https://github.com/janpfeifer/gonb) - 用 Jupyter Notebook 进行交互式 Go 编程（同样适用于 VSCode、Binder 与 Google 的 Colab）。
 - [GooseForum](https://github.com/leancodebox/GooseForum) - 用 Go、Vue 与 Tailwind CSS 构建的自托管论坛平台。
 - [Gor](https://github.com/buger/gor) - HTTP 流量复制工具，可实时把流量从生产环境重放到 stage/dev 环境。
+- [Gotenberg](https://github.com/gotenberg/gotenberg) - 基于 Docker 的 API，用于将文档、HTML 和网页转换为 PDF，支持合并、签名与归档。
 - [gotermfx](https://github.com/mohamedation/gotermfx) - 零依赖的终端动画 CLI，内置多种特效并提供简洁 API 供自定义动画。
 - [Guora](https://github.com/meloalright/guora) - 用 Go 编写的自托管类 Quora Web 应用。
 - [GURL](https://github.com/matveynator/gurl) - 当 CURL 说你的 SSL 库太旧时 —— 用 GURL。一个文件，零 SSL 依赖。

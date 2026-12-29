@@ -11251,6 +11251,10 @@
   "name": "bombardier",
   "desc": "Fast cross-platform HTTP benchmarking tool."
  },
+ "https://github.com/lenny-ts/caddy-analyzer": {
+  "name": "caddy-analyzer",
+  "desc": "Security-focused log analyzer for Caddy v2 with 26 attack categories, dual-pass detection engine, and real-time iptables blocking."
+ },
  "https://github.com/rogerwelin/cassowary": {
   "name": "cassowary",
   "desc": "Modern cross-platform HTTP load-testing tool written in Go."
@@ -11386,10 +11390,6 @@
  "https://github.com/jkaninda/goma-gateway": {
   "name": "goma-gateway",
   "desc": "A Lightweight API Gateway and Reverse Proxy with declarative config, robust middleware, and support for REST, GraphQL, TCP, UDP, and gRPC."
- },
- "https://github.com/inconshreveable/gonative": {
-  "name": "gonative",
-  "desc": "Tool which creates a build of Go that can cross compile to all platforms while still using the Cgo-enabled versions of the stdlib packages."
  },
  "https://github.com/ahmetalpbalkan/govvv": {
   "name": "govvv",
@@ -11743,6 +11743,10 @@
   "name": "claude-grep",
   "desc": "Search Claude Code session history with regex and semantic (vector) search."
  },
+ "https://github.com/linhn0617/clio": {
+  "name": "clio",
+  "desc": "Local full-text search over Claude Code conversation history, as a CLI and an MCP server, backed by SQLite FTS5."
+ },
  "https://github.com/tylertreat/Comcast": {
   "name": "Comcast",
   "desc": "Simulate bad network connections."
@@ -11842,6 +11846,10 @@
  "https://github.com/buger/gor": {
   "name": "Gor",
   "desc": "Http traffic replication tool, for replaying traffic from production to stage/dev environments in real-time."
+ },
+ "https://github.com/gotenberg/gotenberg": {
+  "name": "Gotenberg",
+  "desc": "A Docker-based API for converting documents, HTML and web pages to PDF, with merging, signing and archiving."
  },
  "https://github.com/mohamedation/gotermfx": {
   "name": "gotermfx",
