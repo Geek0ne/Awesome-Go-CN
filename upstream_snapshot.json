@@ -2187,6 +2187,10 @@
   "name": "migrator",
   "desc": "MySQL database migrator designed to run migrations to your features and manage database schema update with intuitive go code."
  },
+ "https://github.com/lukaszbudnik/migrator": {
+  "name": "migrator",
+  "desc": "Database migration tool and Go library for single-schema and multi-tenant (schema-per-tenant) PostgreSQL, MySQL, SQL Server, and MongoDB."
+ },
  "https://github.com/ichtrojan/olympian": {
   "name": "olympian",
   "desc": "Database migration library with a fluent schema builder for PostgreSQL, MySQL and SQLite."

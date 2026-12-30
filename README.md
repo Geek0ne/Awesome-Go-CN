@@ -934,6 +934,7 @@ _支持记录过期、内存分布式数据存储，或文件型数据库内存�
 - [migrate](https://github.com/golang-migrate/migrate) - 数据库迁移。提供 CLI 与 Golang 库。
 - [migrator](https://github.com/lopezator/migrator) - 极简的 Go 数据库迁移库。
 - [migrator](https://github.com/larapulse/migrator) - MySQL 数据库迁移器，用直观的 Go 代码执行迁移并管理数据库结构更新。
+- [migrator](https://github.com/lukaszbudnik/migrator) - 数据库迁移工具兼 Go 库，支持单 schema 与多租户（每租户独立 schema）模式的 PostgreSQL、MySQL、SQL Server 与 MongoDB。
 - [olympian](https://github.com/ichtrojan/olympian) - 数据库迁移库，为 PostgreSQL、MySQL 与 SQLite 提供流畅的 schema 构建器。
 - [schema](https://github.com/adlio/schema) - 可将 schema 迁移嵌入 Go 二进制文件中、供 database/sql 兼容数据库使用的库。
 - [skeema](https://github.com/skeema/skeema) - 面向 MySQL 的纯 SQL 结构管理系统，支持分片与外部在线结构变更工具。

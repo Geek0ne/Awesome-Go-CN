@@ -3156,5 +3156,6 @@
  "https://github.com/motiv8-team/go-ua-parser": "HTTP User-Agent 解析器，可识别浏览器、操作系统、设备与机器人，支持 Client Hints。",
  "https://github.com/gotenberg/gotenberg": "基于 Docker 的 API，用于将文档、HTML 和网页转换为 PDF，支持合并、签名与归档。",
  "https://github.com/lenny-ts/caddy-analyzer": "专注于安全的 Caddy v2 日志分析器，涵盖 26 种攻击类别，采用双通道检测引擎，并支持基于 iptables 的实时封禁。",
- "https://github.com/linhn0617/clio": "对 Claude Code 对话历史进行本地全文搜索，提供 CLI 与 MCP 服务器两种形态，底层基于 SQLite FTS5。"
+ "https://github.com/linhn0617/clio": "对 Claude Code 对话历史进行本地全文搜索，提供 CLI 与 MCP 服务器两种形态，底层基于 SQLite FTS5。",
+ "https://github.com/lukaszbudnik/migrator": "数据库迁移工具兼 Go 库，支持单 schema 与多租户（每租户独立 schema）模式的 PostgreSQL、MySQL、SQL Server 与 MongoDB。"
 }
