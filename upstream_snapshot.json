@@ -2017,7 +2017,7 @@
  },
  "https://github.com/lynxbase/lynxdb": {
   "name": "lynxdb",
-  "desc": "S3-native search and columnar analytics database for logs and unstructured data, with PPL, SQL and LogSQL query frontends."
+  "desc": "S3-native search and columnar analytics database for logs and unstructured data, with SQL and PPL query frontends."
  },
  "https://github.com/qyiun666/MemHop": {
   "name": "MemHop",

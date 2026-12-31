@@ -887,7 +887,7 @@ _支持记录过期、内存分布式数据存储，或文件型数据库内存�
 - [libradb](https://github.com/amit-davidson/LibraDB) - LibraDB 是一个不足 1000 行代码的简易数据库，适合学习。
 - [LinDB](https://github.com/lindb/lindb) - LinDB 是可扩展、高性能、高可用的分布式时序数据库。
 - [lotusdb](https://github.com/flower-corp/lotusdb) - 兼容 LSM 与 B+ 树的快速键值数据库。
-- [lynxdb](https://github.com/lynxbase/lynxdb) - 面向日志与非结构化数据的 S3 原生搜索与列式分析数据库，提供 PPL、SQL 与 LogSQL 查询前端。
+- [lynxdb](https://github.com/lynxbase/lynxdb) - 面向日志与非结构化数据的 S3 原生搜索与列式分析数据库，提供 SQL 与 PPL 查询前端。
 - [MemHop](https://github.com/qyiun666/MemHop) - 面向 AI 智能体的嵌入式认知记忆数据库。六层架构（L0-L5）、Dream 整合管线、三通道 RRF 检索（BM25 + f16 向量 + 实体）、单一 .meh 文件、纯 Go、零基础设施。
 - [Milvus](https://github.com/milvus-io/milvus) - Milvus 是用于嵌入管理、分析与搜索的向量数据库。
 - [minisql](https://github.com/RichardKnop/minisql) - 嵌入式单文件 SQL 数据库。
