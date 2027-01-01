@@ -27,6 +27,10 @@
   "name": "Aetheris",
   "desc": "AI Agent execution runtime with event sourcing, checkpoint recovery, and At-Most-Once execution guarantee. Written in Go."
  },
+ "https://github.com/wainmann/agent-manager": {
+  "name": "agent-manager",
+  "desc": "Terminal app that runs AI coding agent CLIs side by side in persistent tmux sessions, with live status and diff review."
+ },
  "https://github.com/agenticenv/agent-sdk-go": {
   "name": "agent-sdk-go",
   "desc": "Framework for building stateful AI agents in Go."
@@ -7867,6 +7871,10 @@
   "name": "Moxy",
   "desc": "Moxy is a simple mocker and proxy application server, you can create mock endpoints as well as proxy requests in case no mock exists for the endpoint."
  },
+ "https://github.com/mintance/nginx-clickhouse": {
+  "name": "nginx-clickhouse",
+  "desc": "NGINX access log parser and exporter to ClickHouse."
+ },
  "https://github.com/blind-oracle/nginx-prometheus": {
   "name": "nginx-prometheus",
   "desc": "Nginx log parser and exporter to Prometheus."
@@ -8926,10 +8934,6 @@
  "https://github.com/circa10a/go-aws-news": {
   "name": "go-aws-news",
   "desc": "Go application and library to fetch what's new from AWS."
- },
- "https://github.com/axelspringer/go-chronos": {
-  "name": "go-chronos",
-  "desc": "Go library for interacting with the [Chronos](https://mesos.github.io/chronos/) Job Scheduler"
  },
  "https://github.com/andygrunwald/go-gerrit": {
   "name": "go-gerrit",
@@ -12942,6 +12946,10 @@
  "https://gosamples.dev/": {
   "name": "Gosamples",
   "desc": "Collection of code snippets that let you solve everyday code problems."
+ },
+ "https://depot.dev/blog/graceful-shutdown-in-go": {
+  "name": "Graceful Shutdown in Go",
+  "desc": "Shut down servers and background workers cleanly with signals, contexts, and wait groups."
  },
  "https://hasura.io/learn/graphql/backend-stack/languages/go/": {
   "name": "GraphQL with Go",

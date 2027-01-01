@@ -2120,7 +2120,6 @@
  "https://github.com/shurcooL/githubql": "用于访问 GitHub GraphQL API v4 的 Go 库。",
  "https://github.com/ctreminiom/go-atlassian": "用于访问 [Atlassian Cloud](https://www.atlassian.com/enterprise/cloud) 服务（Jira、Jira Service Management、Jira Agile、Confluence、Admin Cloud）的 Go 库。",
  "https://github.com/circa10a/go-aws-news": "用于获取 AWS「What's New」的 Go 应用与库。",
- "https://github.com/axelspringer/go-chronos": "与 [Chronos](https://mesos.github.io/chronos/) 作业调度器交互的 Go 客户端库。",
  "https://github.com/andygrunwald/go-gerrit": "[Gerrit Code Review](https://www.gerritcodereview.com/) 的 Go 客户端库。",
  "https://github.com/PaulRosset/go-hacknews": "精简的 HackerNews API Go 客户端。",
  "https://github.com/abdullahselek/go-here": "围绕 HERE 基于位置 API 的 Go 客户端库。",
@@ -3157,5 +3156,8 @@
  "https://github.com/gotenberg/gotenberg": "基于 Docker 的 API，用于将文档、HTML 和网页转换为 PDF，支持合并、签名与归档。",
  "https://github.com/lenny-ts/caddy-analyzer": "专注于安全的 Caddy v2 日志分析器，涵盖 26 种攻击类别，采用双通道检测引擎，并支持基于 iptables 的实时封禁。",
  "https://github.com/linhn0617/clio": "对 Claude Code 对话历史进行本地全文搜索，提供 CLI 与 MCP 服务器两种形态，底层基于 SQLite FTS5。",
- "https://github.com/lukaszbudnik/migrator": "数据库迁移工具兼 Go 库，支持单 schema 与多租户（每租户独立 schema）模式的 PostgreSQL、MySQL、SQL Server 与 MongoDB。"
+ "https://github.com/lukaszbudnik/migrator": "数据库迁移工具兼 Go 库，支持单 schema 与多租户（每租户独立 schema）模式的 PostgreSQL、MySQL、SQL Server 与 MongoDB。",
+ "https://depot.dev/blog/graceful-shutdown-in-go": "借助信号、context 与 WaitGroup 优雅关闭服务器与后台 worker。",
+ "https://github.com/mintance/nginx-clickhouse": "将 NGINX 访问日志解析并导出到 ClickHouse。",
+ "https://github.com/wainmann/agent-manager": "在持久化 tmux 会话中并排运行多个 AI 编程智能体 CLI 的终端应用，支持实时状态与 diff 审查。"
 }

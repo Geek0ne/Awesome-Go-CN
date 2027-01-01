@@ -224,6 +224,7 @@ _用于构建 AI 应用的库。_
 
 - [AegisFlow](https://github.com/saivedant169/AegisFlow) - AI 网关，面向 10+ 服务商统一路由、加固与监控 LLM 流量。兼容 OpenAI API，支持 WASM 策略插件、金丝雀发布与实时仪表盘。
 - [Aetheris](https://github.com/Colin4k1024/Aetheris) - AI Agent 执行运行时，支持事件溯源、检查点恢复，并提供 At-Most-Once 执行保证。以 Go 编写。
+- [agent-manager](https://github.com/wainmann/agent-manager) - 在持久化 tmux 会话中并排运行多个 AI 编程智能体 CLI 的终端应用，支持实时状态与 diff 审查。
 - [agent-sdk-go](https://github.com/agenticenv/agent-sdk-go) - 用于在 Go 中构建有状态 AI 智能体的框架。
 - [agy-mcp](https://github.com/tphakala/agy-mcp) - Model Context Protocol（MCP）服务器，封装 Antigravity CLI 以运行提示词与同行评审。
 - [ai](https://github.com/joakimcarlsson/ai) - Go 工具集，用于跨多家服务商构建 AI 智能体与应用，统一提供 LLM、嵌入、工具调用与 MCP 集成。
@@ -2766,6 +2767,7 @@ _用于二进制序列化的库与工具。_
 - [lets-proxy2](https://github.com/rekby/lets-proxy2) - 用于处理 https 的反向代理，可从 Let's Encrypt 即时签发证书。
 - [minio](https://github.com/pgsty/minio) - minio（对象存储服务）的社区维护分支。
 - [Moxy](https://github.com/sinhashubham95/moxy) - Moxy 是一个简易的 mock 与代理应用服务器，你可以创建 mock 端点，在端点没有 mock 时自动转为代理转发。
+- [nginx-clickhouse](https://github.com/mintance/nginx-clickhouse) - 将 NGINX 访问日志解析并导出到 ClickHouse。
 - [nginx-prometheus](https://github.com/blind-oracle/nginx-prometheus) - Nginx 日志解析器与 Prometheus 导出器。
 - [nsq](https://nsq.io/) - 实时分布式消息平台。
 - [open-streamer](https://github.com/ntt0601zcoder/open-streamer) - 直播媒体服务器，支持 RTMP、RTSP、SRT、HLS 与 DASH，具备输入故障切换、转码、DVR、REST API 与 Web 控制台。
@@ -3123,7 +3125,6 @@ _用于访问第三方 API 的库。_
 - [githubql](https://github.com/shurcooL/githubql) - 用于访问 GitHub GraphQL API v4 的 Go 库。
 - [go-atlassian](https://github.com/ctreminiom/go-atlassian) - 用于访问 [Atlassian Cloud](https://www.atlassian.com/enterprise/cloud) 服务（Jira、Jira Service Management、Jira Agile、Confluence、Admin Cloud）的 Go 库。
 - [go-aws-news](https://github.com/circa10a/go-aws-news) - 用于获取 AWS「What's New」的 Go 应用与库。
-- [go-chronos](https://github.com/axelspringer/go-chronos) - 与 [Chronos](https://mesos.github.io/chronos/) 作业调度器交互的 Go 客户端库。
 - [go-gerrit](https://github.com/andygrunwald/go-gerrit) - [Gerrit Code Review](https://www.gerritcodereview.com/) 的 Go 客户端库。
 - [go-hacknews](https://github.com/PaulRosset/go-hacknews) - 精简的 HackerNews API Go 客户端。
 - [go-here](https://github.com/abdullahselek/go-here) - 围绕 HERE 基于位置 API 的 Go 客户端库。
@@ -4357,6 +4358,7 @@ _在这里添加你所在城市/国家的分会（请提交 **PR**）_
 - [GopherCoding](https://gophercoding.com/) - 代码片段与教程合集，帮助解决日常各类问题。
 - [GopherSnippets](https://gophersnippets.com/) - 面向 Go 编程语言的代码片段，附带测试与可测试示例。
 - [Gosamples](https://gosamples.dev/) - 代码片段合集，帮你解决日常编码问题。
+- [Graceful Shutdown in Go](https://depot.dev/blog/graceful-shutdown-in-go) - 借助信号、context 与 WaitGroup 优雅关闭服务器与后台 worker。
 - [GraphQL with Go](https://hasura.io/learn/graphql/backend-stack/languages/go/) - 学习如何借助代码生成创建 Go 的 GraphQL 服务器与客户端。同时包含创建 REST 端点。
 - [Hackr.io](https://hackr.io/tutorials/learn-golang) - 从 Go 社区投稿并投票产生的最佳 Go 在线教程中学习 Go。
 - [Hex Monscape](https://github.com/Haraj-backend/hex-monscape) - 使用六边形架构编写可维护代码的入门指南。
