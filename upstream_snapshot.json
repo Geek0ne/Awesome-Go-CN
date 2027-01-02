@@ -191,6 +191,10 @@
   "name": "snip",
   "desc": "CLI proxy that reduces LLM token usage by 60-90% with declarative YAML filters. Drop-in for Claude Code, Cursor, Copilot, and Gemini. rtk alternative in Go."
  },
+ "https://github.com/dativo-io/talon": {
+  "name": "talon",
+  "desc": "Self-hosted control plane that applies one company policy to LLM requests and MCP or HTTP actions, with budgets, PII blocking, human approval, and signed decision records."
+ },
  "https://github.com/jadmadi/thermal": {
   "name": "thermal",
   "desc": "Terminal contribution heatmap, streak tracker, and token leaderboard for AI coding assistants."
@@ -961,7 +965,7 @@
  },
  "https://github.com/tech-thinker/gozen": {
   "name": "gozen",
-  "desc": "gozen is a simplified golang MVC framework to generate projects and components with Support of REST, gRPC etc. Higly customizable and easy to add any api layer or worker."
+  "desc": "gozen is a simplified golang MVC framework to generate projects and components with Support of REST, gRPC etc. Highly customizable and easy to add any api layer or worker."
  },
  "https://github.com/hashicorp/cli": {
   "name": "hashicorp/cli",
@@ -5455,6 +5459,10 @@
   "name": "Asynq",
   "desc": "A simple, reliable, and efficient distributed task queue for Go built on top of Redis."
  },
+ "https://github.com/BabelQueue/babelqueue-go": {
+  "name": "babelqueue-go",
+  "desc": "Codec and consumer runtime for a language-neutral JSON queue message envelope shared with PHP, Python, Node.js, Java and .NET."
+ },
  "https://github.com/mikestefanello/backlite": {
   "name": "backlite",
   "desc": "Type-safe, persistent, embedded task queues and background job runner w/ SQLite."
@@ -9082,6 +9090,10 @@
  "https://github.com/jsgilmore/gostorm": {
   "name": "gostorm",
   "desc": "GoStorm is a Go library that implements the communications protocol required to write Storm spouts and Bolts in Go that communicate with the Storm shells."
+ },
+ "https://github.com/aamoghS/gotero": {
+  "name": "gotero",
+  "desc": "Client for the Zotero Web API v3 and Zotero desktop local API, with a command line tool."
  },
  "https://github.com/andybons/hipchat": {
   "name": "hipchat",

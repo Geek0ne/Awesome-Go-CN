@@ -265,6 +265,7 @@ _用于构建 AI 应用的库。_
 - [skillreaper](https://github.com/thousandflowers/skillreaper) - 命令行工具，扫描 AI 智能体会话记录，识别并安全隔离在 Claude Code、Codex CLI、Hermes、OpenCode、Cursor 与 OpenClaw 中未被使用的技能、MCP 服务器与智能体。
 - [Smeldr](https://github.com/Smeldr/core) - AI 原生内容后端，具备类型化生命周期管理、为每种内容类型提供原生 MCP 工具，且零运行时依赖。
 - [snip](https://github.com/edouard-claude/snip) - 命令行代理，通过声明式 YAML 过滤器将 LLM token 用量降低 60-90%。可直接用于 Claude Code、Cursor、Copilot 与 Gemini，是 Go 语言版的 rtk 替代方案。
+- [talon](https://github.com/dativo-io/talon) - 自托管控制平面，以统一企业策略管控 LLM 请求及 MCP 或 HTTP 操作，支持预算、PII 拦截、人工审批与签名决策记录。
 - [thermal](https://github.com/jadmadi/thermal) - 面向 AI 编码助手的终端贡献热力图、连续打卡追踪与 token 排行榜。
 - [trpc-agent-go](https://github.com/trpc-group/trpc-agent-go) - 用于构建基于 LLM 的多智能体系统的框架。
 - [web-researcher-mcp](https://github.com/zoharbabin/web-researcher-mcp) - MCP 服务器，为 AI 助手提供网页搜索、内容抽取与多源调研能力。单一二进制文件，内置 5 家搜索服务商与熔断故障转移、4 级抓取管线。
@@ -516,7 +517,7 @@ _用于构建标准或基础命令行应用的库。_
 - [gocmd](https://github.com/devfacet/gocmd) - 用于构建命令行应用的 Go 库。
 - [goopt](https://github.com/napalu/goopt) - 面向 Go 的声明式、基于结构体标签的 CLI 框架，功能丰富，涵盖层级化命令/flag、国际化、shell 补全与校验。
 - [GoPOSIX](https://github.com/ramayac/GoPOSIX) - Go 原生的单二进制 multicall，含 77 个 POSIX 工具，BusyBox 测试兼容性 >97%。
-- [gozen](https://github.com/tech-thinker/gozen) - gozen 是精简的 Go MVC 框架，用于生成项目与组件，支持 REST、gRPC 等，高度可定制且易于扩展。
+- [gozen](https://github.com/tech-thinker/gozen) - gozen 是精简的 Go MVC 框架，用于生成项目与组件，支持 REST、gRPC 等，高度可定制，易于添加任意 API 层或 worker。
 - [hashicorp/cli](https://github.com/hashicorp/cli) - 用于实现命令行界面的 Go 库。
 - [hiboot cli](https://github.com/hidevopsio/hiboot/tree/master/pkg/app/cli) - 支持自动配置与依赖注入的 CLI 应用框架。
 - [job](https://github.com/liujianping/job) - JOB，让你的短期命令变成长期作业。
@@ -1979,6 +1980,7 @@ _实现消息系统的库。_
 - [amqp](https://github.com/rabbitmq/amqp091-go) - Go RabbitMQ 客户端库。
 - [APNs2](https://github.com/sideshow/apns2) - 面向 Go 的 HTTP/2 Apple 推送通知服务提供器 —— 向 iOS、tvOS、Safari 与 macOS 应用发送推送通知。
 - [Asynq](https://github.com/hibiken/asynq) - 基于 Redis 构建的简单、可靠、高效的 Go 分布式任务队列。
+- [babelqueue-go](https://github.com/BabelQueue/babelqueue-go) - 语言无关的 JSON 队列消息信封的编解码器与消费者运行时，可在 PHP、Python、Node.js、Java 与 .NET 间共享。
 - [backlite](https://github.com/mikestefanello/backlite) - 类型安全、持久化、嵌入式的任务队列与后台作业运行器，基于 SQLite。
 - [Beaver](https://github.com/Clivern/Beaver) - 实时消息服务器，用于在 Web 与移动应用中构建可扩展的应用内通知、多人游戏与聊天应用。
 - [broker](https://github.com/qvcloud/broker) - 生产级消息抽象，为各类消息中间件提供统一 API，并内置 OpenTelemetry 集成。
@@ -3162,6 +3164,7 @@ _用于访问第三方 API 的库。_
 - [gopensky](https://github.com/navidys/gopensky) - [OpenSKY Network](https://opensky-network.org/) 实时 API（空域 ADS-B 与 Mode S 数据）的 Go 客户端实现。
 - [gosip](https://github.com/koltyakov/gosip) - SharePoint 客户端库。
 - [gostorm](https://github.com/jsgilmore/gostorm) - GoStorm 是一个 Go 库，实现了用 Go 编写 Storm spout 与 bolt 并与 Storm shell 通信所需的通信协议。
+- [gotero](https://github.com/aamoghS/gotero) - Zotero Web API v3 与 Zotero 桌面端本地 API 的客户端，附带命令行工具。
 - [hipchat](https://github.com/andybons/hipchat) - 本项目为 Hipchat API 实现了一个 golang 客户端库。
 - [hipchat (xmpp)](https://github.com/daneharrigan/hipchat) - 通过 XMPP 与 HipChat 通信的 golang 包。
 - [httpsms-go](https://github.com/NdoleStudio/httpsms-go) - httpSMS API 的 Go 客户端。

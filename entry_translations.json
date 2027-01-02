@@ -3039,7 +3039,7 @@
  "https://github.com/screwyprof/prettycov": "将 Go 覆盖率剖析绘制为包树，每行显示总计。",
  "https://github.com/speakeasy-api/openapi": "解析、校验与操作 OpenAPI、Swagger、Arazzo 及 OpenAPI Overlay 文档。",
  "https://github.com/tech-thinker/eyez": "eyez 是一款实用的命令行工具，可直接在终端查看图片，兼容大多数终端模拟器。",
- "https://github.com/tech-thinker/gozen": "gozen 是精简的 Go MVC 框架，用于生成项目与组件，支持 REST、gRPC 等，高度可定制且易于扩展。",
+ "https://github.com/tech-thinker/gozen": "gozen 是精简的 Go MVC 框架，用于生成项目与组件，支持 REST、gRPC 等，高度可定制，易于添加任意 API 层或 worker。",
  "https://github.com/tech-thinker/telepath": "telepath 是功能强大的安全端口转发 CLI 工具，支持多级跳板机与灵活的认证方式。",
  "https://gowestconf.com/": "美国莱希市。",
  "https://programmingforlovers.com": "免费编程入门课程，围绕科学应用以 Go 语言跟练。",
@@ -3159,5 +3159,8 @@
  "https://github.com/lukaszbudnik/migrator": "数据库迁移工具兼 Go 库，支持单 schema 与多租户（每租户独立 schema）模式的 PostgreSQL、MySQL、SQL Server 与 MongoDB。",
  "https://depot.dev/blog/graceful-shutdown-in-go": "借助信号、context 与 WaitGroup 优雅关闭服务器与后台 worker。",
  "https://github.com/mintance/nginx-clickhouse": "将 NGINX 访问日志解析并导出到 ClickHouse。",
- "https://github.com/wainmann/agent-manager": "在持久化 tmux 会话中并排运行多个 AI 编程智能体 CLI 的终端应用，支持实时状态与 diff 审查。"
+ "https://github.com/wainmann/agent-manager": "在持久化 tmux 会话中并排运行多个 AI 编程智能体 CLI 的终端应用，支持实时状态与 diff 审查。",
+ "https://github.com/BabelQueue/babelqueue-go": "语言无关的 JSON 队列消息信封的编解码器与消费者运行时，可在 PHP、Python、Node.js、Java 与 .NET 间共享。",
+ "https://github.com/aamoghS/gotero": "Zotero Web API v3 与 Zotero 桌面端本地 API 的客户端，附带命令行工具。",
+ "https://github.com/dativo-io/talon": "自托管控制平面，以统一企业策略管控 LLM 请求及 MCP 或 HTTP 操作，支持预算、PII 拦截、人工审批与签名决策记录。"
 }
